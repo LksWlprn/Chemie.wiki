@@ -42,7 +42,7 @@ In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmögli
 **Bei spontanen freiwillig ablaufenden Prozessen nimmt die Gesamtentropie immer zu.**
 **∆S_ges=∆S_sys+∆S_umg ≥ 0 J/(K*mol)**
 
-Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: ∆S=Q/T=-∆H/T
+Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
 ## Enthalpie
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
