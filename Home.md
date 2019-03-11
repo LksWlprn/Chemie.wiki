@@ -11,7 +11,7 @@ Chemie Abitur Inhaltsübersicht:
 - [Bindungen/Wechselwirkungen](#Bindungen/Wechselwirkungen)
   - [Stoffklassen](##Stoffklassen)
   - [Aromaten](#Aromaten)
-  - [FunktionelleGruppen](##FunktionelleGruppen)
+  - [Funktionelle-Gruppen](##Funktionelle-Gruppen)
   - [Kunststoffe](##Kunststoffe)
   - [Naturstoffe](##Naturstoffe)
   - [Wechselwirkungen](##Wechselwirkungen)
