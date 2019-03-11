@@ -8,7 +8,7 @@ Chemie Abitur Inhaltsübersicht:
 - [Energie](#Energie)
   - [Entropie](#Entropie)
   - [Enthalpie](#Enthalpie)
-- [Bindungen/Wechselwirkungen](#Bindungen/Wechselwirkungen)
+- [Bindungen-und-Wechselwirkungen](#Bindungen-und-Wechselwirkungen)
   - [Stoffklassen](#Stoffklassen)
   - [Aromaten](#Aromaten)
   - [Funktionelle-Gruppen](#Funktionelle-Gruppen)
@@ -33,7 +33,7 @@ Chemie Abitur Inhaltsübersicht:
 # Energie
 ## Entropie
 ## Enthalpie
-# Bindungen/Wechselwirkungen
+# Bindungen-und-Wechselwirkungen
 ## Stoffklassen
 ## Aromaten
 ## Funktionelle-Gruppen
