@@ -75,6 +75,7 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Kohlenhydrate
 ### Proteine
 ### Lipide
+### (Tenside)
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
 
@@ -127,7 +128,7 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 - Spannungsanforderungen (lösbar durch Transformatoren, Reihenschaltungen etc.)
 - (Hoch)stromfähigkeit
 - Sicherheit (Explosionsgefahr, Auslaufgefahr etc.)
-- Entladecharakteristik (Schnellentlademöglichkeit, konstante Leistung)
+- Entladecharakteristik (Schnelllademöglichkeit, konstante Leistung)
 - Ökonomischer Aspekt
 - Ökologischer Aspekt (Ressourcen, Recycling)
 - Lebensdauer/Leistung über Zeit, Selbstentladung
@@ -136,4 +137,18 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 #### Faradaysche Gesetze
 #### Lokalelement und Korrosion
 # Nachweismethoden
+## Fehling Probe
+## Iod-Stärke Reaktion
+## Silbernitrat Probe
+## Knallgasreaktion
+## Glimmspanprobe
+## Kalkwasserprobe
+## Beilstein Probe
 # Chemieindustrie-Verfahren
+## Ammoniaksynthese (Haber-Bosch-Verfahren)
+## Chlor-Alkali Elektrolyse
+### Membranverfahren
+### Diaphragmaverfahren
+### Amalgamverfahren
+## Kupferraffination
+## Aluminiumgewinnung
