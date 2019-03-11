@@ -44,12 +44,37 @@ In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmögli
 
 Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
 ## Enthalpie
+### Reaktionsenthalpie und Kalorimetrie
+### Bildungsenthalpie
+### Bindungsenthalpie
+### Freie Enthalpie
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
+### Alkane
+### Alkene und Alkine
+### Alkanale (Aldehyde)
+### Alkanole (Alkohole)
+### Aminosäuren
+### Carbonsäuren
+### Ester
+### Ether
+### Halogenkohlenwasserstoffe
 ## Aromaten
+### Mesomerie und Delokalisierung
+### Zweitsubstitution
 ## Funktionelle-Gruppen
 ## Kunststoffe
+### Polymerisation
+### Polykondensation
+### Polyaddition
+### Duroplaste
+### Elastomere
+### Thermoplaste
+### Beispiele und Einsatzgebiete
 ## Naturstoffe
+### Kohlenhydrate
+### Proteine
+### Lipide
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
 
@@ -65,9 +90,33 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 
 # Reaktionen
 ## Reaktionsmechanismen
+### Radikalische Substitution
+### Nucleophile Substitution
+### Elektrophile Addition
 ## Reaktionskinetik
+### Kollisionstheorie
+### Geschwindigkeitsgesetz
+### Arrhenius-Gleichung
+### Temperatureinfluss 
 ## Reaktionsgleichgewicht
 ## Säure-Base-Gleichgewichte
+### Akzeptor-Donator Prinzip
+### pH, pOH, pKS, PKB
+### Massenwirkungsterm
+### Protolyse
+#### Potolysegrad
+#### Autoprotolyse
+### Titrationskurven
+#### Anfangs-pH
+#### Halbäquivalenzpunkt
+#### Neutralpunkt
+#### Äquivalenzpunkt
+#### End-pH
+### Puffer
+#### Henderson-Hasselbalch Gleichung
+### Indikatoren
 ## Redoxreaktionen
+### Galvanische Zelle
+### Elektrolyse
 # Nachweismethoden
 # Chemieindustrie-Verfahren
