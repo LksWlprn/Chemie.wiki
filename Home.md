@@ -117,6 +117,24 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ### Indikatoren
 ## Redoxreaktionen
 ### Galvanische Zelle
+#### Daniell Element
+#### Redoxpotenziale
+#### Nernstgleichung
+#### Bewertungskriterien für Batterien
+Bewertungspunkte:
+- Energiedichte (Energie pro Masse)
+- Spezifische Energie (Energie pro Volumen)
+- Temperaturabhängigkeit/-festigkeit
+- Spannungsanforderungen (lösbar durch Transformatoren, Reihenschaltungen etc.)
+- (Hoch)stromfähigkeit
+- Sicherheit (Explosionsgefahr, Auslaufgefahr etc.)
+- Entladecharakteristik (Schnellentlademöglichkeit, konstante Leistung)
+- Ökonomischer Aspekt
+- Ökologischer Aspekt (Ressourcen, Recycling)
+- Lebensdauer/Leistung über Zeit, Selbstentladung
 ### Elektrolyse
+#### Zersetzungsspannung und Überspannung
+#### Faradaysche Gesetze
+#### Lokalelement und Korrosion
 # Nachweismethoden
 # Chemieindustrie-Verfahren
