@@ -47,6 +47,11 @@ Chemie Abitur Inhaltsübersicht:
 **Wasserstoffbrückenbindungen** existieren bei einer EN-Differenz von 0,4 bis 1,7 und entstehen durch stark asymmetrische Elektronenverteilungen in den wechselwirkenden Teilchen infolge einer hohen EN-Differenz. Wasserstoffbrücken entstehen nur zwischen Wasserstoff (H) und -F, -N und -O, wobei das Wasserstoffatom stark positiv polarisiert wird. 
 
 (Wasserstoffbrücken sind mitverantwortlich für die Anomalie des Wassers)
+
+### Stärke der Wechselwirkung:
+`Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung`
+Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und der Dipol-Dipol Wechselwirkung gegenüber der Van-der-Waals Kraft.
+
 # Reaktionen
 ## Reaktionsmechanismen
 ## Reaktionskinetik
