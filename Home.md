@@ -1,5 +1,5 @@
 Chemie Abitur Inhaltsübersicht:
-- [Bindungen](#Bindungen)
+- [Bindungen/Wechselwirkungen](#Bindungen/Wechselwirkungen)
 - [Atommodell](#Atommodell)
   - [Schalenmodell](##Schalenmodell)
   - [Orbitale](##Orbitale)
@@ -9,10 +9,6 @@ Chemie Abitur Inhaltsübersicht:
 - [Energie](#Energie)
   - [Enthalpie](##Enthalpie)
   - [Entropie](##Entropie)
-  - [](##)
-  - [](##)
-  - [](##)
-  - [](##)
 - [Reaktionen](#Reaktionen)
   - [Reaktionskinetik](##Reaktionskinetik)
   - [Reaktionsgleichgewicht](##Reaktionsgleichgewicht)
