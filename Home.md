@@ -38,7 +38,7 @@ S_m=k* ln(W), <p>
 wobei k=R* N_A=1,38*10-23 J/K die Boltzmann Konstante und W die Anzahl an möglichen Anordnungen (Mirkozuständen) in einem System ist, welche sehr groß, aber begrenzt ist.
 In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmöglichkeit existiert, muss daher Sm=0 gelten, da der Logarithmus aus Eins Null ergibt. Wird dieser Kristall in eine Lösung gegeben, findet ein Diffusionsprozess statt, durch den die Entropie im System steigt, da die Teilchen sich auf einen größeren Raum verteilen können. Ist der Diffusionsprozess beendet, ist der Stoff gleichmäßig verteilt und es ist keine Veränderung des Makrozustandes mehr erkennbar. 
 
-**2. Hautpsatz der Thermodynamik**
+**2. Hautpsatz der Thermodynamik:** <p>
 **Bei spontanen freiwillig ablaufenden Prozessen nimmt die Gesamtentropie also immer zu.**
 **∆S_ges=∆S_sys+∆S_umg ≥ 0 J/(K*mol)**
 
