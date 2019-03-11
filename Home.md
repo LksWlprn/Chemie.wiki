@@ -15,11 +15,12 @@ Chemie Abitur Inhaltsübersicht:
   - [Kunststoffe](##Kunststoffe)
   - [Naturstoffe](##Naturstoffe)
   - [Wechselwirkungen](##Wechselwirkungen)
-Wechselwirkungen	EN-Differenz	Ursache
-Van-der-Waals Kraft	< 0,4	Temporäre Dipolkräfte durch asymmetrische Elektronenverteilung
-Dipol-Dipol Wechselwirkung	0,4-1,7	Permanent asymmetrische Elektronenverteilung durch EN-Differenz im Molekül
-Wasserstoffbrückenbindung	0,4-1,7	Stark asymmetrische Elektronenverteilung durch hohe EN-Differenz im Molekül
-Ionenbindung	> 1,7	Es liegen Ionen vor
+Van-der-Waals Kräfte existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
+Dipol-Dipol Wechselwirkungen existieren bei EN-Differenzen von 0,4 bis 1,7 und entstehen durch eine asymmetrische Elektronenverteilung innerhalb eines Teilchens, wobei eine höhere Elektronendichte im Bereich des Teilchens entsteht, wo eine höhere Elektronegativität vorherrscht. Zum Beispiel ist H2O ein Dipol, bei dem das Sauerstoffatom eine höhere Elektronegativität besitzt. Daher ist das Sauerstoffatom im Wassermolekül negativ polarisiert. Zwischen Wassermolekülen bestehen besondere Dipol-Dipol-Wechselwirkungen: Wasserstoffbrückenbindungen.
+Wasserstoffbrückenbindungen existieren bei einer EN-Differenz von 0,4 bis 1,7 und entstehen durch stark asymmetrische Elektronenverteilungen in den wechselwirkenden Teilchen infolge einer hohen EN-Differenz. Wasserstoffbrücken entstehen nur zwischen Wasserstoff (H) und -F, -N und -O, wobei das Wasserstoffatom stark positiv polarisiert wird. 
+
+(Wasserstoffbrücken sind mitverantwortlich für die Anomalie des Wassers)
+
 
 - [Reaktionen](#Reaktionen)
   - [Reaktionsmechanismen](##Reaktionsmechanismen)
