@@ -99,11 +99,15 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ### Geschwindigkeitsgesetz
 ### Arrhenius-Gleichung
 ### Temperatureinfluss 
+### Katalyse und Katalysatoren
 ## Reaktionsgleichgewicht
+### Massenwirkungsterm und Stoffumsatzberechnung
+### Gleichgewichtskonstante
+### Prinzip von Le Chatelier
 ## Säure-Base-Gleichgewichte
 ### Akzeptor-Donator Prinzip
 ### pH, pOH, pKS, PKB
-### Massenwirkungsterm
+### Massenwirkungsterm und Ionen-Produkt des Wassers
 ### Protolyse
 #### Potolysegrad
 #### Autoprotolyse
@@ -146,6 +150,7 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ## Beilstein Probe
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
+## Schwefelsäure Herstellung
 ## Chlor-Alkali Elektrolyse
 ### Membranverfahren
 ### Diaphragmaverfahren
