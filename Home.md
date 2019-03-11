@@ -50,7 +50,7 @@ Chemie Abitur Inhaltsübersicht:
 
 ### Stärke der Wechselwirkung:
 _**Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung**_ <p>
-Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und der Dipol-Dipol Wechselwirkung gegenüber der Van-der-Waals Kraft.
+Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und derer mit Dipol-Dipol Wechselwirkung gegenüber Van-der-Waals Kräften.
 
 # Reaktionen
 ## Reaktionsmechanismen
