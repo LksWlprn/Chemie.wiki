@@ -49,7 +49,7 @@ Chemie Abitur Inhaltsübersicht:
 (Wasserstoffbrücken sind mitverantwortlich für die Anomalie des Wassers)
 
 ### Stärke der Wechselwirkung:
-`Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung`
+_**Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung**_
 Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und der Dipol-Dipol Wechselwirkung gegenüber der Van-der-Waals Kraft.
 
 # Reaktionen
