@@ -35,7 +35,7 @@ Chemie Abitur Inhaltsübersicht:
 Entropie ist ein Maß der Unordnung in einem System und nimmt universell zu, kann lokal jedoch durch Abgabe von Wärme sinken. Diese Wärme führt in der Umgebung allerdings stets zu einer größeren Entropiezunahme, als die im lokalen System stattfindende Entropieabnahme. Die Entropie ist definiert als <p>
 S_m=k* ln(W), <p>
 
-wobei k=R* N_A=1,38*10-23 J/K die Boltzmann Konstante und W die Anzahl an möglichen Anordnungen (Mirkozuständen) in einem System ist, welche sehr groß, aber begrenzt ist.
+wobei k=R* N_A=1,38*10^-23 J/K die Boltzmann Konstante und W die Anzahl an möglichen Anordnungen (Mirkozuständen) in einem System ist, welche sehr groß, aber begrenzt ist.
 In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmöglichkeit existiert, muss daher Sm=0 gelten, da der Logarithmus aus Eins Null ergibt. Wird dieser Kristall in eine Lösung gegeben, findet ein Diffusionsprozess statt, durch den die Entropie im System steigt, da die Teilchen sich auf einen größeren Raum verteilen können. Ist der Diffusionsprozess beendet, ist der Stoff gleichmäßig verteilt und es ist keine Veränderung des Makrozustandes mehr erkennbar. 
 
 **2. Hautpsatz der Thermodynamik:** <p>
