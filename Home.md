@@ -121,7 +121,6 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 #### Redoxpotenziale
 #### Nernstgleichung
 #### Bewertungskriterien für Batterien
-Bewertungspunkte:
 - Energiedichte (Energie pro Masse)
 - Spezifische Energie (Energie pro Volumen)
 - Temperaturabhängigkeit/-festigkeit
