@@ -121,7 +121,16 @@ _**Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung
 Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und derer mit Dipol-Dipol Wechselwirkung gegenüber Van-der-Waals Kräften.
 ## Stoffeigenschaften
 ### Siedetemperatur
+Siedetemperatur
+●	Zunahme der Siedetemperaturen innerhalb der homologen Reihe z.B. der Alkane
+●	Grund: wachsende Kettenlänge größere Oberfläche wachsende zwischenmolekulare Kräfte (z.B. Van-der-Waals-Kräfte)
 ### Löslichkeit
+●	Alkane lösen sich in Waschbenzin, sie lösen sich fast nicht in Wasser.
+●	Erklärung: Je ähnlicher sich die Teilchen zweier Soffe in Bezug auf die Polarität sind, desto besser lösen sich die Stoffe ineinander.
+
+●	Unpolare Stoffe (z. B. Alkane) lösen sich in unpolaren Lösemitteln (z.B. Waschbenzin)
+●	Polare Stoffe (z. B. Zucker) lösen sich in polaren Lösemittel (z.B. Wasser) 
+●	"Gleiches löst sich in Gleichem"
 # Reaktionen
 ## Reaktionsmechanismen
 ### Radikalische Substitution
