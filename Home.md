@@ -70,6 +70,8 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Duroplaste
 ### Elastomere
 ### Thermoplaste
+### Strukturebenen
+### Stoffeigenschaften (Taktizität, Kettenlänge, Seitenkettenarten etc.)
 ### Beispiele und Einsatzgebiete
 ## Naturstoffe
 ### Kohlenhydrate
