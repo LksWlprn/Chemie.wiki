@@ -70,7 +70,7 @@ In Aromaten bilden Sigma-Elektronen die Bindungen, während die Orbitale der Pi-
 Ein Molekül ist aromatisch, wenn es <p>
 -	Zyklisch ist
 -	Planar ist
--	4n+2 π-Elektronen in konjugierten Bindungen aufweist (Hückel Regel)
+-	4n+2 π-Elektronen in konjugierten Bindungen aufweist (Hückel Regel) <p>
 Da in der Valenzstrichformel keine delokalisierten Elektronen gezeichnet werden können, verwendet man Grenzformeln, in denen mehrere Zustände gezeigt werden, zwischen denen sich die Realität befindet. Der Grund für die Mesomerie in Aromaten ist der niedrigere Energiezustand, den ein Molekül dadurch erlangen kann. <p>
 Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektronensystem stabiler ist, als lokalisierte π-Bindungen. 
 ### Zweitsubstitution
