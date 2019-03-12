@@ -65,6 +65,14 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Halogenkohlenwasserstoffe
 ## Aromaten
 ### Mesomerie und Delokalisierung
+Mesomerie tritt immer auf, wenn keine eindeutige Valenzstrichformel für ein Molekül gefunden werden kann, da Valenzelektronen delokalisiert vorliegen. Das bedeutet, dass Elektronen nicht auf ihre herkömmlichen Orbitale beschränkt sind, sondern über mehrere Bindungen hinweg verteilt sind.
+In Aromaten bilden Sigma-Elektronen die Bindungen, während die Orbitale der Pi-Elektronen senkrecht dazu parallel angeordnet sind und zu einem Ring verschmelzen, über den sie delokalisiert sind.
+Ein Molekül ist aromatisch, wenn es <p>
+-	Zyklisch ist
+-	Planar ist
+-	4n+2 π-Elektronen in konjugierten Bindungen aufweist (Hückel Regel)
+Da in der Valenzstrichformel keine delokalisierten Elektronen gezeichnet werden können, verwendet man Grenzformeln, in denen mehrere Zustände gezeigt werden, zwischen denen sich die Realität befindet. Der Grund für die Mesomerie in Aromaten ist der niedrigere Energiezustand, den ein Molekül dadurch erlangen kann. <p>
+Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektronensystem stabiler ist, als lokalisierte π-Bindungen. 
 ### Zweitsubstitution
 ## Funktionelle-Gruppen
 ## Kunststoffe
