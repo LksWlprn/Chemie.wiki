@@ -153,6 +153,7 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ## Glimmspanprobe
 ## Kalkwasserprobe
 ## Beilstein Probe
+## Bromwasserprobe
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
 ## Schwefelsäure Herstellung
