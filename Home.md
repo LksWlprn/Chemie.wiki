@@ -125,7 +125,7 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ●	Grund: wachsende Kettenlänge größere Oberfläche wachsende zwischenmolekulare Kräfte (z.B. Van-der-Waals-Kräfte)
 ### Löslichkeit
 ●	Alkane lösen sich in Waschbenzin, sie lösen sich fast nicht in Wasser. <p>
-●	Erklärung: Je ähnlicher sich die Teilchen zweier Soffe in Bezug auf die Polarität sind, desto besser lösen sich die Stoffe ineinander. <p>
+●	Erklärung: Je ähnlicher die Polaritäten zweier Stoffe sind, desto besser lösen sich die Stoffe ineinander. Wassermoleküle sind Dipole, die sich an andere Dipole anlagern und eine Hydrathülle bilden. Daher sind Dipole wasserlöslich (hydrophil). Unpolare Moleküle sind nicht in Wasser löslich (hydrophob), weil keine Anziehungskräfte zwischen Wasser und diesen Molekülen entstehen.  <p>
 
 ●	Unpolare Stoffe (z. B. Alkane) lösen sich in unpolaren Lösemitteln (z.B. Waschbenzin) <p>
 ●	Polare Stoffe (z. B. Zucker) lösen sich in polaren Lösemittel (z.B. Wasser) <p>
