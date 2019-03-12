@@ -167,10 +167,10 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 #### Faradaysche Gesetze
 Die Energie eines Elektrolyseprozesses W=Q*U, wobei Q=I*t und I die Stromstärke und t die Zeit ist sowie U die Spannung während der Elektrolyse darstellt. <p>
 **2. Faradaysches Gesetz:** <p>
-**Q=n* F* z=I* t** <p>
-**n=m/M ist die Stoffmenge** <p>
-**F=96485 C/mol ist die Faraday Konstante** <p>
-**z ist die Wertigkeit der Ionen in der Elektrolyse**
+Q=n* F* z=I* t  <p>
+n=m/M ist die Stoffmenge <p>
+F=96485 C/mol ist die Faraday Konstante <p>
+z ist die Wertigkeit der Ionen in der Elektrolyse
 
 #### Lokalelement und Korrosion
 # Nachweismethoden
