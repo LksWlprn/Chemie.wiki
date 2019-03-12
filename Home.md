@@ -52,6 +52,7 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ## Stoffklassen
 ### Alkane
 ### Alkene und Alkine
+#### Markownikow-Regel
 ### Alkanale (Aldehyde)
 ### Alkanole (Alkohole)
 ### Aminosäuren
