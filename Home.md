@@ -75,6 +75,9 @@ Da in der Valenzstrichformel keine delokalisierten Elektronen gezeichnet werden 
 Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektronensystem stabiler ist, als lokalisierte π-Bindungen. 
 ![Mesomerie-Energie](https://github.com/LksWlprn/Chemie/blob/master/Benzol_Mesomerie.svg.png)
 ### Elektrophile Substitution
+Ausgangssituation: Zu den in Wasser gelösten Stoffen Benzol und Eisentribromid wird elementares Brom gegeben.
+π-Komplex: Das elementare Brom befindet sich in einem Übergangszustand zwischen Eisentribromid, das als Katalysator eingesetzt wird und dem Benzolring, wodurch ein π-Komplex gebildet wird. Das elementare Brom wird zum Eisentribromid negativ polarisiert und zum Benzolring positiv polarisiert. Diese Polarisation führt zur Spaltung des Brommoleküls. Nun findet der elektrophile Angriff durch das elektronenliebende, also positiv geladene, Teilchen statt, das in diesen Fall das heterolytisch gespaltene positiv geladene Bromid-Ion aus dem zuvor polarisierten Brommolekül ist. Das weitere negativ geladene Bromid-Ion entsteht nebenbei und liegt nun beispielsweise in Wasser gelöst vor. 
+σ-Komplex: Das positiv geladene Bromid-Ion reagiert an einer beliebigen Angriffsstelle mit einem Kohlenstoffatom des Benzols, wodurch ein weiterer Übergangszustand erreicht wird, der sich σ-Komplex nennt und bei dem drei mesomere Grenzstrukturen existieren, bei denen stets an einer Bindung Brom und Wasserstoff an ein Kohlenstoffatom binden, wofür ein weiteres Elektron für eine kovalente Bindung mit Brom benötigt wird, da dem aromatischen Ring entzogen wird. Das Benzol erhält daher eine delokalisierte positive Ladung an der Ortho- und Paraposition. <p>
 ![Sigma Komplex](https://github.com/LksWlprn/Chemie/blob/master/abb07.gif)
 ### Zweitsubstitution
 ## Funktionelle-Gruppen
