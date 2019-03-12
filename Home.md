@@ -96,7 +96,11 @@ Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert m
 ### Elastomere
 ### Thermoplaste
 ### Strukturebenen
-### Stoffeigenschaften (Taktizität, Kettenlänge, Seitenkettenarten etc.)
+### Stoffeigenschaften
+#### Taktizität
+#### Kettenlänge
+#### Seitenkettenart
+#### Verknüpfungsart
 ### Beispiele und Einsatzgebiete
 ## Naturstoffe
 ### Kohlenhydrate
