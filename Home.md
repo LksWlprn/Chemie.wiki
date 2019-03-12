@@ -165,7 +165,7 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 ### Elektrolyse
 #### Zersetzungsspannung und Überspannung
 #### Faradaysche Gesetze
-Die Energie eines Elektrolyseprozesses W=Q*U, wobei Q=I*t und I die Stromstärke und t die Zeit ist sowie U die Spannung während der Elektrolyse darstellt. <p>
+Die Energie eines Elektrolyseprozesses W=Q* U, wobei Q=I* t und I die Stromstärke und t die Zeit ist sowie U die Spannung während der Elektrolyse darstellt. <p>
 **2. Faradaysches Gesetz:** <p>
 Q=n* F* z=I* t  <p>
 n=m/M ist die Stoffmenge <p>
