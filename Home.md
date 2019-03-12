@@ -75,6 +75,7 @@ Da in der Valenzstrichformel keine delokalisierten Elektronen gezeichnet werden 
 Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektronensystem stabiler ist, als lokalisierte π-Bindungen. 
 ![Mesomerie-Energie](https://github.com/LksWlprn/Chemie/blob/master/Benzol_Mesomerie.svg.png)
 ### Elektrophile Substitution
+![Sigma Komplex](https://github.com/LksWlprn/Chemie/blob/master/abb07.gif)
 ### Zweitsubstitution
 ## Funktionelle-Gruppen
 ## Kunststoffe
