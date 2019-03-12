@@ -5,6 +5,7 @@ Chemie Abitur Inhaltsübersicht:
   - [EPA-Modell](#EPA-Modell)
   - [Elektronegativität](#Elektronegativität)
   - [Edelgaskonfiguration](#Edelgaskonfiguration)
+  - [Oxidationszahlen](#Oxidationszahlen)
 - [Energie](#Energie)
   - [Entropie](#Entropie)
   - [Enthalpie](#Enthalpie)
@@ -15,6 +16,7 @@ Chemie Abitur Inhaltsübersicht:
   - [Kunststoffe](#Kunststoffe)
   - [Naturstoffe](#Naturstoffe)
   - [Wechselwirkungen](#Wechselwirkungen)
+  - [Stoffeigenschaften](#Stoffeigenschaften)
 - [Reaktionen](#Reaktionen)
   - [Reaktionsmechanismen](#Reaktionsmechanismen)
   - [Reaktionskinetik](#Reaktionskinetik)
@@ -33,6 +35,7 @@ Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wo
 ## EPA-Modell
 ## Elektronegativität
 ## Edelgaskonfiguration
+## Oxidationszahlen
 # Energie
 ## Entropie
 Entropie ist ein Maß der Unordnung in einem System und nimmt universell zu, kann lokal jedoch durch Abgabe von Wärme sinken. Diese Wärme führt in der Umgebung allerdings stets zu einer größeren Entropiezunahme, als die im lokalen System stattfindende Entropieabnahme. Die Entropie ist definiert als <p>
@@ -63,6 +66,9 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Ester
 ### Ether
 ### Halogenkohlenwasserstoffe
+### Isomerie
+#### Konstitutionsisomerie
+#### Cis/Trans-Isomerie
 ## Aromaten
 ### Mesomerie und Delokalisierung
 Mesomerie tritt immer auf, wenn keine eindeutige Valenzstrichformel für ein Molekül gefunden werden kann, da Valenzelektronen delokalisiert vorliegen. Das bedeutet, dass Elektronen nicht auf ihre herkömmlichen Orbitale beschränkt, sondern über mehrere Bindungen hinweg verteilt sind.
@@ -109,7 +115,9 @@ Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert m
 ### Stärke der Wechselwirkung:
 _**Van-der-Waals Kraft < Dipol-Dipol Wechselwirkung < Wasserstoffbrückenbindung**_ <p>
 Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit Wasserstoffbrückenbindungen gegenüber den anderen Kräften und derer mit Dipol-Dipol Wechselwirkung gegenüber Van-der-Waals Kräften.
-
+## Stoffeigenschaften
+### Siedetemperatur
+### Löslichkeit
 # Reaktionen
 ## Reaktionsmechanismen
 ### Radikalische Substitution
@@ -120,6 +128,7 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 ![Radikalische Substitution](https://github.com/LksWlprn/Chemie/blob/master/radikalische-chlorierung-patrick-messner_original.jpg)
 ### Nucleophile Substitution
 ### Elektrophile Addition
+### I- und M-Effekt
 ## Reaktionskinetik
 ### Kollisionstheorie
 ### Geschwindigkeitsgesetz
@@ -183,6 +192,7 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ## Beilstein Probe
 ## Bromwasserprobe
 ## Massenspektrometrie
+## Gaschromatografie
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
 ## Schwefelsäure Herstellung
@@ -192,3 +202,6 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ### Amalgamverfahren
 ## Kupferraffination
 ## Aluminiumgewinnung
+## Erdöl und Erdgas (Cracken)
+### Thermisches Cracken
+### Katalytisches Cracken
