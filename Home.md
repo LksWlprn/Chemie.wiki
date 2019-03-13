@@ -225,9 +225,10 @@ Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(
 Bei einer schwachen Säure <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/chemie_001500_titration_stark_schwach.png)
 #### Anfangs-pH
-#### Halbäquivalenzpunkt
+#### Halbäquivalenzpunkt (HÄP)
 #### Neutralpunkt
-#### Äquivalenzpunkt
+pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
+#### Äquivalenzpunkt (ÄP)
 #### End-pH
 ### Puffer
 #### Henderson-Hasselbalch Gleichung
