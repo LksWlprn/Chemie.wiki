@@ -45,11 +45,9 @@ S_m=k* ln(W), <p>
 
 wobei k=R* N_A=1,38*10^-23 J/K die Boltzmann Konstante und W die Anzahl an möglichen Anordnungen (Mirkozuständen) in einem System ist, welche sehr groß, aber begrenzt ist.
 In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmöglichkeit existiert, muss daher Sm=0 gelten, da der Logarithmus aus Eins Null ergibt. Wird dieser Kristall in eine Lösung gegeben, findet ein Diffusionsprozess statt, durch den die Entropie im System steigt, da die Teilchen sich auf einen größeren Raum verteilen können. Ist der Diffusionsprozess beendet, ist der Stoff gleichmäßig verteilt und es ist keine Veränderung des Makrozustandes mehr erkennbar. 
-
 **2. Hautpsatz der Thermodynamik:** <p>
 **Bei spontanen freiwillig ablaufenden Prozessen nimmt die Gesamtentropie immer zu.**
 **∆S_ges=∆S_sys+∆S_umg ≥ 0 J/(K*mol)**
-
 Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
 ## Enthalpie
 Man unterscheidet in der Thermodynamik zwischen drei Arten von Systemen, die mit der Umgebung (Universum) wechselwirken können:
@@ -93,13 +91,11 @@ Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Struk
      -	Kleiner wird die Oberfläche (nähert sich der Kugelform an) <p>
      -	Schwächer sind die Van-der-Waals-Kräfte <p>
      -	Niedriger ist die Siedetemperatur <p>
-
 #### Cis/Trans-Isomerie
 ●	Nur bei Doppelbindungen (Bsp.: Alkene) <p>
 ●	Relative Stellung von zwei Substituenten bezüglich einer Referenzebene <p>
       - **Cis-Isomerie**: Beide Substituenten liegen auf der gleichen Seite der Referenzebene <p>
       - **Trans-Isomerie**: Beide Substituenten liegen auf der entgegengesetzten Seite der Referenzebene 
-
 ## Aromaten
 ### Mesomerie und Delokalisierung
 Mesomerie tritt immer auf, wenn keine eindeutige Valenzstrichformel für ein Molekül gefunden werden kann, da Valenzelektronen delokalisiert vorliegen. Das bedeutet, dass Elektronen nicht auf ihre herkömmlichen Orbitale beschränkt, sondern über mehrere Bindungen hinweg verteilt sind.
@@ -132,15 +128,20 @@ Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert m
 ### Polykondensation
 ### Polyaddition
 ### Thermoplaste
-Thermoplaste sind kettenförmig linear oder wenig verzweigte Makromoleküle, die nicht untereinander vernetzt, sondern nur durch Wechselwirkungen (z.B. van-der-Waals Kräfte oder Wasserstoffbrücken) zusammengehalten werden. Die Moleküle sind sehr lang und besitzen amorphe und kristalline Anteile, die entweder wirr verknäult oder parallel ordentlich angeordnet sind. Thermoplaste gehen innerhalb eines Temperaturintervalls vom weichen in den zähflüssigen Zustand über, wobei sie Schwingung geraten, sodass die zwischenmolekularen Kräfte überwunden werden. 
+Thermoplaste sind kettenförmig linear oder wenig verzweigte Makromoleküle, die nicht untereinander vernetzt, sondern nur durch Wechselwirkungen (z.B. van-der-Waals Kräfte oder Wasserstoffbrücken) zusammengehalten werden. Die Moleküle sind sehr lang und besitzen amorphe und kristalline Anteile (siehe Struktureigenschaften von Kunststoffen), die entweder wirr verknäult oder parallel ordentlich angeordnet sind. Thermoplaste gehen innerhalb eines Temperaturintervalls vom weichen in den zähflüssigen Zustand über, wobei sie Schwingung geraten, sodass die zwischenmolekularen Kräfte überwunden werden. 
 ### Duroplaste
 In Duroplasten sind die Makromoleküle durch Elektronenpaarbindungen dreidimensional eng vernetzt. Beim Erhitzen bleibt die dreidimensionale Struktur erhalten, die Duroplasten werden weder weich noch zähflüssig, sondern verkohlen. Dies passiert erst bei etwa 300°C durch Aufspaltung der Elektronenpaarbindungen. Man muss duroplastische Werkstücke daher bereits in der fertigen Form herstellen oder mechanisch bearbeiten. 
 ### Elastomere
 Elastomere verhalten sich bei mechanischer Belastung wie Gummi, lassen sich also durch Zug oder Druck leicht verformen und kehren aufgrund ihrer Elastizität immer wieder in ihre Ursprungsform zurück. Die Struktur der Elastomere ist ähnlich der der Duroplasten (sie sind ebenfalls durch Elektronenpaarbindungen verknüpft), doch sind die Netzstrukturen viel weitmaschiger. 
 ![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG) <p>
 ### Strukturebenen
-### Stoffeigenschaften
+### Struktureigenschaften
 #### Taktizität
+Taktizität beschreibt die in Intervallen wiederkehrende Seitenkettenanordnung in Polymeren. Man unterscheidet:
+- Ataktische Anordnungen (keine wiederkehrenden Intervalle der Seitenketten)
+- Isotaktische Anordnungen (stets nach vorne oder nach hinten zeigende Seitenketten)
+- Syndiotaktische Anordnungen (abwechselnd nach vorn und hinten zeigende Seitenketten)
+Je gleichmäßiger die Anordnung der Seitenketten, desto einfacher ist die Ausbildung einer kristallinen Struktur. Die Kristallinität beeinflusst wiederum beispielsweise Härte, Sprödigkeit, Formbeständigkeit oder Schmelzpunkt eines Kunststoffs.
 #### Kettenlänge
 #### Seitenkettenart
 #### Verknüpfungsart
