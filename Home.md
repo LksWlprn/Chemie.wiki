@@ -220,7 +220,7 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 #### Potolysegrad
 #### Autoprotolyse
 ### Titrationskurven
-Bei einer starken Säure <p>
+Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(c) bzw c=10^-pH <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/titrationskurve_stark.gif) <p>
 Bei einer schwachen Säure <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/chemie_001500_titration_stark_schwach.png)
