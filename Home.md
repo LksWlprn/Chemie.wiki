@@ -220,6 +220,7 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 #### Potolysegrad
 #### Autoprotolyse
 ### Titrationskurven
+![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/chemie_001500_titration_stark_schwach.png)
 #### Anfangs-pH
 #### Halbäquivalenzpunkt
 #### Neutralpunkt
