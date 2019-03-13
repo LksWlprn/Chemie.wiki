@@ -181,6 +181,11 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 ### Elektrophile Addition
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
 ### I- und M-Effekt
+Induktiver Effekt 
+-	Das "Verschieben" von Elektronen zu einem anderen Atom hin (= positiver induktiver Effekt oder +I-Effekt) Schieben Elektronen von sich weg
+Oder
+-	Das "Abziehen" von Elektronen von einem andern Atom her (= negativer induktiver Effekt oder -I-Effekt) Ziehen Elektronen zu sich hin 
+Mesomerer Effekt
 ## Reaktionskinetik
 ### Kollisionstheorie
 In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununterbrochen bewegen und miteinander zusammenstoßen können. 
