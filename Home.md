@@ -52,7 +52,17 @@ In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmögli
 
 Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
 ## Enthalpie
+Man unterscheidet in der Thermodynamik zwischen drei Arten von Systemen, die mit der Umgebung (Universum) wechselwirken können:
+-	Offene Systeme: Stoffaustausch + Energieaustausch mit dem Universum
+-	Geschlossene Systeme: Energieaustausch mit dem Universum
+-	Isolierte Systeme: (Annährend) kein Austausch mit dem Universum
+Die betrachteten Systeme besitzen eine innere Energie U, welche eine Zustandsgröße und damit unabhängig vom Weg, auf dem sie erreicht wurde, ist. Die innere Energie ist z.B. von Druck, Temperatur, Konzentration und Masse abhängig. Wird sie verändert, entspricht die Energieänderung genau der mit dem Universum ausgetauschten Arbeit (W) und Wärme (Q):
+∆U=Q+W
+W ist die Volumenarbeit W = -p* A* ∆s = -p* ∆V
+Q ist die Wärme Q = ∆U-W = ∆U-p* ∆V, wobei -Q = ∆H die Enthalpie beschreibt. 
+Wird also Arbeit oder Wärme von einem System aufgenommen, nimmt die innere Energie des Systems zu. Ein Beispiel ist das Entladen einer Batterie, bei der das Batteriesystem innere Energie verliert, indem diese in Wärme und/oder Arbeit abgegeben wird. Ein anderes Beispiel sind Reaktionen, bei denen ein Gas entsteht, welches beispielsweise eine Kolben nach oben drücken kann, womit das System Volumenarbeit verrichtet. 
 ### Reaktionsenthalpie und Kalorimetrie
+Durch die Kalorimetrie wird die abgegebene oder aufgenommene Wärme eines Systems bei bestimmten Reaktionen in bestimmten Zeitintervallen gemessen. Über m* c* ∆T=Q kann die dabei umgewandelte Energie berechnen und darüber, wenn ∆H=Q/n gesetzt wird und W außer Acht gelassen wird.
 ### Bildungsenthalpie
 Die Bildungsenthalpie ist die Enthalpie, die bei der Bildung eines Mols eines Stoffes unter Standardbedingungen aus den Elementen des Stoffes frei wird bzw. umgesetzt wird. <p>
 **∆H=∑∆_f H(Produkte)-∑∆_f H(Edukte)** <p>
