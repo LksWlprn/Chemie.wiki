@@ -75,9 +75,9 @@ Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Struk
      -	Niedriger ist die Siedetemperatur <p>
 
 #### Cis/Trans-Isomerie
-●	Nur bei Doppelbindungen (Bsp.: Alkene)
-●	Relative Stellung von zwei Substituenten bezüglich einer Referenzebene 
-      - Cis-Isomerie: Beide Substituenten liegen auf der gleichen Seite der Referenzebene 
+●	Nur bei Doppelbindungen (Bsp.: Alkene) <p>
+●	Relative Stellung von zwei Substituenten bezüglich einer Referenzebene <p>
+      - Cis-Isomerie: Beide Substituenten liegen auf der gleichen Seite der Referenzebene <p>
       - Trans-Isomerie: Beide Substituenten liegen auf der entgegengesetzten Seite der Referenzebene 
 
 ## Aromaten
