@@ -135,7 +135,7 @@ Thermoplaste sind kettenförmig linear oder wenig verzweigte Makromoleküle, die
 ### Duroplaste
 In Duroplasten sind die Makromoleküle durch Elektronenpaarbindungen dreidimensional eng vernetzt. Beim Erhitzen bleibt die dreidimensionale Struktur erhalten, die Duroplasten werden weder weich noch zähflüssig, sondern verkohlen. Dies passiert erst bei etwa 300°C durch Aufspaltung der Elektronenpaarbindungen. Man muss duroplastische Werkstücke daher bereits in der fertigen Form herstellen oder mechanisch bearbeiten. 
 ### Elastomere
-Elastomere verhalten sich bei mechanischer Belastung wie Gummi, lassen sich also durch Zug oder Druck leicht verformen und kehren aufgrund ihrer Elastizität immer wieder in ihre Ursprungsform zurück. Die Struktur der Elastomere ist ähnlich der der Duroplasten (sie sind ebenfalls durch Elektronenpaarbindungen verknüpft, doch sind die Netzstrukturen viel weitmaschiger. 
+Elastomere verhalten sich bei mechanischer Belastung wie Gummi, lassen sich also durch Zug oder Druck leicht verformen und kehren aufgrund ihrer Elastizität immer wieder in ihre Ursprungsform zurück. Die Struktur der Elastomere ist ähnlich der der Duroplasten (sie sind ebenfalls durch Elektronenpaarbindungen verknüpft), doch sind die Netzstrukturen viel weitmaschiger. 
 ![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG) <p>
 ### Strukturebenen
 ### Stoffeigenschaften
