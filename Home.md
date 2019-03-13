@@ -75,6 +75,11 @@ Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Struk
      -	Niedriger ist die Siedetemperatur <p>
 
 #### Cis/Trans-Isomerie
+●	Nur bei Doppelbindungen (Bsp.: Alkene)
+●	Relative Stellung von zwei Substituenten bezüglich einer Referenzebene 
+      - Cis-Isomerie: Beide Substituenten liegen auf der gleichen Seite der Referenzebene 
+      - Trans-Isomerie: Beide Substituenten liegen auf der entgegengesetzten Seite der Referenzebene 
+
 ## Aromaten
 ### Mesomerie und Delokalisierung
 Mesomerie tritt immer auf, wenn keine eindeutige Valenzstrichformel für ein Molekül gefunden werden kann, da Valenzelektronen delokalisiert vorliegen. Das bedeutet, dass Elektronen nicht auf ihre herkömmlichen Orbitale beschränkt, sondern über mehrere Bindungen hinweg verteilt sind.
