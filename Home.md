@@ -139,6 +139,7 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 **Abbruchreaktion (Radikalverbrauch)**: Zum Abbruch der Kettenreaktion kommt es erst, wenn zwei Radikale miteinander reagieren. So können ein Halogenradikal und ein Halogenradikal, ein Alkanradikal und ein Alkanradikal oder ein Halogenradikal und ein Alkanradikal miteinander reagieren. <p>
 ![Radikalische Substitution](https://github.com/LksWlprn/Chemie/blob/master/radikalische-chlorierung-patrick-messner_original.jpg)
 ### Nucleophile Substitution
+![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/sn2_solvolyse.png)
 ### Elektrophile Addition
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
 ### I- und M-Effekt
