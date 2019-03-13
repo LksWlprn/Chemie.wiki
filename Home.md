@@ -257,8 +257,8 @@ Langkettige Kohlenwasserstoffatome werden beim Cracken in kurzkettige Kohlenwass
 ●	Hoch siedende Fraktionen werden unter Druck erhitzt (450°C bis 500°C)
 ●	Die langkettigen Kohlenwasserstoffmoleküle geraten durch die hohen Temperaturen in Schwingungen, dass einzelne C-C-Einfachbindungen aufbrechen
 ### Katalytisches Cracken
-●	Bei Gegenwart eines Katalysators (bei etwa 450°C)
+-	Bei Gegenwart eines Katalysators (bei etwa 450°C)
 🡪 Katalysator = senkt die Aktivierungsenergie, beschleunigt die Reaktion und wandelt sie nicht um
-●	Höheres Umwandlungsergebnis und bessere Qualität wird erreicht
-●	Es entsteht Ruß (schlägt sich auf den Katalysator nieder) und Kohlenwasserstoffmoleküle mit C=CDoppelbindungen
+-	Höheres Umwandlungsergebnis und bessere Qualität wird erreicht
+-	Es entsteht Ruß (schlägt sich auf den Katalysator nieder) und Kohlenwasserstoffmoleküle mit C=CDoppelbindungen
 
