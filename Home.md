@@ -56,7 +56,7 @@ Man unterscheidet in der Thermodynamik zwischen drei Arten von Systemen, die mit
 -	Offene Systeme: Stoffaustausch + Energieaustausch mit dem Universum
 -	Geschlossene Systeme: Energieaustausch mit dem Universum
 -	Isolierte Systeme: (Annährend) kein Austausch mit dem Universum <p>
-Die betrachteten Systeme besitzen eine innere Energie U, welche eine Zustandsgröße und damit unabhängig vom Weg, auf dem sie erreicht wurde, ist. Die innere Energie ist z.B. von Druck, Temperatur, Konzentration und Masse abhängig. Wird sie verändert, entspricht die Energieänderung genau der mit dem Universum ausgetauschten Arbeit (W) und Wärme (Q):
+Die betrachteten Systeme besitzen eine innere Energie U, welche eine Zustandsgröße und damit unabhängig vom Weg, auf dem sie erreicht wurde, ist (**Satz von Hess**). Die innere Energie ist z.B. von Druck, Temperatur, Konzentration und Masse abhängig. Wird sie verändert, entspricht die Energieänderung genau der mit dem Universum ausgetauschten Arbeit (W) und Wärme (Q):
 ∆U=Q+W
 W ist die Volumenarbeit W = -p* A* ∆s = -p* ∆V
 Q ist die Wärme Q = ∆U-W = ∆U-p* ∆V, wobei -Q = ∆H die Enthalpie beschreibt. 
