@@ -133,7 +133,7 @@ Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert m
 ### Duroplaste
 ### Elastomere
 ### Thermoplaste
-![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG)
+![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG) <p>
 a) Thermoplast <p>
 b) Duroplast <p>
 c) Elastomer
