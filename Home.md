@@ -56,7 +56,9 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Bildungsenthalpie
 ### Bindungsenthalpie
 ### Freie Enthalpie
+Die freie Enthalpie ∆G kann erklären, warum eine Reaktion freiwillig abläuft, indem sie Entropie und Enthalpie verknüpft. Wo für herkömmliche Reaktionsenthalpien die Begriffe **Exotherm** und **Endotherm** verwendet werden, nutzt man für die freie Enthalpie **Exergonisch** und **Endergonisch**. Ist eine Reaktion exergonisch läuft sie freiwillig ab. Die freie Enthalpie ist dann ∆G<0. Läuft eine Reaktion nicht freiwillig ab, ist die Reaktion endergonisch. Welche Enthalpien und Entropien für diese Fälle nötig sind, erklärt die **Gibbs-Helmholtz-Gleichung**:
 ![Freie Enthalpie](https://github.com/LksWlprn/Chemie/blob/master/gibbs-gleichung.jpg)
+Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu einem negativen Wert für ∆G bei, wonach also Reaktionen bei höheren Temperaturen und größerer Unordnung eher bestrebt sind freiwillig zu reagieren.
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
 ### Alkane
