@@ -225,7 +225,7 @@ Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(
 Bei einer schwachen Säure <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/chemie_001500_titration_stark_schwach.png)
 #### Anfangs-pH
-
+![Anfangs-pH](https://github.com/LksWlprn/Chemie/blob/master/anfangs%20ph.PNG)
 #### Halbäquivalenzpunkt (HÄP)
 pH=pK_s bei V(HÄP)=V(ÄP)/2
 #### Neutralpunkt
