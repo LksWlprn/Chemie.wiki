@@ -200,11 +200,11 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 ### Arrhenius-Gleichung
 ### Temperatureinfluss 
 ### Katalyse und Katalysatoren
-Wirkungsweise: Katalysatoren setzen die Aktivierungsenergie einer Reaktion herab, wodurch eine höhere Reaktionsgeschwindigkeit erreicht werden kann und liegen am Ende der Reaktion, die sie beschleunigen, wieder unverbraucht vor. <p>
-Wirkungsursachen: Katalysatoren bewirken, dass eine Reaktion auf einem anderen Reaktionsweg möglich wird, indem sie beispielsweise durch Polarisationseffekte die Bindung innerhalb eines Substrats schwächen. Nach der Kollisionstheorie wird der Weg des Katalysators präferiert, da er z.B.
+**Wirkungsweise**: Katalysatoren setzen die Aktivierungsenergie einer Reaktion herab, wodurch eine höhere Reaktionsgeschwindigkeit erreicht werden kann und liegen am Ende der Reaktion, die sie beschleunigen, wieder unverbraucht vor. <p>
+**Wirkungsursachen**: Katalysatoren bewirken, dass eine Reaktion auf einem anderen Reaktionsweg möglich wird, indem sie beispielsweise durch Polarisationseffekte die Bindung innerhalb eines Substrats schwächen. Nach der Kollisionstheorie wird der Weg des Katalysators präferiert, da er z.B.
 -	Eine kleinere Mindestenergie erfordert
 -	Eine höhere Wahrscheinlichkeit erfolgreicher Stöße bietet
--	Die Orientierung der Teilchen optimiert (Adsorption)
+-	Die Orientierung der Teilchen optimiert (**Adsorption**)
 
 ## Reaktionsgleichgewicht
 ### Massenwirkungsterm und Stoffumsatzberechnung
