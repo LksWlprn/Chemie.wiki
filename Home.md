@@ -145,6 +145,10 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 ### I- und M-Effekt
 ## Reaktionskinetik
 ### Kollisionstheorie
+In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununterbrochen bewegen und miteinander zusammenstoßen können. 
+- Eine Reaktion findet nur nach einer Teilchenkollision statt
+- Die Kollision führt nur zur Reaktion, wenn die Teilchen eine Mindestenergie E_min besitzen und in passender räumlicher Orientierung aufeinandertreffen
+- Je häufiger Kollisionen stattfinden, desto schneller ist die Gesamtreaktion
 ### Geschwindigkeitsgesetz
 ### Arrhenius-Gleichung
 ### Temperatureinfluss 
