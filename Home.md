@@ -235,6 +235,7 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### End-pH
 ### Puffer
 #### Henderson-Hasselbalch Gleichung
+![HHG](https://github.com/LksWlprn/Chemie/blob/master/Henderson%20Hasselbalch.PNG)
 ### Indikatoren
 ## Redoxreaktionen
 ### Galvanische Zelle
