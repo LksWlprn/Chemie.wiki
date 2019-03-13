@@ -134,6 +134,9 @@ Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert m
 ### Elastomere
 ### Thermoplaste
 ![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG)
+a) Thermoplast <p>
+b) Duroplast <p>
+c) Elastomer
 ### Strukturebenen
 ### Stoffeigenschaften
 #### Taktizität
