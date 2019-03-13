@@ -140,6 +140,7 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 ![Radikalische Substitution](https://github.com/LksWlprn/Chemie/blob/master/radikalische-chlorierung-patrick-messner_original.jpg)
 ### Nucleophile Substitution
 ### Elektrophile Addition
+![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
 ### I- und M-Effekt
 ## Reaktionskinetik
 ### Kollisionstheorie
