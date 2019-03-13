@@ -119,6 +119,13 @@ Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektron
 Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert mit den im Wasser gelösten Bromid-Ionen zu Bromwasserstoff, sodass Brombenzol zurückbleibt (Wasserstoff wurde also durch Brom ersetzt), welches wieder mesomeriestabilisiert ist.
 ### Zweitsubstitution
 ## Funktionelle-Gruppen
+### Amino-Gruppe
+### Carbonyl Gruppe
+### Carboxylat Ion
+### Carboxy Gruppe
+### Carboxyl Gruppe
+### Hydroxy Gruppe
+### Keto Gruppe
 ## Kunststoffe
 ### Polymerisation
 ### Polykondensation
