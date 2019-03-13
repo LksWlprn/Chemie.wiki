@@ -242,20 +242,20 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ## Kupferraffination
 ## Aluminiumgewinnung
 ## Erdöl und Erdgas (Cracken)
-●	Destillation liefert nur Gemische mit bestimmten Siedebereichen (Fraktionen)
-●	Vielzahl von Stoffen mit ähnlichen Siedetemperaturen
-●	Erdöl wird in einer Raffinerie verarbeitet
-●	Fraktionierte Destillation =Trennverfahren
-●	Rohöl wird in einem Röhrenofen auf etwa 400°C erhitzt, dabei entsteht ein Flüssigkeits-Dampf-Gemisch, das unter Atmosphärendruck in den ersten Destillationsturm geleitet wird
-●	Destillationsturm ist im Inneren stockwerkartig durch zahlreiche Zwischenböden unterteilt 
-●	An den Glockenböden kann der höher siedende Anteil des aufsteigenden Dampfes wieder kondensieren und auf den nächst tieferem Boden zurückfließen
-●	Rücklauf erhöht Reinheit der Produkte
-●	Mit der nach oben abnehmenden Temperatur sammeln sich die Bestandteile des Rohöls 
-●	Am „Kopf“ entweichen gasförmige Kohlenwasserstoffe <p>
+-	Destillation liefert nur Gemische mit bestimmten Siedebereichen (Fraktionen)
+-	Vielzahl von Stoffen mit ähnlichen Siedetemperaturen
+-	Erdöl wird in einer Raffinerie verarbeitet
+-	Fraktionierte Destillation =Trennverfahren
+-	Rohöl wird in einem Röhrenofen auf etwa 400°C erhitzt, dabei entsteht ein Flüssigkeits-Dampf-Gemisch, das unter Atmosphärendruck in den ersten Destillationsturm geleitet wird
+-	Destillationsturm ist im Inneren stockwerkartig durch zahlreiche Zwischenböden unterteilt 
+-	An den Glockenböden kann der höher siedende Anteil des aufsteigenden Dampfes wieder kondensieren und auf den nächst tieferem Boden zurückfließen
+-	Rücklauf erhöht Reinheit der Produkte
+-	Mit der nach oben abnehmenden Temperatur sammeln sich die Bestandteile des Rohöls 
+-	Am „Kopf“ entweichen gasförmige Kohlenwasserstoffe <p>
 Langkettige Kohlenwasserstoffatome werden beim Cracken in kurzkettige Kohlenwasserstoffverbindungen gespalten, sodass ein Stoffgemisch viele kurzkettiger und weniger langkettiger Kohlenwasserstoffe entsteht.
 ### Thermisches Cracken
-●	Hoch siedende Fraktionen werden unter Druck erhitzt (450°C bis 500°C)
-●	Die langkettigen Kohlenwasserstoffmoleküle geraten durch die hohen Temperaturen in Schwingungen, dass einzelne C-C-Einfachbindungen aufbrechen
+-	Hoch siedende Fraktionen werden unter Druck erhitzt (450°C bis 500°C)
+-	Die langkettigen Kohlenwasserstoffmoleküle geraten durch die hohen Temperaturen in Schwingungen, dass einzelne C-C-Einfachbindungen aufbrechen
 ### Katalytisches Cracken
 -	Bei Gegenwart eines Katalysators (bei etwa 450°C)
 🡪 Katalysator = senkt die Aktivierungsenergie, beschleunigt die Reaktion und wandelt sie nicht um
