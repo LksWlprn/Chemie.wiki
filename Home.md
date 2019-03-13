@@ -56,6 +56,7 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Bildungsenthalpie
 ### Bindungsenthalpie
 ### Freie Enthalpie
+![Freie Enthalpie](https://github.com/LksWlprn/Chemie/blob/master/gibbs-gleichung.jpg)
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
 ### Alkane
