@@ -55,7 +55,7 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Reaktionsenthalpie und Kalorimetrie
 ### Bildungsenthalpie
 Die Bildungsenthalpie ist die Enthalpie, die bei der Bildung eines Mols eines Stoffes unter Standardbedingungen aus den Elementen des Stoffes frei wird bzw. umgesetzt wird. <p>
-**∆H=∑∆_f H(Produkte)-∑∆_f H(Edukte)**
+**∆H=∑∆_f H(Produkte)-∑∆_f H(Edukte)** <p>
 Die Standardbildungsenthalpien sind dem Tafelwerk zu entnehmen. Elemente haben eine Standardbildungsenthalpie von 0 kJ/mol.
 ### Bindungsenthalpie
 Bindungsenthalpien können grob zur Einschätzung der Gesamtenthalpie einer Reaktion genutzt werden, sind jedoch ungenau, da sie beispielsweise nicht beachten, dass Kohlenstoffatome an verschiedenen Positionen in einem Alkan unterschiedliche Bindungsenthalpien besitzen müssten. Um die Reaktionsenthalpie zu berechnen, müssen alle Bindungsenthalpien der beteiligten Edukte auf der einen und der Produkte auf der anderen Seite addiert werden (es ist auch auf die Stöchiometrie der Reaktionsgleichung zu achten), wonach die Bindungsenthalpien der Edukte von den Bindungsenthalpien der Produkte subtrahiert werden: <p>
