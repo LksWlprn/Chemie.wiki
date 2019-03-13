@@ -69,10 +69,10 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 ### Isomerie
 Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Strukturformel und in ihren Eigenschaften.
 #### Konstitutionsisomerie
-●	Je stärker die Verzweigung ist, desto …
-     -	Kleiner wird die Oberfläche (nähert sich der Kugelform an)
-     -	Schwächer sind die Van-der-Waals-Kräfte
-     -	Niedriger ist die Siedetemperatur 
+●	Je stärker die Verzweigung ist, desto … <p>
+     -	Kleiner wird die Oberfläche (nähert sich der Kugelform an) <p>
+     -	Schwächer sind die Van-der-Waals-Kräfte <p>
+     -	Niedriger ist die Siedetemperatur <p>
 
 #### Cis/Trans-Isomerie
 ## Aromaten
