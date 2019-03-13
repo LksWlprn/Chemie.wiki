@@ -191,6 +191,7 @@ Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen. <p>
 Induktiver Effekt 
 -	Das "Verschieben" von Elektronen zu einem anderen Atom hin (= **positiver induktiver Effekt** oder +I-Effekt) Schieben Elektronen von sich weg
 -	Das "Abziehen" von Elektronen von einem andern Atom her (= **negativer induktiver Effekt** oder -I-Effekt) Ziehen Elektronen zu sich hin  <p>
+
 Mesomerer Effekt
 ## Reaktionskinetik
 ### Kollisionstheorie
