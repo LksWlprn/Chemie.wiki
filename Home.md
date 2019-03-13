@@ -234,7 +234,7 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ## Gaschromatografie
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
-## Schwefelsäure Herstellung
+## Kontaktverfahren (Schwefelsäure Herstellung)
 ## Chlor-Alkali Elektrolyse
 ### Membranverfahren
 ### Diaphragmaverfahren
