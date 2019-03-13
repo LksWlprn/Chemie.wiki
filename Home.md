@@ -29,9 +29,9 @@ Chemie Abitur Inhaltsübersicht:
 - [Chemieindustrie-Verfahren](#Chemieindustrie-Verfahren)
 
 # Atommodell
-## Schalenmodell (1)
+## Schalenmodell
 Nach dem Schalenmodell befinden sich Elektronen in der Atomhülle auf unterschiedlichen Schalen, die einen bestimmten Abstand vom Atomkern und eine bestimmte Energie haben. Zwischen den Schalen liegen Energiesprünge, die sich in der Ionisierungsenergie messen lassen, welche die Bindungsenergien der Elektronen an den Atomkern liefert. Entfernt man aus der äußersten Schale eines Atoms Elektronen, ist die Ionisierungsenergie recht klein, entfernt man ein weiteres Elektron aus dieser Schale, steigt die Ionisierungsenergie etwas an, entfernt man nun aus der darunterliegenden Schale ein Elektron, benötigt man mit einem großen Energiesprung noch sehr viel mehr Energie. Daher entwarf man das Schalenmodell, bei dem sich 2n² Elektronen in einer beliebigen Schale n befinden können. n sind ganze positive Zahlen, die jeweils für die erste, zweite, dritte etc. Schale stehen. Die Schalen sind alphabetisch geordnet, wobei die innerste Schale die K-Schale ist und darüber L-, M-, N-, O-, P- und Q-Schalen liegen können. 
-## Orbitale (1)
+## Orbitale
 Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wolfgang Paulis und Paul Diracs ergeben sich sogenannte Quantenzahlen, durch die den Elektronen im Atom bestimmte Orbitale zugeordnet werden können. Jedes Elektron in der Atomhülle kann durch vier Quantenzahlen beschrieben werden und nur ein Elektron darf genau die ihm zugeordneten Quantenzahlen besitzen. Die Schalen beschreiben die Hauptquantenzahl (n), wobei für die K-Schale n=1, für die L-Schale n=2 und so weiter. Die Nebenquantenzahl l spezifiziert genauer das Orbital, wobei innerhalb der Schalen jeweils die Orbitale s (l=0), p (l=1), d (l=2) und f (l=3) existieren können. Es gilt, dass l stets eine kleinere Zahl ist, als n. Die dritte Quantenzahl m ist die Magnetquantenzahl, die die Orientierung eines Orbitals in die Achsen x, y und z angibt und im Bereich von -l bis l liegen kann. Schließlich kann jedes Orbital einer bestimmten Orientierung jeweils zwei Elektronen beherbergen, die die Spinquantenzahlen ↑ (+1/2) und ↓ (-1/2) besitzen können. Jedes Atom strebt einen Zustand an, in dem auf dem äußersten Orbital, zwei Elektronen (Valenzelektronen) vorhanden sind, da sie zu zweit eine energetisch günstigere Konstellation bieten. Die Valenzelektronen auf der äußersten Schale eines Atoms stehen für Bindungen bereit. Wenn sich die Orbitale zweier Atome überlappen, werden die Elektronen automatisch im überlappenden Bereich gehalten und es entsteht eine kovalente Bindung. <p>
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
@@ -83,7 +83,7 @@ Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Struk
       - **Trans-Isomerie**: Beide Substituenten liegen auf der entgegengesetzten Seite der Referenzebene 
 
 ## Aromaten
-### Mesomerie und Delokalisierung (7)
+### Mesomerie und Delokalisierung
 Mesomerie tritt immer auf, wenn keine eindeutige Valenzstrichformel für ein Molekül gefunden werden kann, da Valenzelektronen delokalisiert vorliegen. Das bedeutet, dass Elektronen nicht auf ihre herkömmlichen Orbitale beschränkt, sondern über mehrere Bindungen hinweg verteilt sind.
 In Aromaten bilden Sigma-Elektronen die Bindungen, während die Orbitale der Pi-Elektronen senkrecht dazu parallel angeordnet sind und zu einem Ring verschmelzen, über den sie delokalisiert sind.
 Ein Molekül ist aromatisch, wenn es <p>
