@@ -227,7 +227,7 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
 | Einflussgröße  | Erhöhung      | Verminderung        |
-| -------------  | ------------- | ------------        |
+| -------------  | ------------- | ------------------- |
 | Konzentration  | Content Cell  | Content             |
 | Temperatur     | Content Cell  |        Content      |
 | Druck          | Content Cell  |           Content   |
