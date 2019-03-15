@@ -219,11 +219,12 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Prinzip von Le Chatelier
 ## Säure-Base-Gleichgewichte
 ### Akzeptor-Donator Prinzip
+Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine Säure und daher ein Protonendonator. Ein Protonenakzeptor hingegen besitzt die Fähigkeit, ein Proton aufzunehmen und wird als Base bezeichnet. Säure/Base Reaktionen lassen sich nach diesem Modell als Protonenübergänge beschreiben. Einen Protonenübergang bezeichnet man als Protolyse.
 ### pH, pOH, pKS, PKB
 ### Massenwirkungsterm und Ionen-Produkt des Wassers
 ### Protolyse
 #### Potolysegrad
-#### Autoprotolyse
+#### Autoprotolyse und Ampholyte
 ### Titrationskurven
 Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(c) bzw c=10^-pH <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/titrationskurve_stark.gif) <p>
