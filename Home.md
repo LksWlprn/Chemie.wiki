@@ -41,7 +41,16 @@ Die Elektronegativität wird genutzt, um die Fähigkeit eines Elements innerhalb
 Je größer die Differenz der Elektronegativität eines Bindungspartners zu einem anderen Bindungspartner, desto stärker die Polarisation und desto stärker die Wechselwirkung. 
 
 ## Edelgaskonfiguration
+Atome streben eine Elektronenkonfiguration an, in der ihre Hüllen in einem besonders stabiles Zustand existieren, was möglich wird, wenn die Elektronenzahl derer von den nächstgelegenen Edelgasen entspricht. Man spricht auch von der Oktettregel, da in der äußeren Hülle ab der zweiten Periode ein Zustand mit acht Elektronen angestrebt wird. Die Atome erreichen diesen Zustand durch kovalente Bindungen, innerhalb derer zwei Atome mehrere Elektronen teilen. Sauerstoff benötigt zum Edelgaszustand beispielsweise zwei weitere Elektronen. Daher geht es mit sich selbst als elementarer Sauerstoff eine Doppelbindung ein, bei dem jedes Sauerstoffatom die zusätzlichen zwei Elektronen erhält, die es zur Edelgaskonfiguration benötigt. 
 ## Oxidationszahlen
+Die Oxidationszahl gibt die Ladungszahl eines Teilchens innerhalb eines Moleküls an, wenn es als einzelnes einatomiges Ion vorliegen würde. 
+1.	Atome im elementaren Zustand haben immer die Oxidationszahl 0 (z. B. I2, C, O2, P4, S8; 0 ist aber auch in Verbindungen mit anderen Elementen möglich).
+2.	Bei einatomigen Ionen entspricht die Oxidationszahl der Ionenladung (z. B. Cu2+ hat die Oxidationszahl +2, Ag+ hat die Oxidationszahl +1).
+3.	Die Summe der Oxidationszahlen aller Atome einer mehratomigen neutralen Verbindung ist gleich 0.
+4.	Die Summe der Oxidationszahlen aller Atome eines mehratomigen Ions ist gleich der Gesamtladung dieses Ions.
+5.	Bei kovalent formulierten Verbindungen (so genannten Valenzstrichformeln, Lewis-Formeln) wird die Verbindung formal in Ionen aufgeteilt. Dabei wird angenommen, dass die an einer Bindung beteiligten Elektronen vom elektronegativeren Atom vollständig übernommen werden.
+6.	Die meisten Elemente können in mehreren Oxidationsstufen auftreten. Meistens (außer in Metallverbindungen) tritt Wasserstoff mit einer Oxidationszahl von +1 und Sauerstoff mit einer Oxidationszahl von -2 auf (außer in Verbindung mit Fluor -> +2 und in H2O2 -> -1).
+
 # Energie
 ## Entropie
 Entropie ist ein Maß der Unordnung in einem System und nimmt universell zu, kann lokal jedoch durch Abgabe von Wärme sinken. Diese Wärme führt in der Umgebung allerdings stets zu einer größeren Entropiezunahme, als die im lokalen System stattfindende Entropieabnahme. Die Entropie ist definiert als <p>
