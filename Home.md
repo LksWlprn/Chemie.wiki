@@ -242,9 +242,9 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 RGT-Regel (van’t-Hoffsche Regel): <p>
 Bei einer Temperaturerhöhung um 10K nimmt die Geschwindigkeit einer chemischen Reaktion um den Faktor 2 bis 4 zu! <p>
 Die stoßtheoretische Simulation „Gas in a box“ zeigt:
-●	Anteil langsamer, mittelschneller und schneller Teilchen ist stabil (Teilchen sind unterschiedlich schnell)
-●	Temperaturänderungen werden auf molekularer Ebene durch andere Anfangsgeschwindigkeiten simuliert
-●	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel zu!
+-	Anteil langsamer, mittelschneller und schneller Teilchen ist stabil (Teilchen sind unterschiedlich schnell)
+-	Temperaturänderungen werden auf molekularer Ebene durch andere Anfangsgeschwindigkeiten simuliert
+-	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel zu!
 
 ### Katalyse und Katalysatoren
 **Wirkungsweise**: Katalysatoren setzen die Aktivierungsenergie einer Reaktion herab, wodurch eine höhere Reaktionsgeschwindigkeit erreicht werden kann und liegen am Ende der Reaktion, die sie beschleunigen, wieder unverbraucht vor. <p>
