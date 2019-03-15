@@ -147,9 +147,14 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 ### Keto Gruppe
 ## Kunststoffe
 ### Polymerisation
+Diese Reaktion läuft nur mit ungesättigten Monomeren, die also Doppel- oder Dreifachbindungen besitzen, welche in einer Kettenreaktion aufgespalten werden. Initiatoren sind Radikale, die die Mehrfachbindung angreifen, was zur Radikalischen Polymerisation führt, wobei auch andere uninteressantere Polymerisationen, wie die kationische und anionische Polymerisation existieren. 
 ![Radikalische Polymerisation](https://github.com/LksWlprn/Chemie/blob/master/radikalische_polymerisation.jpg)
 ### Polykondensation
+Diese Reaktion läuft nur mit Monomeren ab, die zwei funktionelle oder mehr Gruppen besitzen, die unter Abspaltung von Wasser, Halogenwasserstoff oder Alkohol reagieren. Durch bifunktionelle Monomere entsteht ein dreidimensionales Netz. Beispiele für Kunststoffe, die durch Polykondensation entstehen, sind Polyamide, Phenoplaste oder Polyester. 
 ### Polyaddition
+Die Reaktion läuft über Monomere mit zwei oder mehr funktionellen Gruppen ab, ohne dass ein Molekül dabei abgespalten wird. An eine Doppelbindung kann demnach ein anderes Monomer binden, um einen Thermoplasten oder Duroplasten zu bilden.
+Beispiel für einen Kunststoff, der durch Polyaddition entsteht, ist Polyurethan.
+
 ### Thermoplaste
 Thermoplaste sind kettenförmig linear oder wenig verzweigte Makromoleküle, die nicht untereinander vernetzt, sondern nur durch Wechselwirkungen (z.B. van-der-Waals Kräfte oder Wasserstoffbrücken) zusammengehalten werden. Die Moleküle sind sehr lang und besitzen amorphe und kristalline Anteile (siehe Struktureigenschaften von Kunststoffen), die entweder wirr verknäult oder parallel ordentlich angeordnet sind. Thermoplaste gehen innerhalb eines Temperaturintervalls vom weichen in den zähflüssigen Zustand über, wobei sie Schwingung geraten, sodass die zwischenmolekularen Kräfte überwunden werden. 
 ### Duroplaste
