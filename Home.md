@@ -314,6 +314,7 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 - Luft (N2 + O2)
 - Wasser (H2O)
 - Methan (CH4) <p>
+
 **Ablauf**: <p>
 1. Herstellung Synthesegemisch (Primär-& Sekundärreformer)
 2. eigentliche Ammoniaksynthese (und Aufbereitung des Produktgemisches)
