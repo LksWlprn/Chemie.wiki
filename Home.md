@@ -226,6 +226,12 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Gleichgewichtskonstante
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
+| Einflussgrößen  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 | Einflussgröße | Erhöhung      | Verminderung |
 | ------------- | ------------- | ------------ |
 | Konzentration | Content Cell  | Content      |
