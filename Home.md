@@ -303,6 +303,18 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ## Gaschromatografie
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
+**Ziel**: Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff als Grundchemikalie für die Herstellung von Düngemitteln (ungefähr 80%) und anderen Stickstoffverbindungen (zum Beispiel Sprengstoffe, organische N-Verbindungen, …) <p>
+**Problem**: <p>
+- chemische Reaktionsträgheit des Luftstickstoffes (Bindungsenthalpie von circa 1 MJ/mol)
+- Prozesstechnisch: Gleichgewichtseinflüsse gegensätzlich (p, T)
+- Edukte im richtigen Zahlenverhältnis
+**Ressourcen**: <p>
+- Luft (N2 + O2)
+- Wasser (H2O)
+- Methan (CH4) <p>
+**Ablauf**: <p>
+1. Herstellung Synthesegemisch (Primär-& Sekundärreformer)
+2. eigentliche Ammoniaksynthese (und Aufbereitung des Produktgemisches)
 ## Kontaktverfahren (Schwefelsäure Herstellung)
 ## Chlor-Alkali Elektrolyse
 ### Membranverfahren
