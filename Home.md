@@ -206,6 +206,8 @@ Induktiver Effekt
 -	Das "Abziehen" von Elektronen von einem andern Atom her (= **negativer induktiver Effekt** oder -I-Effekt) Ziehen Elektronen zu sich hin  <p>
 
 Mesomerer Effekt
+-	Positiver M-Effekt: Ein delokalisiertes freies Elektronenpaar, dass so umklappt, dass es die Elektronendichte bei einem bzw. mehreren anderen Atomen erhöht
+-	Negativer M-Effekt: Eine Doppel- oder Dreifachbindung, die so umklappt, dass sie zu einem freien Elektronenpaar wird und in einem bzw. mehreren anderen Atomen die Elektronendichte verringert
 ## Reaktionskinetik
 ### Kollisionstheorie
 In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununterbrochen bewegen und miteinander zusammenstoßen können. 
