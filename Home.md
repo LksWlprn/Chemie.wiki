@@ -271,7 +271,7 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### Redoxpotenziale
 #### Nernstgleichung
 Weicht die Konzentration einer Redoxreaktion in einer galvanischen Zelle von den Standardwerten (1 mol/l) ab, kann zur Berechnung des Elektrodenpotenzials die Nernstgleichung verwendet werden:
-![Nernst]()
+![Nernst](https://github.com/LksWlprn/Chemie/blob/master/NernstscheGleichung.png)
 #### Bewertungskriterien für Batterien
 - Energiedichte (Energie pro Masse)
 - Spezifische Energie (Energie pro Volumen)
