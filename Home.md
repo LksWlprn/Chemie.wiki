@@ -157,8 +157,8 @@ Je länger die Ketten der Makromoleküle sind, desto stärkere mehr Oberfläche 
 Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen bestehen, die untereinander Bindungen eingehen können. Je mehr funktionelle Gruppen, desto stärker die Bindungen der Seitenketten und desto stabiler der Kunststoff. Ohne funktionelle Gruppen können Seitenketten Wechselwirkungen ausbilden, die je nach Stärke der Wechselwirkung weiche bis harte Kunststoffe bilden können.
 ### Beispiele und Einsatzgebiete
 ## Naturstoffe
-### Kohlenhydrate
-### Proteine
+### Kohlenhydrate (Mono-, Di- und Polysaccharide)
+### Peptide und Proteine
 ### Lipide
 ### (Tenside)
 ## Wechselwirkungen
