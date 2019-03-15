@@ -239,6 +239,8 @@ Warum lässt sich ein Geschwindigkeitsgesetz nicht einfach aus der Reaktion able
 Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementarreaktionen, ab. Die langsamste dieser Elementarreaktionen ist der „Flaschenhals“ und bestimmt die Geschwindigkeit der Reaktion. Man spricht vom geschwindigkeitsbestimmenden Schritt.
 ### Arrhenius-Gleichung
 ### Temperatureinfluss 
+RGT-Regel (van’t-Hoffsche Regel): <p>
+Bei einer Temperaturerhöhung um 10K nimmt die Geschwindigkeit einer chemischen Reaktion um den Faktor 2 bis 4 zu!
 ### Katalyse und Katalysatoren
 **Wirkungsweise**: Katalysatoren setzen die Aktivierungsenergie einer Reaktion herab, wodurch eine höhere Reaktionsgeschwindigkeit erreicht werden kann und liegen am Ende der Reaktion, die sie beschleunigen, wieder unverbraucht vor. <p>
 **Wirkungsursachen**: Katalysatoren bewirken, dass eine Reaktion auf einem anderen Reaktionsweg möglich wird, indem sie beispielsweise durch Polarisationseffekte die Bindung innerhalb eines Substrats schwächen. Nach der Kollisionstheorie wird der Weg des Katalysators präferiert, da er z.B.
