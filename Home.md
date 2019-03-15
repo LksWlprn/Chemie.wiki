@@ -157,10 +157,10 @@ In Duroplasten sind die Makromoleküle durch Elektronenpaarbindungen dreidimensi
 Elastomere verhalten sich bei mechanischer Belastung wie Gummi, lassen sich also durch Zug oder Druck leicht verformen und kehren aufgrund ihrer Elastizität immer wieder in ihre Ursprungsform zurück. Die Struktur der Elastomere ist ähnlich der der Duroplasten (sie sind ebenfalls durch Elektronenpaarbindungen verknüpft), doch sind die Netzstrukturen viel weitmaschiger. 
 ![Strukturübersicht](https://github.com/LksWlprn/Chemie/blob/master/Unbenannt.PNG) <p>
 ### Strukturebenen
-Es gibt verschiedene Strukturebenen der Chemie, die zum besseren Verständnis beitragen:
-Monomerebene: Auf der molekularen Ebene sind Polaritäten und die Arten den Verknüpfung entscheidend für die Eigenschaften eines Stoffs. <p>
-Polymerebene: Auf Kettenebene sind Taktizität, Kettenlänge und die Wechselwirkungen der Makromoleküle ausschlaggebend für deren Eigenschaften. <p>
-Mikroskopische Ebene: Außerdem muss die Anordnung der Polymere betrachtet werden und ob diese amorphe oder kristalline Strukturen bilden.
+Es gibt verschiedene Strukturebenen der Chemie, die zum besseren Verständnis beitragen: <p>
+**Monomerebene**: Auf der molekularen Ebene sind Polaritäten und die Arten den Verknüpfung entscheidend für die Eigenschaften eines Stoffs. <p>
+**Polymerebene**: Auf Kettenebene sind Taktizität, Kettenlänge und die Wechselwirkungen der Makromoleküle ausschlaggebend für deren Eigenschaften. <p>
+**Mikroskopische Ebene**: Außerdem muss die Anordnung der Polymere betrachtet werden und ob diese amorphe oder kristalline Strukturen bilden.
 ### Struktureigenschaften
 #### Taktizität
 Taktizität beschreibt die in Intervallen wiederkehrende Seitenkettenanordnung in Polymeren. Man unterscheidet:
