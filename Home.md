@@ -284,7 +284,7 @@ pH=pK_s bei V(HÄP)=V(ÄP)/2
 #### Neutralpunkt
 pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### Äquivalenzpunkt (ÄP)
-![Äquivalenzpunkt](https://github.com/LksWlprn/Chemie/blob/master/%C3%84quivalenzpunkt.PNG)
+![Äquivalenzpunkt](https://github.com/LksWlprn/Chemie/blob/master/abcdefghij.PNG)
 #### End-pH
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
 ### Puffer
