@@ -36,6 +36,10 @@ Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wo
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
 ## Elektronegativität
+Die Elektronegativität wird genutzt, um die Fähigkeit eines Elements innerhalb einer Bindung Elektronen an sich zu ziehen, zu beschreiben. Die Elektronegativität wird umso größer, je weniger Elektronen einem Element zur Edelgaskonfiguration fehlen, wie man in dieser Übersicht erkennen kann:
+![Elektronegativität]()
+Je größer die Differenz der Elektronegativität eines Bindungspartners zu einem anderen Bindungspartner, desto stärker die Polarisation und desto stärker die Wechselwirkung. 
+
 ## Edelgaskonfiguration
 ## Oxidationszahlen
 # Energie
