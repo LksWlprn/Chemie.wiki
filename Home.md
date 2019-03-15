@@ -147,6 +147,7 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 ### Keto Gruppe
 ## Kunststoffe
 ### Polymerisation
+![Radikalische Polymerisation](https://github.com/LksWlprn/Chemie/blob/master/radikalische_polymerisation.jpg)
 ### Polykondensation
 ### Polyaddition
 ### Thermoplaste
