@@ -115,6 +115,12 @@ Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektron
 ![Sigma Komplex](https://github.com/LksWlprn/Chemie/blob/master/abb07.gif) <p>
 Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert mit den im Wasser gelösten Bromid-Ionen zu Bromwasserstoff, sodass Brombenzol zurückbleibt (Wasserstoff wurde also durch Brom ersetzt), welches wieder mesomeriestabilisiert ist.
 ### Zweitsubstitution
+Bei bereits substituierten Aromaten, also beispielsweise bei Benzolringen mit einer Aminogruppe (Anilin), kann eine zweite Substitution erreicht werden, deren Position am Aromaten durch den Erstsubstituenten dirigiert wird. Möglich sind dabei 
+-	**Ortho**
+-	**Meta**
+-	**Para**
+Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen können, erzeugen dort eine negative Ladung an der Ortho- und Paraposition, weshalb diese vom einem elektronenliebenden Elektrophil bevorzugt werden. Ein Zweitsubstituent würde also an diesen Positionen mit höherer Wahrscheinlichkeit reagieren. Bei Erstsubstituenten, die Elektronen aus dem Ring entziehen, führen zu eine positiven Ladung an der Ortho- und Paraposition, weshalb es bei einem elektrophilen Angriff unwahrscheinlicher ist, dass ein Elektrophil dort angreift und somit die Metaposition favorisiert wird. <p>
+**Ursache**: Die Wirkung der funktionellen Gruppen im Aromaten wird durch deren **M- und I-Effekt** bestimmt (siehe Abschnitte zum M- und I-Effekt). Der M-Effekt ist in aromatischen Systemen dem I-Effekt überlegen. Das bedeutet, wenn eine funktionelle Gruppe einen positiven M-Effekt hat, der die Elektronendichte im Ring erhöht, aber einen negativen I-Effekt, der die Elektronendichte im Ring verringert, ist der M-Effekt stärker und die Gesamtwirkung ist eine höhere Elektronendichte im Ring. Beispiele dafür sind NH2 (Anilin), OH (Phenol) oder OR, wobei R für einen Rest steht. Durch den M-Effekt wird also die Position des Zweitsubstituenten dirigiert. Im Fall von Alkylresten gibt es keinen M-Effekt, weshalb hier der I-Effekt den Zweitsubstituenten dirigiert. Alkylreste haben einen positiven I-Effekt, der die Elektronendichte im Ring erhöht, sodass eine Para- und Orthoposition bevorzugt wird. Beispiele, bei denen der negative M-Effekt zur Favorisierung der Metaposition führt, sind NO2, CHO, SO3H, COOH oder COOR, wobei R für einen Rest steht.
 
 ## Funktionelle-Gruppen
 ### Amino-Gruppe
