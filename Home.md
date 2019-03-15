@@ -1,7 +1,3 @@
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 Die Themen in der Übersicht werden nach ihrer Wichtigkeit von 0 bis 10 gewertet, wo 0 unwichtig und 10 besonders wichtig sind. Die Bewertung ist hinter der Themenüberschrift zu finden.
 
 Chemie Abitur Inhaltsübersicht:
@@ -230,11 +226,11 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Gleichgewichtskonstante
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
-| Einflussgröße  | Erhöhung      | Verminderung |
-| -------------  | ------------- | ------------ |
-| Konzentration  | Content Cell  |              |
-| Temperatur     | Content Cell  |              |
-| Druck          | Content Cell  |              |
+| Einflussgröße  | Erhöhung      | Verminderung        |
+| -------------  | ------------- | ------------        |
+| Konzentration  | Content Cell  | Content             |
+| Temperatur     | Content Cell  |        Content      |
+| Druck          | Content Cell  |           Content   |
 ## Säure-Base-Gleichgewichte
 ### Akzeptor-Donator Prinzip
 Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine Säure und daher ein Protonendonator. Ein Protonenakzeptor hingegen besitzt die Fähigkeit, ein Proton aufzunehmen und wird als Base bezeichnet. Säure/Base Reaktionen lassen sich nach diesem Modell als Protonenübergänge beschreiben. Einen Protonenübergang bezeichnet man als Protolyse.
