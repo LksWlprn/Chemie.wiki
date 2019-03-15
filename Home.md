@@ -227,11 +227,12 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
 
-| Einflussgröße | Erhöhung      | Verminderung |
-| ------------- | ------------- | ------------ |
-| Konzentration | Content Cell  | Content      |
-| Temperatur    | Content Cell  | Content      |
-| Druck         | Content Cell  | Content      |
+| Einflussgröße | Erhöhung                                                            | Verminderung |
+| ------------- | ------------------------------------------------------------------- | ------------ |
+| Temperatur    | Verlagerung in Richtung endothermer Reaktion                        | in Richtung exothermer Reaktion |
+| Druck         | Verlagerung in Richtung der Seite mit weniger Gasteilchen           | in Richtung der Seite mit mehr Gasteilchen |
+| Konzentration | **Edukte**: Produktkonz. steigen; **Produkte**: Eduktkonz. steigen  | Edukte: Produktkonz. sinkt
+Produkte: Eduktkonz. sinkt |
 ## Säure-Base-Gleichgewichte
 ### Akzeptor-Donator Prinzip
 Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine Säure und daher ein Protonendonator. Ein Protonenakzeptor hingegen besitzt die Fähigkeit, ein Proton aufzunehmen und wird als Base bezeichnet. Säure/Base Reaktionen lassen sich nach diesem Modell als Protonenübergänge beschreiben. Einen Protonenübergang bezeichnet man als Protolyse.
