@@ -108,18 +108,8 @@ Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu eine
 ## Stoffklassen
 ![Stoffklassen](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen.PNG)
 ![Stoffklassen2](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen%202.PNG)
-### Alkane
-### Alkene und Alkine
 #### Markownikow-Regel
-### Alkanale (Aldehyde)
-### Alkanole (Alkohole)
-### Amine
-### Aminosäuren
-### Carbonsäuren
-### Ester
-### Ether
-### Halogenkohlenwasserstoffe
-### Ketone
+Die Regel besagt, dass bei der Anlagerung von Halogenwasserstoffen an asymmetrische Alkene das Wasserstoffatom **immer an das bereits wasserstoffreichere Kohlenstoffatom gebunden wird**. Das Halogenatom wird dementsprechend an das wasserstoffärmere, also höher substituierte Kohlenstoffatom gebunden. Bei der Addition von Wasser ist derselbe Effekt zu beobachten: Das H-Atom wird an das niedriger substituierte Kohlenstoffatom gebunden, die OH-Gruppe an das höher substituierte.
 ### Isomerie
 Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Strukturformel und in ihren Eigenschaften.
 #### Konstitutionsisomerie
@@ -217,6 +207,7 @@ Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen beste
 -	Wichtig: Nicht jeder Kunststoff aus nachwachsenden Rohstoffen ist biologisch abbaubar. Ebenso sind biologisch abbaubare Kunststoffe nicht immer biobasiert sondern können auch aus fossilen Rohstoffen hergestellt sein.
 
 ## Naturstoffe
+### Aminosäuren
 ### Kohlenhydrate (Mono-, Di- und Polysaccharide)
 ### Peptide und Proteine
 ### Lipide
