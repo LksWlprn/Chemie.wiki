@@ -344,6 +344,19 @@ Das Gleichgewicht ist dynamisch!
 ### Akzeptor-Donator Prinzip
 Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine Säure und daher ein Protonendonator. Ein Protonenakzeptor hingegen besitzt die Fähigkeit, ein Proton aufzunehmen und wird als Base bezeichnet. Säure/Base Reaktionen lassen sich nach diesem Modell als Protonenübergänge beschreiben. Einen Protonenübergang bezeichnet man als Protolyse.
 ### pH, pOH, pKS, PKB
+Der pH-Wert ist die Maßzahl für den basischen oder sauren Charakter einer Lösung und definiert als der negative dekadische Logarithmus der Konzentration der Wasserstoff-Ionen bzw. Oxonium-Ionen. Je weniger Wasserstoff-Ionen in einer Lösung vorhanden sind, desto größer ist der pH-Wert. <p>
+	Wertebereiche:
+-	pH < 7 entspricht einer Lösung mit saurer Wirkung 
+-	pH = 7 entspricht einer neutralen Lösung 
+-	pH > 7 entspricht einer alkalischen Lösung (basische Wirkung) 
+<p>
+
+	pH-Wert  = - log [c(H3O+)] <p>
+	Beispiel:
+-	0,001 [mol/L] = 10-3 [mol/L]
+-	log (0,001) = -3   (aber – log)
+-	pH = 3
+
 ### Massenwirkungsterm und Ionen-Produkt des Wassers
 ### Protolyse
 #### Potolysegrad
