@@ -403,13 +403,16 @@ Bei einer schwachen Säure <p>
 #### Anfangs-pH
 ![Anfangs-pH](https://github.com/LksWlprn/Chemie/blob/master/enph.PNG)
 #### Halbäquivalenzpunkt (HÄP)
+Am Halbäquivalenzpunkt liegen die korrespondierenden schwachen Säuren und Basen zu gleichen Konzentrationen vor.
 pH=pK_s bei V(HÄP)=V(ÄP)/2
 #### Neutralpunkt
 pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### Äquivalenzpunkt (ÄP)
 ![Äquivalenzpunkt](https://github.com/LksWlprn/Chemie/blob/master/%C3%A4p.PNG)
+Am Äquivalenzpunkt liegen Oxonium- und Hydroxid-Ionen zu gleichen Stoffmengen in Lösung vor.
 #### End-pH
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
+Dies gilt bei doppelter Äquivalenzkonzentration (daher die 2 im Nenner). Allgemein kann der Nenner weggelassen werden.
 ### Puffer
 Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers [z.B. pK_s±1 von Essigsäure (pK_s=4,76) beim Essigsäure/Acetat-Puffer]. <p>
 Liegt ein Puffersystem, wie ein Essigsäure/Acetat-Puffer vor, kann die Pufferwirkung durch Zugabe von beispielsweise Salzsäure getestet werden. Es liegt das Gleichgewicht: <p>
