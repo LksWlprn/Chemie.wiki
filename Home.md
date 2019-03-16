@@ -275,6 +275,11 @@ Die stoßtheoretische Simulation „Gas in a box“ zeigt:
 -	Die Orientierung der Teilchen optimiert (**Adsorption**)
 
 ## Reaktionsgleichgewicht
+Chemisches Gleichgewicht <p>
+- …auf der Stoffebene: Die Konzentrationen (oder Stoffmengen) von Edukten und Produkten haben bestimmte Werte und ändern sich nicht.
+- …auf der Teilchenebene: Eduktmoleküle reagieren weiter zu Produktmolekülen und umgekehrt. Hin-und Rückreaktion haben die gleiche Geschwindigkeit. <p>
+Das Gleichgewicht ist dynamisch!
+
 ### Massenwirkungsterm und Stoffumsatzberechnung
 ### Gleichgewichtskonstante
 ### Prinzip von Le Chatelier
