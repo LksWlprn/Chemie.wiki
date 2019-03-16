@@ -312,7 +312,7 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### End-pH
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
 ### Puffer
-Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers (z.B. pK_s±1 von Essigsäure beim Essigsäure/Acetat-Puffer). 
+Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers [z.B. pK_s±1 von Essigsäure (pK_s=4,76) beim Essigsäure/Acetat-Puffer]. 
 #### Henderson-Hasselbalch Gleichung
 ![HHG](https://github.com/LksWlprn/Chemie/blob/master/Henderson%20Hasselbalch...PNG)
 ### Indikatoren
