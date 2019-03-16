@@ -312,6 +312,7 @@ Chemisches Gleichgewicht <p>
 Das Gleichgewicht ist dynamisch!
 
 ### Massenwirkungsterm und Stoffumsatzberechnung
+![Massenwirkungsterm](https://github.com/LksWlprn/Chemie/blob/master/Berechnung-des-Massenwirkungsgesetzes.jpg)
 ### Gleichgewichtskonstante
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
