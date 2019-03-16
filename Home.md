@@ -107,7 +107,7 @@ Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu eine
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
 ![Stoffklassen](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen.PNG)
-![Stoffklassen2]()
+![Stoffklassen2](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen%202.PNG)
 ### Alkane
 ### Alkene und Alkine
 #### Markownikow-Regel
