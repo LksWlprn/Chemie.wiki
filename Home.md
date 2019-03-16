@@ -261,11 +261,11 @@ Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementa
 ### Arrhenius-Gleichung
 ### Einflüsse auf die Reaktionsgeschwindigkeit 
 o	**Konzentration**:
-•	C(x) groß: Geschwindigkeit sehr hoch
-•	C(x) klein: Geschwindigkeit kleiner 
-•	Die Geschwindigkeit einer chemischen Reaktion ist proportional zu dem Produkt der Konzentrationen der Ausgangsstoffe. Bei höherer Konzentration ist die Wahrscheinlichkeit, dass sich zwei Teilchen berühren, größer als bei niedrigerer Konzentration. <p>
+-	C(x) groß: Geschwindigkeit sehr hoch
+-	C(x) klein: Geschwindigkeit kleiner 
+-	Die Geschwindigkeit einer chemischen Reaktion ist proportional zu dem Produkt der Konzentrationen der Ausgangsstoffe. Bei höherer Konzentration ist die Wahrscheinlichkeit, dass sich zwei Teilchen berühren, größer als bei niedrigerer Konzentration. <p>
 o	**Temperatur**:
-•	RGT-Regel (van’t-Hoffsche Regel): <p>
+-	RGT-Regel (van’t-Hoffsche Regel): <p>
 Bei einer Temperaturerhöhung um 10K nimmt die Geschwindigkeit einer chemischen Reaktion um den Faktor 2 bis 4 zu! <p>
 Die stoßtheoretische Simulation „Gas in a box“ zeigt:
 -	Anteil langsamer, mittelschneller und schneller Teilchen ist stabil (Teilchen sind unterschiedlich schnell)
@@ -273,12 +273,12 @@ Die stoßtheoretische Simulation „Gas in a box“ zeigt:
 -	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel  <p>
 
 o	**Druck**: 
-•	Druckerhöhung beschleunigt Reaktionen bei Stoffsystemen, an denen mindestens ein gasförmiger Reaktionspartner beteiligt ist
-•	Die Reaktionsgeschwindigkeit ist direkt proportional zu dem Druck. Eine Druckerhöhung bewirkt eine Konzentrationserhöhung. <p>
+-	Druckerhöhung beschleunigt Reaktionen bei Stoffsystemen, an denen mindestens ein gasförmiger Reaktionspartner beteiligt ist
+-	Die Reaktionsgeschwindigkeit ist direkt proportional zu dem Druck. Eine Druckerhöhung bewirkt eine Konzentrationserhöhung. <p>
 o	Katalysator:
-•	Katalysatoren beschleunigen chemische Reaktionen durch herabsetzen der Aktivierungsenergie. Sie liegen nach der Reaktion unverändert vor. <p>
+-	Katalysatoren beschleunigen chemische Reaktionen durch herabsetzen der Aktivierungsenergie. Sie liegen nach der Reaktion unverändert vor. <p>
 o	Oberfläche:
-•	Große Oberfläche: schnellere Reaktion
+-	Große Oberfläche: schnellere Reaktion
 
 
 ### Katalyse und Katalysatoren
