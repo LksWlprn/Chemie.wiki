@@ -360,14 +360,14 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 ## Fehling Probe
 •	Die Fehling-Probe dient zum Nachweis von Reduktionsmitteln, z. B. von Aldehyden und reduzierenden Zuckern
 •	Benannt nach seinem Erfinder dem deutschen Chemiker Herrmann Fehling 
-•	Vorbereitung:
+•	Vorbereitung: <p>
     o	Zwei unterschiedliche Fehling-Lösungen herstellen: (Grund: Wäre Kupfer ohne Tartratkomplexbildung blauer Feststoff, schwer löslich)
 -	Fehling 1-Lösung: 1,73g Kupfer(II)-Sulfat in 25ml Wasser (hellblaue, klare Flüssigkeit)
 -	Fehling 2-Lösung: 8,5g Seignettesalz & 2,5g Natriumhydroxid in 25ml Wasser (durchsichtige, klare Flüssigkeit)
--	 Zusammenschütten (1:1) (dunkelblaue, klare Lösung) Kupfer-Tartrat-Komplex
-•	Versuch:
-   o	Probe von Testsubstanz in dunkelblaue Lösung geben und in einem Wasserbad erwärmen 
-   o	wenn Aldehyd in der alkalischen Lösung: dann bildet sich ein roter Niederschlag (Grund: Kupferoxid)
+-	Zusammenschütten (1:1) (dunkelblaue, klare Lösung) Kupfer-Tartrat-Komplex
+•	Versuch: <p>
+   o	Probe von Testsubstanz in dunkelblaue Lösung geben und in einem Wasserbad erwärmen  <p>
+   o	wenn Aldehyd in der alkalischen Lösung: dann bildet sich ein roter Niederschlag (Grund: Kupferoxid) <p>
    o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Tollensprobe
 ## Iod-Stärke Reaktion
