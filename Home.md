@@ -188,6 +188,20 @@ Je länger die Ketten der Makromoleküle sind, desto stärkere mehr Oberfläche 
 #### Seitenkettenart und Verknüpfungsart
 Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen bestehen, die untereinander Bindungen eingehen können. Je mehr funktionelle Gruppen, desto stärker die Bindungen der Seitenketten und desto stabiler der Kunststoff. Ohne funktionelle Gruppen können Seitenketten Wechselwirkungen ausbilden, die je nach Stärke der Wechselwirkung weiche bis harte Kunststoffe bilden können.
 ### Beispiele und Einsatzgebiete
+-	Zahnbürsten, Flaschen, Folien, Partybesteck, Computergehäuse, Sonnenbrillen, Wäschekörbe, Funktionsbekleidung haben etwas gemeinsam: Sie sind komplett oder teilweise aus Kunststoff (umgangssprachlich Plastik) hergestellt
+-	Kunststoffe sind aus unserem Alltag nicht mehr wegzudenken
+-	Kunststoffe könne fast überall eingesetzt werden:
+     -	Durch die Entwicklung verschiedener Kunststoffmaterialien wurden immer mehr künstliche Werkstoffe erfunden. Dies erleichtert in vielen Bereichen unser Leben und ermöglicht die Entwicklung neuer Technologien.
+     -	Zudem ist Kunststoff ein relativ kostengünstiger Werkstoff und kann nach Gebrauch oftmals recycelt werden
+-	Neben den vielen Vorteilen gibt es jedoch auch Nachteile:
+     -	Die Lebensdauer der meisten Kunststoffartikel im Alltag ist kurz.
+     -	Allein in Europa produzieren wir jährlich ca. 25 Million Tonnen Kunststoffabfall (2008), der nur zu 50 % verwertet wird. Der restliche Kunststoffmüll landet auf Deponien oder in der Umwelt.
+     -	In Deutschland wird weniger als die Hälfte des anfallenden Kunststoffmülls wieder zu Kunststoffen recycelt. Der größere Teil wird verbrannt oder er landet auf dem Müll und macht dort große Probleme
+     -	Ein steigendes Problem das vielen von uns nicht bewusst ist, ist hierbei die Verschmutzung der Meere.
+     -	Zudem wird Kunststoff heute noch zu großen Teilen aus dem fossilen Rohstoff Erdöl produziert. Diese Ressourcen sind beschränkt.
+     -	Außerdem enthalten viele Kunststoffe Zusatzstoffe, die deren Eigenschaften verbessern sollen. Diese Additive sind für uns und die Umwelt nicht immer ungefährlich.
+-	Wichtig: Nicht jeder Kunststoff aus nachwachsenden Rohstoffen ist biologisch abbaubar. Ebenso sind biologisch abbaubare Kunststoffe nicht immer biobasiert sondern können auch aus fossilen Rohstoffen hergestellt sein.
+
 ## Naturstoffe
 ### Kohlenhydrate (Mono-, Di- und Polysaccharide)
 ### Peptide und Proteine
