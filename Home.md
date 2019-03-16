@@ -397,8 +397,8 @@ Weicht die Konzentration einer Redoxreaktion in einer galvanischen Zelle von den
 -	Die Spannung, die zur Elektrolyse mindestens angelegt werden muss, wird als Zersetzungsspannung (Uz) bezeichnet. Diese oder eine höhere Spannung muss angelegt werden, damit die Elektrolyse überhaupt abläuft
 -	Wird diese Mindestspannung nicht erreicht, wirkt die elektrochemische Doppelschicht isolierend
 -	Zusätzlich existiert eine so genannte Überspannung U*, die vom Elektrodenmaterial abhängig ist
-  -	Sie entsteht aufgrund natürlicher Hemmnisse und muss zusätzlich zur Zersetzungsspannung addiert werden
-  -	Bei Gasen ist diese Überspannung deutlich ausgeprägt, bei Metallen kann sie in der Regel vernachlässigt werden
+    -	Sie entsteht aufgrund natürlicher Hemmnisse und muss zusätzlich zur Zersetzungsspannung addiert werden
+    -	Bei Gasen ist diese Überspannung deutlich ausgeprägt, bei Metallen kann sie in der Regel vernachlässigt werden
 -	Bei der Elektrolyse stellt die Anode den Pluspol dar und die Kathode den Minuspol (beim Galvanischen Element ist dies genau anders herum). Die Elektronen fließen aber immer noch von der Anode zur Kathode.
 #### Zersetzungsspannung und Überspannung
 Um bei einer Elektrolyse einen Stoff im Elektrolyt zu lösen, muss eine bestimmte Spannung angelegt werden. Theoretisch kann diese Spannung über die Standardelektrodenpotenziale ermittelt werden: <p>
