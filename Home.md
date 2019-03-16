@@ -360,6 +360,8 @@ Der pK_S/pK_B Wert ist der negative dekadische Logarithmus des K_S/K_B Wertes. J
 und für pK_B vice versa.
 
 ### Massenwirkungsterm und Ionen-Produkt des Wassers
+![Ks Wert](https://github.com/LksWlprn/Chemie/blob/master/Ks%20wert.PNG)
+Im Massenwirkungsterm ist die Konzentration des Wassers bereits in den K_s Wert verrechnet.
 ### Protolyse
 #### Potolysegrad
 #### Autoprotolyse und Ampholyte
