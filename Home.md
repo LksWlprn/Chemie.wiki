@@ -468,6 +468,15 @@ o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Bromwasserprobe
 ## Massenspektrometrie
 ## Gaschromatografie
+-	Analyseverfahren für Substanzgemische (zur Auftrennung von Gemischen in einzelne chemische Verbindungen)
+-	Probe sollte gasförmig oder in einem organischen Lösemittel gelöst sein
+-	Substanzgemisch wird verdampft und mit einem Trägergas (Helium oder Stickstoff) durch ein dünnes, langes Rohr (= Säule) geleitet
+-	In der Säule befindet sich eine fest aufgetragene stationäre Phase (meist flüssig, aber auch fest)
+-	Das Trägergas, also die mobile Phase, ist wie das Substanzgemisch gasförmig und trägt die einzelnen Substanzen des Gemisches in der Säule vorwärts
+-	Beim Durchströmen der Säule lösen sich die einzelnen Komponenten des Gemisches entsprechend ihrer physikalischen Eigenschaften (bestimmend ist die Polarität) mehr oder weniger gut in der stationären Phase und werden von dieser entsprechend stark zurückgehalten
+-	Anders als bei der stationären Phase soll das Trägergas (mobile Phase) weder zur stationären Phase noch zur Probe Wechselwirkungen eingehen
+-	Am Ende der Säule befindet sich ein Detektor, dieser misst und stellt die  unterschiedlichen Ankunftszeiten und die Mengen der angekommenen Substanzen dar (Identifiziert die Komponenten)
+
 # Chemieindustrie-Verfahren
 ## Ammoniaksynthese (Haber-Bosch-Verfahren)
 **Ziel**: <p>
