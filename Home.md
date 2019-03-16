@@ -39,6 +39,17 @@ Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wo
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
 **(2)** <p>
+-	Mit dem EPA-Modell lässt sich die räumliche Struktur von Molekülen aus der Lewis-Formel herleiten (bindende und freie Elektronenpaare)
+-	Oktettregel mit Ausnahmen: Oktettlücke (Bsp.: BF3), Oktetterweiterung ab der dritten Periode (Bsp.: SF6)
+-	Nur auf kovalente Verbindungen anwendbar, nicht auf Ionenverbindungen
+-	Bindungswinkel:
+     -	Tetraedisch 109,5° (vier bindende, gleichwertige Elektronenpaare)
+     -	Pyramidal 107° (drei gleichwertige, bindende/ein freies Elektronenpaar)
+     -	Gewinkelt 105° (zwei bindende/zwei freie Elektronenpaare)
+     -	Linear 180° (zwei bindende Elektronenpaare)
+     -	Trigonal planar 120° (drei bindende Elektronenpaare)
+     -	Trigonal (120°)-bipyramidal (90, 180°) (fünf bindende gleichwertige Elektronenpaare) 
+
 ## Elektronegativität
 **(2)** <p>
 Die Elektronegativität wird genutzt, um die Fähigkeit eines Elements innerhalb einer Bindung Elektronen an sich zu ziehen, zu beschreiben. Die Elektronegativität wird umso größer, je weniger Elektronen einem Element zur Edelgaskonfiguration fehlen, wie man in dieser Übersicht erkennen kann:
