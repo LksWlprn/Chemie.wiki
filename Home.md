@@ -106,6 +106,8 @@ Die freie Enthalpie ∆G kann erklären, warum eine Reaktion freiwillig abläuft
 Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu einem negativen Wert für ∆G bei, wonach also Reaktionen bei höheren Temperaturen und größerer Unordnung eher bestrebt sind freiwillig zu reagieren.
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
+![Stoffklassen](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen.PNG)
+![Stoffklassen2]()
 ### Alkane
 ### Alkene und Alkine
 #### Markownikow-Regel
