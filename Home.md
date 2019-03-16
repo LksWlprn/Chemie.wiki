@@ -350,9 +350,10 @@ Der pH-Wert ist die Maßzahl für den basischen oder sauren Charakter einer Lös
 -	pH = 7 entspricht einer neutralen Lösung 
 -	pH > 7 entspricht einer alkalischen Lösung (basische Wirkung) 
 <p>
-
 	pH-Wert  = - log [c(H3O+)] <p>
-	Beispiel:
+	
+Beispiel:
+
 -	0,001 [mol/L] = 10-3 [mol/L]
 -	log (0,001) = -3   (aber – log)
 -	pH = 3
