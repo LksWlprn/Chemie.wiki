@@ -193,12 +193,13 @@ Taktizität beschreibt die in Intervallen wiederkehrende Seitenkettenanordnung i
 - Ataktische Anordnungen (keine wiederkehrenden Intervalle der Seitenketten)
 - Isotaktische Anordnungen (stets nach vorne oder nach hinten zeigende Seitenketten)
 - Syndiotaktische Anordnungen (abwechselnd nach vorn und hinten zeigende Seitenketten)
+
 Je gleichmäßiger die Anordnung der Seitenketten, desto einfacher ist die Ausbildung einer kristallinen Struktur. Die Kristallinität beeinflusst wiederum beispielsweise Härte, Sprödigkeit, Formbeständigkeit oder Schmelzpunkt eines Kunststoffs.
 #### Kettenlänge
 Je länger die Ketten der Makromoleküle sind, desto mehr Oberfläche steht für Wechselwirkungen zur Verfügung, weshalb die Kettenlänge auch die Stabilität eines Kunststoffs beeinflusst.
 #### Seitenkettenart und Verknüpfungsart
 Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen bestehen, die untereinander Bindungen eingehen können. Je mehr funktionelle Gruppen, desto stärker die Bindungen der Seitenketten und desto stabiler der Kunststoff. Ohne funktionelle Gruppen können Seitenketten Wechselwirkungen ausbilden, die je nach Stärke der Wechselwirkung weiche bis harte Kunststoffe bilden können.
-### Beispiele und Einsatzgebiete
+### Kunststoffe im Alltag
 -	Zahnbürsten, Flaschen, Folien, Partybesteck, Computergehäuse, Sonnenbrillen, Wäschekörbe, Funktionsbekleidung haben etwas gemeinsam: Sie sind komplett oder teilweise aus Kunststoff (umgangssprachlich Plastik) hergestellt
 -	Kunststoffe sind aus unserem Alltag nicht mehr wegzudenken
 -	Kunststoffe könne fast überall eingesetzt werden:
