@@ -272,6 +272,8 @@ Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine S
 ### Protolyse
 #### Potolysegrad
 #### Autoprotolyse und Ampholyte
+#### Mehrprotonige Säuren
+#### Salze als Säuren
 ### Titrationskurven
 Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(c) bzw c=10^-pH <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/titrationskurve_stark.gif) <p>
@@ -326,6 +328,7 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 #### Lokalelement und Korrosion
 # Nachweismethoden
 ## Fehling Probe
+## Tollensprobe
 ## Iod-Stärke Reaktion
 ## Silbernitrat Probe
 ## Knallgasreaktion
