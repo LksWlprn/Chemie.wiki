@@ -317,6 +317,7 @@ Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine S
 #### Autoprotolyse und Ampholyte
 Ampholyte sind Teilchen die als Brönstedsäure und -base reagieren können (amphoteres Verhalten). Die Wasserlöslichkeit der Ampholyte hängt stark vom pH-Wert ab. Manche Ampholyte reagieren mit sich selbst, das bekannteste Beispiel dafür ist Wasser. Es reagiert mit Säuren zu H3O+ oder mit Basen zu OH−, dieses Verhalten zeigt sich auch in reinem Wasser als Autoprotolyse. Nach dem Ionenprodukt des Wasser liegen 10^-7 mol/l als Hydroxidionen und gleichviele Oxoniumionen stets in neutralem Wasser vor.
 #### Mehrprotonige Säuren
+Bei einer Reaktion mit einer starken Base geben mehrprotonige Säuren mehrere Protonen ab. Daher kommt es auch zu mehreren pH-Sprüngen. 
 #### Salze als Säuren
 ### Titration
 -	Quantitatives Analyseverfahren
@@ -367,6 +368,14 @@ Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH
 ### Galvanische Zelle
 #### Daniell Element
 #### Redoxpotenziale
+•	Definition: <p>
+-	Unter dem Standardpotential eines Redoxpaares versteht man die unter Standardbedingungen messbare elektrische Spannung zwischen einer Wasserstoffhalbzelle und der Halbzelle jenes Redoxpaares
+
+•	Bedeutung: <p>
+-	Um Halbzellen nach ihren Elektrodenpotenzialen zu ordnen, misst man die Spannung gegen eine Bezugshalbzelle, der Standardwasserstoff¬halbzelle 
+-	Diese wird bei 25°C in eine Lösung mit der Oxoniumionen-Konzentration c(H3O+) = 1 mol*L (also pH=0) getaucht und wird von Wasserstoff unter einem Druck von p=1013 hPa umspült
+-	Die Spannung zwischen einem Halbelement unter Standard-bedingungen und dem Bezugshalbelement (Standardwasserstoff-elektrode) heißt Standardredoxpotenzial bzw. Standardelektroden-potenzial
+- Es wird mit dem Symbol U0 gekennzeichnet und in Volt angegeben
 #### Nernstgleichung
 Weicht die Konzentration einer Redoxreaktion in einer galvanischen Zelle von den Standardwerten (1 mol/l) ab, kann zur Berechnung des Elektrodenpotenzials die Nernstgleichung verwendet werden:
 ![Nernst](https://github.com/LksWlprn/Chemie/blob/master/NernstscheGleichung.png)
@@ -382,6 +391,15 @@ Weicht die Konzentration einer Redoxreaktion in einer galvanischen Zelle von den
 - Ökologischer Aspekt (Ressourcen, Recycling)
 - Lebensdauer/Leistung über Zeit, Selbstentladung
 ### Elektrolyse
+= Umsetzung von elektrische Energie in chemische Energie
+-	Die Elektrolyse ist also die Umkehrung der in einem galvanischen Element freiwillig ablaufenden Redoxreaktion
+-	Eine Elektrolyse ist also eine durch elektrischen Strom erzwungene Redoxreaktion. Dabei sind Reduktion und Oxidation räumlich voneinander getrennt.
+-	Die Spannung, die zur Elektrolyse mindestens angelegt werden muss, wird als Zersetzungsspannung (Uz) bezeichnet. Diese oder eine höhere Spannung muss angelegt werden, damit die Elektrolyse überhaupt abläuft
+-	Wird diese Mindestspannung nicht erreicht, wirkt die elektrochemische Doppelschicht isolierend
+-	Zusätzlich existiert eine so genannte Überspannung U*, die vom Elektrodenmaterial abhängig ist
+  -	Sie entsteht aufgrund natürlicher Hemmnisse und muss zusätzlich zur Zersetzungsspannung addiert werden
+  -	Bei Gasen ist diese Überspannung deutlich ausgeprägt, bei Metallen kann sie in der Regel vernachlässigt werden
+-	Bei der Elektrolyse stellt die Anode den Pluspol dar und die Kathode den Minuspol (beim Galvanischen Element ist dies genau anders herum). Die Elektronen fließen aber immer noch von der Anode zur Kathode.
 #### Zersetzungsspannung und Überspannung
 Um bei einer Elektrolyse einen Stoff im Elektrolyt zu lösen, muss eine bestimmte Spannung angelegt werden. Theoretisch kann diese Spannung über die Standardelektrodenpotenziale ermittelt werden: <p>
  **U=E_A - E_D**, <p>
