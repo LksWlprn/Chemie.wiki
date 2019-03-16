@@ -335,7 +335,8 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
 ### Puffer
 Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers [z.B. pK_s±1 von Essigsäure (pK_s=4,76) beim Essigsäure/Acetat-Puffer]. 
-#### Henderson-Hasselbalch Gleichung
+#### Henderson-Hasselbalch Gleichung (Puffergleichung)
+Aus dieser „Puffergleichung“ geht hervor, dass der pH-Wert einer Pufferlösung gleich dem pK_S-Wert der schwachen Säure ist, wenn die Gleichgewichtskonzentrationen der Säure c(HA) = c(A-) der korrespondierenden Base ist. 
 ![HHG](https://github.com/LksWlprn/Chemie/blob/master/Henderson%20Hasselbalch...PNG)
 ### Indikatoren
 Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH=pK_s besitzt und dabei ihre Farbe wechselt. Indikatoren sind selbst schwache Puffersysteme, die für die meisten Berechnungen aber nicht ausschlaggebend sind. Indikatoren geben daher in einem spezifischen Bereich Auskunft über den ph-Wert einer Lösung. Universalindikator kann über den gesamten pH-Bereich eine Abschätzung liefern, genau bestimmt werden, kann der ph-Wert nur durch ein pH-Meter. <p> 
