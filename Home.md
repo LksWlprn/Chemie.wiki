@@ -390,9 +390,9 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### End-pH
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
 ### Puffer
-Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers [z.B. pK_s±1 von Essigsäure (pK_s=4,76) beim Essigsäure/Acetat-Puffer]. 
-Liegt ein Puffersystem, wie ein Essigsäure/Acetat-Puffer vor, kann die Pufferwirkung durch Zugabe von beispielsweise Salzsäure getestet werden. Es liegt das Gleichgewicht:
-HA+H2O <=> A- + H3O+
+Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers [z.B. pK_s±1 von Essigsäure (pK_s=4,76) beim Essigsäure/Acetat-Puffer]. <p>
+Liegt ein Puffersystem, wie ein Essigsäure/Acetat-Puffer vor, kann die Pufferwirkung durch Zugabe von beispielsweise Salzsäure getestet werden. Es liegt das Gleichgewicht: <p>
+**HA+H2O <=> A- + H3O+** <p>
 Vor, zu welchem nun HCl zugegeben wird, das als Protonendonator zur Steigerung der Konzentration an H3O+ Ionen führt. Nach Le Chatelier nimmt daher die Konzentration der Produkte ab und die Konzentration der Edukte zu. Solange die zugegebene Menge an Salzsäure klein ist, kann die Volumenänderung vernachlässigt werden. Es entsteht also mehr Essigsäure in gleichem Maß, wie H3O+ Ionen zugegeben werden und mit Acetat-Ionen reagieren. Man nehme eine Anfangsstoffmenge der Acetat-Ionen von 0,2 mol und eine Anfangsstoffmenge der Essigsäure von 0,1 mol, dann ist im Endeffekt die Stoffmenge bei X mol zugegebener Salzsäure n(HA)=0,1+X und n(A-)=0,2-X. 
 #### Henderson-Hasselbalch Gleichung (Puffergleichung)
 Aus dieser „Puffergleichung“ geht hervor, dass der pH-Wert einer Pufferlösung gleich dem pK_S-Wert der schwachen Säure ist, wenn die Gleichgewichtskonzentrationen der Säure c(HA) = c(A-) der korrespondierenden Base ist. 
