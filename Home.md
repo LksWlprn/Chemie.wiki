@@ -314,6 +314,13 @@ Das Gleichgewicht ist dynamisch!
 ### Massenwirkungsterm und Stoffumsatzberechnung
 ![Massenwirkungsterm](https://github.com/LksWlprn/Chemie/blob/master/Berechnung-des-Massenwirkungsgesetzes.jpg)
 ### Gleichgewichtskonstante
+-	Je größer der Kc Wert ist, desto stärker liegt das Gleichgewicht auf der Produkt Seite.
+-	Das Gleichgewicht ist erreicht, wenn sich die Konzentrationen von Produkten und Edukten nicht mehr ändern. Sind die Konzentrationen im Gleichgewicht konstant, so müssen die Reaktionsgeschwindigkeiten der Hin- und Rückreaktion gleich groß sein
+-	Ob die Lage des Gleichgewichts mehr auf Seiten der Produkte oder mehr bei den Ausgangsstoffen liegt, hängt von mehreren Faktoren ab. 
+     -	Ist die Gleichgewichtskonstante sehr groß (K > 1), liegt das Gleichgewicht praktisch vollständig auf der Seite der Produkte. 
+     -	Ist die Gleichgewichtskonstante sehr klein (K < 1), liegt das Gleichgewicht praktisch vollständig auf der Seite der Edukte. 
+     -	K = 1: Gleichgewicht ist ausgeglichen, 50% Reaktion (gleich auf der Edukt-Seite, wie auf der Produkt-Seite)
+
 ### Prinzip von Le Chatelier
 Übt man einen Zwang auf ein chemisches System aus, indem man die äußeren Bedingungen ändern, wirkt die Reaktion diesem Zwang entgegen.
 
