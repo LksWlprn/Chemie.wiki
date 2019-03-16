@@ -293,6 +293,7 @@ Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine S
 ### Protolyse
 #### Potolysegrad
 #### Autoprotolyse und Ampholyte
+Ampholyte sind Teilchen die als Brönstedsäure und -base reagieren können (amphoteres Verhalten). Die Wasserlöslichkeit der Ampholyte hängt stark vom pH-Wert ab. Manche Ampholyte reagieren mit sich selbst, das bekannteste Beispiel dafür ist Wasser. Es reagiert mit Säuren zu H3O+ oder mit Basen zu OH−, dieses Verhalten zeigt sich auch in reinem Wasser als Autoprotolyse. Nach dem Ionenprodukt des Wasser liegen 10^-7 mol/l als Hydroxidionen und gleichviele Oxoniumionen stets in neutralem Wasser vor.
 #### Mehrprotonige Säuren
 #### Salze als Säuren
 ### Titrationskurven
@@ -311,6 +312,7 @@ pH=7 -> Es liegen Säure und Base in gleichen Stoffmengen vor
 #### End-pH
 ![End-pH](https://github.com/LksWlprn/Chemie/blob/master/End%20pH.PNG)
 ### Puffer
+Pufferlösungen bestehen in der Regel aus einer schwachen Säure (**4≤pK_s≤10**) und ihrer korrespondierenden Base (**4≤pK_s≤10**). Puffer sind Teilchen, die mit Hydroxid-Ionen und Oxonium-Ionen reagieren können (Ampholyte) und so bei Zugabe einer sauren Lösung oder einer Lauge den pH-Wert puffern, sodass dieser nicht so stark einsteigt, wie er ohne Puffer sollte. Ein Puffer wirkt im Bereich um pK_s±1 der schwachen Säure des Puffers (z.B. pK_s±1 von Essigsäure beim Essigsäure/Acetat-Puffer). 
 #### Henderson-Hasselbalch Gleichung
 ![HHG](https://github.com/LksWlprn/Chemie/blob/master/Henderson%20Hasselbalch...PNG)
 ### Indikatoren
