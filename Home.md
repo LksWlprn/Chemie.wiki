@@ -399,6 +399,9 @@ Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH
 ![Indikatoren](https://github.com/LksWlprn/Chemie/blob/master/S%C3%A4uren_und_Laugen_-_Farbspektrum_verschiedener_Indikatoren.svg)
 ## Redoxreaktionen
 ### Galvanische Zelle
+Grundsätze: 
+-	Elektronendonator = Oxidation = Anode = Minuspol = unedel = kleineres Standardpotenzial
+-	Elektronenakzeptor = Reduktion = Kathode = Pluspol = edel = größeres Standardpotenzial
 #### Daniell Element
 #### Redoxpotenziale
 •	Definition: <p>
