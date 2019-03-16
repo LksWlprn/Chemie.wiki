@@ -197,7 +197,7 @@ Fette sind Ester, die aus Fettsäuren und Glycerin bestehen und so Triglyceride 
 -	Gesättigte Fettsäuren: Einfachbindungen; dadurch lineare Struktur
 -	Ungesättigte Fettsäuren: Doppelbindungen; dadurch Knicke in der Struktur
 <p>
-Fette sind Gemische aus verschiedenen Triglyceriden, wobei die Schmelztemperatur desto niedriger ist, je größer der Anteil ungesättigter Fettsäuren ist, da diese sich durch ihre Knicke nicht so stabil anordnen können, wie lineare Fettsäuren, die parallel zueinander große van-der-Waals Wechselwirkungen ausbilden. Öle sind demnach größtenteils ungesättigte Fettsäuren, während Margarine beispielsweise überwiegend aus gesättigten Fettsäuren besteht. 
+Fette sind Gemische aus verschiedenen Triglyceriden, wobei die Schmelztemperatur desto niedriger ist, je größer der Anteil ungesättigter Fettsäuren ist, da diese sich durch ihre Knicke nicht so stabil anordnen können, wie lineare Fettsäuren, die parallel zueinander große van-der-Waals Wechselwirkungen ausbilden. Öle sind demnach größtenteils ungesättigte Fettsäuren, während Margarine beispielsweise überwiegend aus gesättigten Fettsäuren besteht. <p>
 -	Omega-3-Fettsäuren: ungesättigt Fettsäuren mit Doppelbindungen an der drittletzten C-C Bindung. Das Omega-Ende ist die von der Carboxy-Gruppe entfernteste C-C Bindung
 -	Omega-6-Fettsäuren: Die Doppelbindung befindet sich vom Omega-Ende aus an der sechsten C-C Bindung
 
