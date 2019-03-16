@@ -271,6 +271,7 @@ Die stoßtheoretische Simulation „Gas in a box“ zeigt:
 -	Anteil langsamer, mittelschneller und schneller Teilchen ist stabil (Teilchen sind unterschiedlich schnell)
 -	Temperaturänderungen werden auf molekularer Ebene durch andere Anfangsgeschwindigkeiten simuliert
 -	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel  <p>
+
 o	**Druck**: 
 •	Druckerhöhung beschleunigt Reaktionen bei Stoffsystemen, an denen mindestens ein gasförmiger Reaktionspartner beteiligt ist
 •	Die Reaktionsgeschwindigkeit ist direkt proportional zu dem Druck. Eine Druckerhöhung bewirkt eine Konzentrationserhöhung. <p>
