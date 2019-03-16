@@ -29,22 +29,28 @@ Chemie Abitur Inhaltsübersicht:
 - [Chemieindustrie-Verfahren](#Chemieindustrie-Verfahren)
 
 # Atommodell
-> **(1)** <p>
+**(1)** <p>
 Die in diesem Bereich beschriebenen Grundprinzipien sollte man verstehen, auch wenn sie nicht direkt im Abitur abgefragt werden.
 ## Schalenmodell
+**(1)** <p>
 Nach dem Schalenmodell befinden sich Elektronen in der Atomhülle auf unterschiedlichen Schalen, die einen bestimmten Abstand vom Atomkern und eine bestimmte Energie haben. Zwischen den Schalen liegen Energiesprünge, die sich in der Ionisierungsenergie messen lassen, welche die Bindungsenergien der Elektronen an den Atomkern liefert. Entfernt man aus der äußersten Schale eines Atoms Elektronen, ist die Ionisierungsenergie recht klein, entfernt man ein weiteres Elektron aus dieser Schale, steigt die Ionisierungsenergie etwas an, entfernt man nun aus der darunterliegenden Schale ein Elektron, benötigt man mit einem großen Energiesprung noch sehr viel mehr Energie. Daher entwarf man das Schalenmodell, bei dem sich 2n² Elektronen in einer beliebigen Schale n befinden können. n sind ganze positive Zahlen, die jeweils für die erste, zweite, dritte etc. Schale stehen. Die Schalen sind alphabetisch geordnet, wobei die innerste Schale die K-Schale ist und darüber L-, M-, N-, O-, P- und Q-Schalen liegen können. 
 ## Orbitale
+**(1)** <p>
 Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wolfgang Paulis und Paul Diracs ergeben sich sogenannte Quantenzahlen, durch die den Elektronen im Atom bestimmte Orbitale zugeordnet werden können. Jedes Elektron in der Atomhülle kann durch vier Quantenzahlen beschrieben werden und nur ein Elektron darf genau die ihm zugeordneten Quantenzahlen besitzen. Die Schalen beschreiben die Hauptquantenzahl (n), wobei für die K-Schale n=1, für die L-Schale n=2 und so weiter. Die Nebenquantenzahl l spezifiziert genauer das Orbital, wobei innerhalb der Schalen jeweils die Orbitale s (l=0), p (l=1), d (l=2) und f (l=3) existieren können. Es gilt, dass l stets eine kleinere Zahl ist, als n. Die dritte Quantenzahl m ist die Magnetquantenzahl, die die Orientierung eines Orbitals in die Achsen x, y und z angibt und im Bereich von -l bis l liegen kann. Schließlich kann jedes Orbital einer bestimmten Orientierung jeweils zwei Elektronen beherbergen, die die Spinquantenzahlen ↑ (+1/2) und ↓ (-1/2) besitzen können. Jedes Atom strebt einen Zustand an, in dem auf dem äußersten Orbital, zwei Elektronen (Valenzelektronen) vorhanden sind, da sie zu zweit eine energetisch günstigere Konstellation bieten. Die Valenzelektronen auf der äußersten Schale eines Atoms stehen für Bindungen bereit. Wenn sich die Orbitale zweier Atome überlappen, werden die Elektronen automatisch im überlappenden Bereich gehalten und es entsteht eine kovalente Bindung. <p>
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
+**(2)** <p>
 ## Elektronegativität
+**(2)** <p>
 Die Elektronegativität wird genutzt, um die Fähigkeit eines Elements innerhalb einer Bindung Elektronen an sich zu ziehen, zu beschreiben. Die Elektronegativität wird umso größer, je weniger Elektronen einem Element zur Edelgaskonfiguration fehlen, wie man in dieser Übersicht erkennen kann:
 ![Elektronegativität](https://github.com/LksWlprn/Chemie/blob/master/Elektronegativit%C3%A4t.PNG)
 Je größer die Differenz der Elektronegativität eines Bindungspartners zu einem anderen Bindungspartner, desto stärker die Polarisation und desto stärker die Wechselwirkung. 
 
 ## Edelgaskonfiguration
+**(2)** <p>
 Atome streben eine Elektronenkonfiguration an, in der ihre Hüllen in einem besonders stabiles Zustand existieren, was möglich wird, wenn die Elektronenzahl derer von den nächstgelegenen Edelgasen entspricht. Man spricht auch von der Oktettregel, da in der äußeren Hülle ab der zweiten Periode ein Zustand mit acht Elektronen angestrebt wird. Die Atome erreichen diesen Zustand durch kovalente Bindungen, innerhalb derer zwei Atome mehrere Elektronen teilen. Sauerstoff benötigt zum Edelgaszustand beispielsweise zwei weitere Elektronen. Daher geht es mit sich selbst als elementarer Sauerstoff eine Doppelbindung ein, bei dem jedes Sauerstoffatom die zusätzlichen zwei Elektronen erhält, die es zur Edelgaskonfiguration benötigt. 
 ## Oxidationszahlen
+**(3)** <p>
 Die Oxidationszahl gibt die Ladungszahl eines Teilchens innerhalb eines Moleküls an, wenn es als einzelnes einatomiges Ion vorliegen würde. 
 1.	Atome im elementaren Zustand haben immer die Oxidationszahl 0 (z. B. I2, C, O2, P4, S8; 0 ist aber auch in Verbindungen mit anderen Elementen möglich).
 2.	Bei einatomigen Ionen entspricht die Oxidationszahl der Ionenladung (z. B. Cu2+ hat die Oxidationszahl +2, Ag+ hat die Oxidationszahl +1).
