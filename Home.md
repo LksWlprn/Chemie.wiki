@@ -100,11 +100,13 @@ Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu eine
 #### Markownikow-Regel
 ### Alkanale (Aldehyde)
 ### Alkanole (Alkohole)
+### Amine
 ### Aminosäuren
 ### Carbonsäuren
 ### Ester
 ### Ether
 ### Halogenkohlenwasserstoffe
+### Ketone
 ### Isomerie
 Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Strukturformel und in ihren Eigenschaften.
 #### Konstitutionsisomerie
@@ -191,6 +193,7 @@ Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen beste
 ### Peptide und Proteine
 ### Lipide
 ### (Tenside)
+### (Nitroverbindungen)
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
 
