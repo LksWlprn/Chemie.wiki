@@ -29,7 +29,6 @@ Chemie Abitur Inhaltsübersicht:
 - [Chemieindustrie-Verfahren](#Chemieindustrie-Verfahren)
 
 # Atommodell
-**(1)** <p>
 Die in diesem Bereich beschriebenen Grundprinzipien sollte man verstehen, auch wenn sie nicht direkt im Abitur abgefragt werden.
 ## Schalenmodell
 **(1)** <p>
