@@ -318,6 +318,28 @@ Nach Brönsted ist ein Teilchen mit der Fähigkeit, ein Proton abzugeben, eine S
 Ampholyte sind Teilchen die als Brönstedsäure und -base reagieren können (amphoteres Verhalten). Die Wasserlöslichkeit der Ampholyte hängt stark vom pH-Wert ab. Manche Ampholyte reagieren mit sich selbst, das bekannteste Beispiel dafür ist Wasser. Es reagiert mit Säuren zu H3O+ oder mit Basen zu OH−, dieses Verhalten zeigt sich auch in reinem Wasser als Autoprotolyse. Nach dem Ionenprodukt des Wasser liegen 10^-7 mol/l als Hydroxidionen und gleichviele Oxoniumionen stets in neutralem Wasser vor.
 #### Mehrprotonige Säuren
 #### Salze als Säuren
+### Titration
+-	Quantitatives Analyseverfahren
+-	Bei einer Titration benutzt man die Eigenschaft, dass sich Säuren und Basen gegenseitig neutralisieren
+-	Ein bekannter Stoff, dessen Konzentration unbekannt ist (Probelösung), wird in einer gezielten chemischen Reaktion mit einer Maßlösung umgesetzt, deren Konzentration genau bekannt ist
+-	Das Volumen der verbrauchten Maßlösung wird dabei gemessen und anhand der Stöchiometrie die unbekannte Konzentration der Probelösung berechnet
+
+-	Versuch: Titration von Natronlauge mit Salzsäure <p>
+
+o	Füllen der Bürette mit der Maßlösung (Natronlauge)
+-	c(NaOH) = 0,1[mol/L]-	V(NaOH) = 23,5 [ml] <p>
+
+o	Lösung mit unbekannter Konzentration (Im Erlenmeyerkolben)
+-	V(HCl) = 25 [ml]
+-	+ geeigneter Indikator hinzu geben <p>
+
+o	Titrieren 
+-	Startvolumen der Maßlösung (Natronlauge)
+-	Bis zum Farbumschlag titrieren
+-	Endvolumen der Maßlösung (Natronlauge) <p>
+
+o	HCl + NaOH ⇌ H2O + NaCl
+
 ### Titrationskurven
 Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(c) bzw c=10^-pH <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/titrationskurve_stark.gif) <p>
