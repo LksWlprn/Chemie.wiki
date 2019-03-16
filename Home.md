@@ -429,7 +429,24 @@ Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH
 Grundsätze: 
 -	Elektronendonator = Oxidation = Anode = Minuspol = unedel = kleineres Standardpotenzial
 -	Elektronenakzeptor = Reduktion = Kathode = Pluspol = edel = größeres Standardpotenzial
-#### Daniell Element
+
+-	Ein galvanisches Element besteht aus zwei Halbelementen (Halbzellen), die durch ein Diaphragma getrennt sind <p>
+-	Oder aus zwei getrennten Behältern bestehen, die durch eine Ionenbrücke verbunden sind <p>
+-	Ein Elektronenleiter (Metall oder Graphit), der in eine Elektrolytlösung taucht, wird als Elektrode bezeichnet. <p>
+     o	Dabei ist die Elektrode, an der die Teilchen oxidiert werden, die Anode (Minuspol) <p>
+     o	Die Elektrode, an der die Teilchen reduziert werden, heißt Kathode (Pluspol) <p>
+
+-	Die Funktion der galvanischen Zellen beruht auf einer Redoxreaktion 
+-	Reduktion (Akzeptorhalbzelle) und Oxidation (Donatorhalbzelle) laufen räumlich getrennt in je einer Halbzelle (Halbelement) ab
+-	Durch Verbinden der beiden Halbzellen mit einem Elektronenleiter und einem Ionenleiter wird der Stromkreis geschlossen
+     o	Dies ermöglicht einen Ionenaustausch zwischen den Lösungen der Halbzellen und verhindert gleichzeitig die Aufladung der Lösungen <p>
+     o	Der Ionenleiter kann eine Elektrolytbrücke oder eine poröse semipermeable Wand sein <p>
+-	Die Spannung des elektrischen Stroms lässt sich durch die Nernst Gleichung berechnen (Sie hängt von der Art des Metalls (elektrochemische Spannungsreihe), der Konzentration in der Lösung der jeweiligen Halbzelle sowie der Temperatur ab)
+-	Beim Entladen von galvanischen Zellen ist der Minuspol immer die Anode (= Pol, an dem die Oxidation stattfindet), der Pluspol immer die Kathode (= Pol, an dem die Reduktion stattfindet)
+-	Eine galvanische Zelle liefert so lange eine Spannung, bis das elektrochemische Gleichgewicht erreicht wird
+-	Beispiele:
+     o	Das Daniell-Element stellt eine spezielle galvanische Zelle dar, in der die Redoxpaare Zn/Zn2+ und Cu/Cu2+ verbaut sind
+
 #### Redoxpotenziale
 •	Definition: <p>
 -	Unter dem Standardpotential eines Redoxpaares versteht man die unter Standardbedingungen messbare elektrische Spannung zwischen einer Wasserstoffhalbzelle und der Halbzelle jenes Redoxpaares
