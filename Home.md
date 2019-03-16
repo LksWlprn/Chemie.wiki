@@ -259,13 +259,26 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 Warum lässt sich ein Geschwindigkeitsgesetz nicht einfach aus der Reaktion ableiten? (siehe Überlegungen der Stoßtheorie)
 Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementarreaktionen, ab. Die langsamste dieser Elementarreaktionen ist der „Flaschenhals“ und bestimmt die Geschwindigkeit der Reaktion. Man spricht vom geschwindigkeitsbestimmenden Schritt.
 ### Arrhenius-Gleichung
-### Temperatureinfluss 
-RGT-Regel (van’t-Hoffsche Regel): <p>
+### Einflüsse auf die Reaktionsgeschwindigkeit 
+o	**Konzentration**:
+•	C(x) groß: Geschwindigkeit sehr hoch
+•	C(x) klein: Geschwindigkeit kleiner 
+•	Die Geschwindigkeit einer chemischen Reaktion ist proportional zu dem Produkt der Konzentrationen der Ausgangsstoffe. Bei höherer Konzentration ist die Wahrscheinlichkeit, dass sich zwei Teilchen berühren, größer als bei niedrigerer Konzentration. <p>
+o	**Temperatur**:
+•	RGT-Regel (van’t-Hoffsche Regel): <p>
 Bei einer Temperaturerhöhung um 10K nimmt die Geschwindigkeit einer chemischen Reaktion um den Faktor 2 bis 4 zu! <p>
 Die stoßtheoretische Simulation „Gas in a box“ zeigt:
 -	Anteil langsamer, mittelschneller und schneller Teilchen ist stabil (Teilchen sind unterschiedlich schnell)
 -	Temperaturänderungen werden auf molekularer Ebene durch andere Anfangsgeschwindigkeiten simuliert
--	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel zu!
+-	Die Anzahl der Teilchen mit größer als Emin (Fläche unter der Boltzmann-Kurve) nimmt entsprechend der RGT-Regel  <p>
+o	**Druck**: 
+•	Druckerhöhung beschleunigt Reaktionen bei Stoffsystemen, an denen mindestens ein gasförmiger Reaktionspartner beteiligt ist
+•	Die Reaktionsgeschwindigkeit ist direkt proportional zu dem Druck. Eine Druckerhöhung bewirkt eine Konzentrationserhöhung. <p>
+o	Katalysator:
+•	Katalysatoren beschleunigen chemische Reaktionen durch herabsetzen der Aktivierungsenergie. Sie liegen nach der Reaktion unverändert vor. <p>
+o	Oberfläche:
+•	Große Oberfläche: schnellere Reaktion
+
 
 ### Katalyse und Katalysatoren
 **Wirkungsweise**: Katalysatoren setzen die Aktivierungsenergie einer Reaktion herab, wodurch eine höhere Reaktionsgeschwindigkeit erreicht werden kann und liegen am Ende der Reaktion, die sie beschleunigen, wieder unverbraucht vor. <p>
@@ -361,7 +374,7 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
 •	Die Fehling-Probe dient zum Nachweis von Reduktionsmitteln, z. B. von Aldehyden und reduzierenden Zuckern
 •	Benannt nach seinem Erfinder dem deutschen Chemiker Herrmann Fehling 
 •	Vorbereitung: <p>
-    o	Zwei unterschiedliche Fehling-Lösungen herstellen: (Grund: Wäre Kupfer ohne Tartratkomplexbildung blauer Feststoff, schwer löslich)
+    o	Zwei unterschiedliche Fehling-Lösungen herstellen: (Grund: Wäre Kupfer ohne Tartratkomplexbildung - blauer Feststoff, schwer löslich)
 -	Fehling 1-Lösung: 1,73g Kupfer(II)-Sulfat in 25ml Wasser (hellblaue, klare Flüssigkeit)
 -	Fehling 2-Lösung: 8,5g Seignettesalz & 2,5g Natriumhydroxid in 25ml Wasser (durchsichtige, klare Flüssigkeit)
 -	Zusammenschütten (1:1) (dunkelblaue, klare Lösung) Kupfer-Tartrat-Komplex
@@ -370,6 +383,15 @@ z ist die Wertigkeit der Ionen in der Elektrolyse
    o	wenn Aldehyd in der alkalischen Lösung: dann bildet sich ein roter Niederschlag (Grund: Kupferoxid) <p>
    o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Tollensprobe
+•	Die Tollensprobe oder Silberspiegelprobe ist ein Nachweis für Aldehyde bzw. reduzierende funktionelle Gruppen
+•	Benannt nach dem Agrikulturchemiker Bernhard Tollens
+•	Vorbereitung:
+o	6 ml der Silbernitratlösung [0,1M] in ein sehr sauberes (neues) Reagenzglas <p>
+o	Tropfenweise Ammoniaklösung [5%] hinzugeben, bis grauer-brauner Niederschlag wieder verschwindet (=Tollenz-Reagenz) <p>
+•	Versuch:
+o	In die Tollenz-Reagenz die Probe (am besten in wässriger Lösung) der Testsubstanz geben und in einem Wasserbad (> 70°C) erwärmen  <p>
+o	 wenn Aldehyd in der Lösung: dann bildet sich ein silberner Niederschlag (Grund: Silbernitrat) <p>
+o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Iod-Stärke Reaktion
 ## Silbernitrat Probe
 ## Knallgasreaktion
