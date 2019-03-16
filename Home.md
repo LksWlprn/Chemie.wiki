@@ -1,4 +1,4 @@
-Die Themen in der Übersicht werden nach ihrer Wichtigkeit von 0 bis 10 gewertet, wo 0 unwichtig und 10 besonders wichtig sind. Die Bewertung ist hinter der Themenüberschrift zu finden.
+Die Themen in der Übersicht werden nach ihrer Wichtigkeit von 0 bis 10 gewertet, wo 0 unwichtig und 10 besonders wichtig sind. Die Bewertung ist unter der Themenüberschrift zu finden.
 
 Chemie Abitur Inhaltsübersicht:
 - [Atommodell](#Atommodell)
@@ -29,6 +29,7 @@ Chemie Abitur Inhaltsübersicht:
 - [Chemieindustrie-Verfahren](#Chemieindustrie-Verfahren)
 
 # Atommodell
+> **(1)** <p>
 Die in diesem Bereich beschriebenen Grundprinzipien sollte man verstehen, auch wenn sie nicht direkt im Abitur abgefragt werden.
 ## Schalenmodell
 Nach dem Schalenmodell befinden sich Elektronen in der Atomhülle auf unterschiedlichen Schalen, die einen bestimmten Abstand vom Atomkern und eine bestimmte Energie haben. Zwischen den Schalen liegen Energiesprünge, die sich in der Ionisierungsenergie messen lassen, welche die Bindungsenergien der Elektronen an den Atomkern liefert. Entfernt man aus der äußersten Schale eines Atoms Elektronen, ist die Ionisierungsenergie recht klein, entfernt man ein weiteres Elektron aus dieser Schale, steigt die Ionisierungsenergie etwas an, entfernt man nun aus der darunterliegenden Schale ein Elektron, benötigt man mit einem großen Energiesprung noch sehr viel mehr Energie. Daher entwarf man das Schalenmodell, bei dem sich 2n² Elektronen in einer beliebigen Schale n befinden können. n sind ganze positive Zahlen, die jeweils für die erste, zweite, dritte etc. Schale stehen. Die Schalen sind alphabetisch geordnet, wobei die innerste Schale die K-Schale ist und darüber L-, M-, N-, O-, P- und Q-Schalen liegen können. 
