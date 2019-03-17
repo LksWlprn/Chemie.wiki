@@ -348,6 +348,7 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 Warum lässt sich ein Geschwindigkeitsgesetz nicht einfach aus der Reaktion ableiten? (siehe Überlegungen der Stoßtheorie)
 Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementarreaktionen, ab. Die langsamste dieser Elementarreaktionen ist der „Flaschenhals“ und bestimmt die Geschwindigkeit der Reaktion. Man spricht vom geschwindigkeitsbestimmenden Schritt.
 ### Arrhenius-Gleichung
+![](https://github.com/LksWlprn/Chemie/blob/master/0bd974ac4fa7a957bde98abc6e962150.jpg)
 ### Einflüsse auf die Reaktionsgeschwindigkeit 
 o	**Konzentration**:
 -	C(x) groß: Geschwindigkeit sehr hoch
