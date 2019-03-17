@@ -429,7 +429,7 @@ Der pK_S/pK_B Wert ist der negative dekadische Logarithmus des K_S/K_B Wertes. J
 -	stärker ist die Säure <p>
 und für pK_B vice versa.
 
-### Massenwirkungsterm und Ionen-Produkt des Wassers
+### Massenwirkungsterm in Säure-Base Gleichgewichten
 ![Ks Wert](https://github.com/LksWlprn/Chemie/blob/master/Ks%20wert.PNG)
 Im Massenwirkungsterm ist die Konzentration des Wassers bereits in den K_s Wert verrechnet.
 ### Protolyse
@@ -627,6 +627,13 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 2. eigentliche Ammoniaksynthese (und Aufbereitung des Produktgemisches)
 ## Kontaktverfahren (Schwefelsäure Herstellung)
 ## Chlor-Alkali Elektrolyse
+| Vorteile       |  Diaphragma         |   Membran                 |  Amalgan     |
+| -------------- | ------------------- | ------------------------- | ------------ |
+| - kostengünstig
+  - Diaphragma ist umemepfindlich      | - keine problematischen Stoff
+- geringer Energiebedarf
+- relativ reine Lauge als Produkt      | - sehr reine Produkte
+- sehr sorgfältige Prozesstrennung                          |
 ### Membranverfahren
 ![Membran](https://github.com/LksWlprn/Chemie/blob/master/Membranverfahren_(german).svg)
 ### Diaphragmaverfahren
