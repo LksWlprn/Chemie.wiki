@@ -629,6 +629,7 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 ## Chlor-Alkali Elektrolyse
 ### Membranverfahren
 ### Diaphragmaverfahren
+![Diaphragma](https://github.com/LksWlprn/Chemie/blob/master/Diaphragmaverfahren_(german).svg)
 ### Amalgamverfahren
 ## Kupferraffination
 Bei der Raffination eines Stoffes geht es darum, einen Rohstoff in eine Reinform zu bringen, in der so wenig Verunreinigungen, wie möglich, vorhanden sind.
