@@ -224,8 +224,40 @@ Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen beste
 
 ## Naturstoffe
 ### Aminosäuren
+Aminosäuren sind Bausteine von Proteinen und bilden die Grundlagen für biologisches Leben.
+-	Funktionelle Gruppen:
+-COOH, -NH2
+-	Mindestens eine funktionale Carboxy-Gruppe und Aminogruppe
+-	Aminosäuren sind Zwitterionen (Carboxy = sauer, Amino = alkalisch)
+
 ### Kohlenhydrate (Mono-, Di- und Polysaccharide)
+Kohlenhydrate oder Saccharide, zu denen vor allem die Zucker und die Stärken gehören, bilden eine biologisch und chemisch bedeutsame Stoffklasse. Mono-, Di-und Polysaccharide stellen zusammen mit den Fetten und Proteinen den quantitativ größten verwertbaren und nicht-verwertbaren (Ballaststoffe) Anteil an der Nahrung. Die Kohlenhydrate lassen sich unterteilen in:
+-	Monosaccharide,
+-	Disaccharide (2 Monosaccharide),
+-	Oligosaccharide (3 - 10 Monosaccharide),
+-	Polysaccharide
+Di-, Oligo-, oder Polysaccharide können durch eine Kondensationsreaktion von zwei 
+Sacchariden entstehen. Kohlenhydrate sind definiert als Aldehyde oder Ketone mit zwei oder mehr Hydroxy-Gruppen. Kohlenhydrate mit einem Aldehyd werden als Aldosen, Kohlenhydrate mit einem Keton als Ketosen bezeichnet. Kohlenhydrate entstehen aus Polyalkoholen dadurch, dass eine Hydroxy-Gruppe zu einer Carbonyl-Gruppe dehydriert wird, was sich am einfachsten am Glycerin (Glycerol) zeigen lässt.
+- Glucose
+Glucose ist ein Monosaccharid. Es gibt zwei Enantiomere: D-Glucose und L-Glucose. In der Natur kommt ausschließlich D-Glucose vor. Diese wird auch als Traubenzucker oder Dextrose bezeichnet. Als Kohlenhydrat mit sechs C-Atomen gehört Glucose zu den Hexosen. Als Aldose hat die Glucose eine Aldehydfunktion am ersten Kohlenstoffatom.
+
+- Fructose
+Fructose ist ein Monosaccharid. Fructose ist eine farb- und geruchlose, leicht wasserlösliche, sehr süß schmeckende Verbindung, die prismen-oder nadelförmige Kristalle bildet. Auch sie kommt in zwei Enantiomeren vor, relevant ist auch hier nur die D-Fructose. 
+
+- Saccharose
+Saccharose ist ein Disaccharid. Saccharose besteht als Dimer aus je einem Molekül α-D-Glucose und β-D-Fructose. Saccharose ist ein nicht reduzierendes Disaccharid. Dies bedeutet, dass im Saccharose Molekül die beiden Komponenten so miteinander verbunden vorliegen, dass keine Aldehydgruppe unter Ringöffnung (weder vom Glucose- noch vom Fructose-Molekül) gebildet werden kann.
 ### Peptide und Proteine
+Primärstruktur: <p>
+Kette von Aminosäurensequenzen, die durch Peptidbindungen verknüpft sind 
+Sekundärstruktur: <p>
+◦ a-Helix: spiralisierte Polypeptidkette, durch H-Brücken stabilisiert 
+- ß-Faltblatt: zwei gegenläufige Protein-Moleküle → durch H-Brücken verbunden; Reste stehen jeweils nach oben oder Unten ab 
+Tertiärstruktur: <p>
+ ◦ Aminosäuren bilden unregelmäßige (amorphe) Proteinstrukturen im Raum → Muster ist für bestimmte Moleküle immer gleich → Struktur v. den WW. Bedingt → abhängig v. Resten = strukturgebend 
+- Ionenbindungen → Disulfidbrücken → H-Brückenbindungen → Van-d-Waals 
+- Mutationen → WW. Können nicht mehr gebildet werden → strukturverändernd → Protein kann nicht wie vorgesehen entstehen 
+Quartärstruktur: <p>
+- aus in Tertiärstruktur vorliegenden Polypeptidketten bilden sich Untereinheiten → bilden untereinander WW. aus → Komplex 
 ### Lipide
 Fette sind Ester, die aus Fettsäuren und Glycerin bestehen und so Triglyceride bilden. Fettsäuren werden in gesättigte und ungesättigte Fettsäuren unterschieden:
 
