@@ -272,6 +272,21 @@ Fette sind Gemische aus verschiedenen Triglyceriden, wobei die Schmelztemperatur
 -	Omega-6-Fettsäuren: Die Doppelbindung befindet sich vom Omega-Ende aus an der sechsten C-C Bindung
 
 ### (Tenside)
+Tenside → reinigende Wirkung 
+Waschen v. Schmutz aus Kleidung wird v. Seife in drei Schritten unterstützt 
+
+1. Benetzung <p>
+- Schmutzfleck = hydrophob → Seifen-Ionen lagern sich mit hydrophoben Schwänzen an Schmutz an → hydrophiler Kopf v. Schmutz abgewandt (zu H20)
+- so benetzen sie gesamte Oberfläche des Schmutzflecks 
+
+2. Ablösen <p>
+- Seifen-Anionen drängen sich zw. Schmutz u. Material → neg. geladene Köpfe stoßen sich ab 
+- wird durch mechan. Einwirkung d. Waschmaschine unterstützt → mehr hydrophile Köpfe geraten aneinander u. stoßen sich ab 
+
+3. Dispergieren/ Zerteilen/ Emulgieren <p>
+- Seifen-Ionen drängen sich zw. Schichten d. Schmutzpartikel → wird zerteilt u. vollständig umnetzt 
+- können leichter v. H20 weggespült werden
+
 ### (Nitroverbindungen)
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
