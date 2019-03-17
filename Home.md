@@ -632,6 +632,7 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 ### Diaphragmaverfahren
 ![Diaphragma](https://github.com/LksWlprn/Chemie/blob/master/Diaphragmaverfahren_(german).svg)
 ### Amalgamverfahren
+![Amalgan](https://github.com/LksWlprn/Chemie/blob/master/Chloralkali.svg)
 ## Kupferraffination
 Bei der Raffination eines Stoffes geht es darum, einen Rohstoff in eine Reinform zu bringen, in der so wenig Verunreinigungen, wie möglich, vorhanden sind.
 In einer Elektrolysezelle wird Rohkupfer an der Anode zu zweifach positiven Kupferionen oxidiert, die sich an der Kathode aus Reinkupfer anlagern, sodass Reinkupfer erzeugt wird. Alle anderen Materialien im Rohkupfer werden nicht an der Kathode reduziert, da zwischen Kupferanode und der Kupferkathode die kleinste Zersetzungsspannung besteht. Alle anderen Verunreinigungen, wie Zink, gehen in Lösung oder setzen sich, wie Gold, am Boden ab.
