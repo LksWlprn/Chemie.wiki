@@ -589,6 +589,9 @@ o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Knallgasreaktion
 ## Glimmspanprobe
 ## Kalkwasserprobe
+Nachweis von Kohlenstoffdioxid in Wasser mit gelöstem Calciumoxid, das mit CO2 reagiert: <p>
+![Kalkwasser](https://github.com/LksWlprn/Chemie/blob/master/Kalkwasserprobe.PNG)
+Es entsteht ein weißer Niederschlag, der das Kohlendioxid nachweist.
 ## Beilstein Probe
 ## Bromwasserprobe
 ## Massenspektrometrie
