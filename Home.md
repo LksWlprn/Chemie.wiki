@@ -161,10 +161,7 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 Verbindungen mit endständiger Carbonyl-Gruppe sind Aldehyde, ist die Carbonyl-Gruppe an einem sekundären Kohlenstoffatom, handelt es sich um Ketone. <p>
 Nachweis durch Fehling- oder Tollensprobe
 ### Carboxy Gruppe
-### Carboxyl Gruppe
-### Carboxylat Ion
 ### Hydroxy Gruppe
-### Keto Gruppe
 ### Nitro Gruppe
 ## Kunststoffe
 ### Polymerisation
