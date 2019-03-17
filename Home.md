@@ -239,13 +239,13 @@ Kohlenhydrate oder Saccharide, zu denen vor allem die Zucker und die Stärken ge
 
 Di-, Oligo-, oder Polysaccharide können durch eine Kondensationsreaktion von zwei 
 Sacchariden entstehen. Kohlenhydrate sind definiert als Aldehyde oder Ketone mit zwei oder mehr Hydroxy-Gruppen. Kohlenhydrate mit einem Aldehyd werden als Aldosen, Kohlenhydrate mit einem Keton als Ketosen bezeichnet. Kohlenhydrate entstehen aus Polyalkoholen dadurch, dass eine Hydroxy-Gruppe zu einer Carbonyl-Gruppe dehydriert wird, was sich am einfachsten am Glycerin (Glycerol) zeigen lässt.
-- Glucose
+- **Glucose** <p>
 Glucose ist ein Monosaccharid. Es gibt zwei Enantiomere: D-Glucose und L-Glucose. In der Natur kommt ausschließlich D-Glucose vor. Diese wird auch als Traubenzucker oder Dextrose bezeichnet. Als Kohlenhydrat mit sechs C-Atomen gehört Glucose zu den Hexosen. Als Aldose hat die Glucose eine Aldehydfunktion am ersten Kohlenstoffatom.
 
-- Fructose
+- **Fructose** <p>
 Fructose ist ein Monosaccharid. Fructose ist eine farb- und geruchlose, leicht wasserlösliche, sehr süß schmeckende Verbindung, die prismen-oder nadelförmige Kristalle bildet. Auch sie kommt in zwei Enantiomeren vor, relevant ist auch hier nur die D-Fructose. 
 
-- Saccharose
+-  **Saccharose** <p>
 Saccharose ist ein Disaccharid. Saccharose besteht als Dimer aus je einem Molekül α-D-Glucose und β-D-Fructose. Saccharose ist ein nicht reduzierendes Disaccharid. Dies bedeutet, dass im Saccharose Molekül die beiden Komponenten so miteinander verbunden vorliegen, dass keine Aldehydgruppe unter Ringöffnung (weder vom Glucose- noch vom Fructose-Molekül) gebildet werden kann.
 ### Peptide und Proteine
 Primärstruktur: <p>
