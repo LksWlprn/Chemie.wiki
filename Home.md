@@ -452,6 +452,7 @@ Grundsätze:
 -	Diese wird bei 25°C in eine Lösung mit der Oxoniumionen-Konzentration c(H3O+) = 1 mol*L (also pH=0) getaucht und wird von Wasserstoff unter einem Druck von p=1013 hPa umspült
 -	Die Spannung zwischen einem Halbelement unter Standard-bedingungen und dem Bezugshalbelement (Standardwasserstoff-elektrode) heißt Standardredoxpotenzial bzw. Standardelektroden-potenzial
 - Es wird mit dem Symbol U0 gekennzeichnet und in Volt angegeben
+![Standardelektrodenpotenziale](https://github.com/LksWlprn/Chemie/blob/master/tabelle2-redox-ca.gif)
 #### Nernstgleichung
 Weicht die Konzentration einer Redoxreaktion in einer galvanischen Zelle von den Standardwerten (1 mol/l) ab, kann zur Berechnung des Elektrodenpotenzials die Nernstgleichung verwendet werden:
 ![Nernst](https://github.com/LksWlprn/Chemie/blob/master/NernstscheGleichung.png)
