@@ -293,7 +293,6 @@ Waschen v. Schmutz aus Kleidung wird v. Seife in drei Schritten unterstützt
 - Seifen-Ionen drängen sich zw. Schichten d. Schmutzpartikel → wird zerteilt u. vollständig umnetzt 
 - können leichter v. H20 weggespült werden
 
-### (Nitroverbindungen)
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
 
