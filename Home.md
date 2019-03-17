@@ -512,9 +512,8 @@ o	6 ml der Silbernitratlösung [0,1M] in ein sehr sauberes (neues) Reagenzglas <
 o	Tropfenweise Ammoniaklösung [5%] hinzugeben, bis grauer-brauner Niederschlag wieder verschwindet (=Tollenz-Reagenz) <p>
 •	Versuch:
 o	In die Tollenz-Reagenz die Probe (am besten in wässriger Lösung) der Testsubstanz geben und in einem Wasserbad (> 70°C) erwärmen  <p>
-o	 wenn Aldehyd in der Lösung: dann bildet sich ein silberner Niederschlag (Grund: Silbernitrat) <p>
+o	wenn Aldehyd in der Lösung: dann bildet sich ein silberner Niederschlag (Grund: Silbernitrat) <p>
 o	Das Aldehyd wird oxidiert zur Carbonsäure
-## Iod-Stärke Reaktion
 ## Silbernitrat Probe
 ## Knallgasreaktion
 ## Glimmspanprobe
@@ -522,6 +521,8 @@ o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Beilstein Probe
 ## Bromwasserprobe
 ## Massenspektrometrie
+Massenspektrometrie ist eine Methode zur Ermittlung der Masse und Häufigkeit geladener Teilchen. Das Prinzip der Massenspektrometrie besteht darin, aus Atomen oder Molekülen durch geeignete Ionisationsverfahren Ionen zu erzeugen, diese nach ihrem Verhältnis Masse/Ladung (m/z) zu trennen und mit Hilfe einer Registriereinrichtung das Massenspektrum aufzuzeichnen. <p>
+Die Massenspektrometrie dient zur Strukturaufklärung organischer und anorganischer Verbindungen zur Spurenanalyse, zur exakten Bestimmung von Atommassen und Isotopenhäufigkeiten, zur Ermittlung von Ionisierungs-, Bildungs- und Dissoziationsenergien, zur Bestimmung der Elementarzusammensetzung organischer Verbindungen, zur Untersuchung von Ionenreaktionen in der Gasphase u. a. Beispielweise kann je nach Ladung und Masse bei Ablenkung in einem Magnetfeld ein Massenspektrum erzeugt werden, durch das spezifische Teilchen identifiziert werden können.
 ## Gaschromatografie
 -	Analyseverfahren für Substanzgemische (zur Auftrennung von Gemischen in einzelne chemische Verbindungen)
 -	Probe sollte gasförmig oder in einem organischen Lösemittel gelöst sein
