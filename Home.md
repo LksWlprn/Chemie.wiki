@@ -433,7 +433,8 @@ und für pK_B vice versa.
 ![Ks Wert](https://github.com/LksWlprn/Chemie/blob/master/Ks%20wert.PNG)
 Im Massenwirkungsterm ist die Konzentration des Wassers bereits in den K_s Wert verrechnet.
 ### Protolyse
-#### Potolysegrad
+#### Protolysegrad
+Der Protolysegrad, also das Ausmaß an Protolysierung in einer sauren Lösung, wird durch ein Alpha angegeben und wird durch das Verhältnis von protolysierter Säure- bzw. Basekonzentration zur Gesamtkonzentration bestimmt (kann also zwischen 0 und 1 liegen).
 #### Autoprotolyse und Ampholyte
 Ampholyte sind Teilchen die als Brönstedsäure und -base reagieren können (amphoteres Verhalten). Die Wasserlöslichkeit der Ampholyte hängt stark vom pH-Wert ab. Manche Ampholyte reagieren mit sich selbst, das bekannteste Beispiel dafür ist Wasser. Es reagiert mit Säuren zu H3O+ oder mit Basen zu OH−, dieses Verhalten zeigt sich auch in reinem Wasser als Autoprotolyse. Nach dem Ionenprodukt des Wasser liegen 10^-7 mol/l als Hydroxidionen und gleichviele Oxoniumionen stets in neutralem Wasser vor.
 #### Mehrprotonige Säuren
