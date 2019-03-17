@@ -84,6 +84,7 @@ In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmögli
 **∆S_ges=∆S_sys+∆S_umg ≥ 0 J/(K*mol)**
 Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
 ## Enthalpie
+**(7)** <p>
 Man unterscheidet in der Thermodynamik zwischen drei Arten von Systemen, die mit der Umgebung (Universum) wechselwirken können:
 -	Offene Systeme: Stoffaustausch + Energieaustausch mit dem Universum
 -	Geschlossene Systeme: Energieaustausch mit dem Universum
