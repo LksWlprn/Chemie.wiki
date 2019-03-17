@@ -588,14 +588,16 @@ o	Tropfenweise Ammoniaklösung [5%] hinzugeben, bis grauer-brauner Niederschlag 
 o	In die Tollenz-Reagenz die Probe (am besten in wässriger Lösung) der Testsubstanz geben und in einem Wasserbad (> 70°C) erwärmen  <p>
 o	wenn Aldehyd in der Lösung: dann bildet sich ein silberner Niederschlag (Grund: Silbernitrat) <p>
 o	Das Aldehyd wird oxidiert zur Carbonsäure
-## Silbernitrat Probe
 ## Knallgasreaktion
+Nachweis von Wasserstoff
 ## Glimmspanprobe
+Nachweis von Sauerstoff
 ## Kalkwasserprobe
 Nachweis von Kohlenstoffdioxid in Wasser mit gelöstem Calciumoxid, das mit CO2 reagiert: <p>
 ![Kalkwasser](https://github.com/LksWlprn/Chemie/blob/master/Kalkwasserprobe.PNG)
 Es entsteht ein weißer Niederschlag, der das Kohlendioxid nachweist.
 ## Beilstein Probe
+Ein Kupferdraht wird am Ende zu einer Öse gebogen und solange in der nicht leuchtenden Brennerflamme geglüht, bis eine eventuell auftretende grüne Flammenfärbung verschwindet. Dann hält man die heiße Öse in die Probensubstanz und erhitzt sie wieder in der Flamme. Als Testprobe eignet sich beispielsweise PVC-Pulver. Beim Vorhandensein von halogenhaltigen Verbindungen entsteht eine grüne Flammenfärbung. Die in der Substanz gebundenen Halogen-Atome bilden mit dem Kupfer des Drahtes flüchtige Kupferhalogenide, die die Flamme grün färben. PVC ist beispielweise ein Kunststoff, in dem Chlor-Atome chemisch gebunden sind.
 ## Bromwasserprobe
 Reaktion mit Brom als Nachweis für Mehrfachbindungen:
 - Bromierung eines Alkens/Alkins: Bromwasser (rot-braun) wird entfärbt 
