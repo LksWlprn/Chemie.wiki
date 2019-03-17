@@ -39,7 +39,7 @@ Nach dem Schalenmodell befinden sich Elektronen in der Atomhülle auf unterschie
 Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wolfgang Paulis und Paul Diracs ergeben sich sogenannte Quantenzahlen, durch die den Elektronen im Atom bestimmte Orbitale zugeordnet werden können. Jedes Elektron in der Atomhülle kann durch vier Quantenzahlen beschrieben werden und nur ein Elektron darf genau die ihm zugeordneten Quantenzahlen besitzen. Die Schalen beschreiben die Hauptquantenzahl (n), wobei für die K-Schale n=1, für die L-Schale n=2 und so weiter. Die Nebenquantenzahl l spezifiziert genauer das Orbital, wobei innerhalb der Schalen jeweils die Orbitale s (l=0), p (l=1), d (l=2) und f (l=3) existieren können. Es gilt, dass l stets eine kleinere Zahl ist, als n. Die dritte Quantenzahl m ist die Magnetquantenzahl, die die Orientierung eines Orbitals in die Achsen x, y und z angibt und im Bereich von -l bis l liegen kann. Schließlich kann jedes Orbital einer bestimmten Orientierung jeweils zwei Elektronen beherbergen, die die Spinquantenzahlen ↑ (+1/2) und ↓ (-1/2) besitzen können. Jedes Atom strebt einen Zustand an, in dem auf dem äußersten Orbital, zwei Elektronen (Valenzelektronen) vorhanden sind, da sie zu zweit eine energetisch günstigere Konstellation bieten. Die Valenzelektronen auf der äußersten Schale eines Atoms stehen für Bindungen bereit. Wenn sich die Orbitale zweier Atome überlappen, werden die Elektronen automatisch im überlappenden Bereich gehalten und es entsteht eine kovalente Bindung. <p>
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
-**(2)** <p>
+**(4)** <p>
 -	Mit dem EPA-Modell lässt sich die räumliche Struktur von Molekülen aus der Lewis-Formel herleiten (bindende und freie Elektronenpaare)
 -	Oktettregel mit Ausnahmen: Oktettlücke (Bsp.: BF3), Oktetterweiterung ab der dritten Periode (Bsp.: SF6)
 -	Nur auf kovalente Verbindungen anwendbar, nicht auf Ionenverbindungen
@@ -52,16 +52,16 @@ Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wo
      -	Trigonal (120°)-bipyramidal (90, 180°) (fünf bindende gleichwertige Elektronenpaare) 
 
 ## Elektronegativität
-**(2)** <p>
+**(3)** <p>
 Die Elektronegativität wird genutzt, um die Fähigkeit eines Elements innerhalb einer Bindung Elektronen an sich zu ziehen, zu beschreiben. Die Elektronegativität wird umso größer, je weniger Elektronen einem Element zur Edelgaskonfiguration fehlen, wie man in dieser Übersicht erkennen kann:
 ![Elektronegativität](https://github.com/LksWlprn/Chemie/blob/master/Elektronegativit%C3%A4t.PNG)
 Je größer die Differenz der Elektronegativität eines Bindungspartners zu einem anderen Bindungspartner, desto stärker die Polarisation und desto stärker die Wechselwirkung. 
 
 ## Edelgaskonfiguration
-**(2)** <p>
+**(3)** <p>
 Atome streben eine Elektronenkonfiguration an, in der ihre Hüllen in einem besonders stabiles Zustand existieren, was möglich wird, wenn die Elektronenzahl derer von den nächstgelegenen Edelgasen entspricht. Man spricht auch von der Oktettregel, da in der äußeren Hülle ab der zweiten Periode ein Zustand mit acht Elektronen angestrebt wird. Die Atome erreichen diesen Zustand durch kovalente Bindungen, innerhalb derer zwei Atome mehrere Elektronen teilen. Sauerstoff benötigt zum Edelgaszustand beispielsweise zwei weitere Elektronen. Daher geht es mit sich selbst als elementarer Sauerstoff eine Doppelbindung ein, bei dem jedes Sauerstoffatom die zusätzlichen zwei Elektronen erhält, die es zur Edelgaskonfiguration benötigt. 
 ## Oxidationszahlen
-**(3)** <p>
+**(5)** <p>
 Die Oxidationszahl gibt die Ladungszahl eines Teilchens innerhalb eines Moleküls an, wenn es als einzelnes einatomiges Ion vorliegen würde. 
 1.	Atome im elementaren Zustand haben immer die Oxidationszahl 0 (z. B. I2, C, O2, P4, S8; 0 ist aber auch in Verbindungen mit anderen Elementen möglich).
 2.	Bei einatomigen Ionen entspricht die Oxidationszahl der Ionenladung (z. B. Cu2+ hat die Oxidationszahl +2, Ag+ hat die Oxidationszahl +1).
@@ -72,6 +72,7 @@ Die Oxidationszahl gibt die Ladungszahl eines Teilchens innerhalb eines Molekül
 
 # Energie
 ## Entropie
+**(6)** <p>
 Entropie ist ein Maß der Unordnung in einem System und nimmt universell zu, kann lokal jedoch durch Abgabe von Wärme sinken. Diese Wärme führt in der Umgebung allerdings stets zu einer größeren Entropiezunahme, als die im lokalen System stattfindende Entropieabnahme. Die Entropie ist definiert als <p>
 S_m=k* ln(W), <p>
 
@@ -95,13 +96,16 @@ Wird also Arbeit oder Wärme von einem System aufgenommen, nimmt die innere Ener
 ### Reaktionsenthalpie und Kalorimetrie
 Durch die Kalorimetrie wird die abgegebene oder aufgenommene Wärme eines Systems bei bestimmten Reaktionen in bestimmten Zeitintervallen gemessen. Über m* c* ∆T=Q kann die dabei umgewandelte Energie berechnen und darüber, wenn ∆H_m=-Q/n gesetzt wird, die Enthalpie.
 ### Bildungsenthalpie
+**(6)** <p>
 Die Bildungsenthalpie ist die Enthalpie, die bei der Bildung eines Mols eines Stoffes unter Standardbedingungen aus den Elementen des Stoffes frei wird bzw. umgesetzt wird. <p>
 **∆H=∑∆_f H(Produkte)-∑∆_f H(Edukte)** <p>
 Die Standardbildungsenthalpien sind dem Tafelwerk zu entnehmen. Elemente haben eine Standardbildungsenthalpie von 0 kJ/mol.
 ### Bindungsenthalpie
+**(3)** <p>
 Bindungsenthalpien können grob zur Einschätzung der Gesamtenthalpie einer Reaktion genutzt werden, sind jedoch ungenau, da sie beispielsweise nicht beachten, dass Kohlenstoffatome an verschiedenen Positionen in einem Alkan unterschiedliche Bindungsenthalpien besitzen müssten. Um die Reaktionsenthalpie zu berechnen, müssen alle Bindungsenthalpien der beteiligten Edukte auf der einen und der Produkte auf der anderen Seite addiert werden (es ist auch auf die Stöchiometrie der Reaktionsgleichung zu achten), wonach die Bindungsenthalpien der Edukte von den Bindungsenthalpien der Produkte subtrahiert werden: <p>
 **∆H=∑∆_b H(Edukte)-∑∆_b H(Produkte)**
 ### Freie Enthalpie
+**(7)** <p>
 Die freie Enthalpie ∆G kann erklären, warum eine Reaktion freiwillig abläuft, indem sie Entropie und Enthalpie verknüpft. Wo für herkömmliche Reaktionsenthalpien die Begriffe **Exotherm** und **Endotherm** verwendet werden, nutzt man für die freie Enthalpie **Exergonisch** und **Endergonisch**. Ist eine Reaktion exergonisch läuft sie freiwillig ab. Die freie Enthalpie ist dann ∆G<0. Läuft eine Reaktion nicht freiwillig ab, ist die Reaktion endergonisch. Welche Enthalpien und Entropien für diese Fälle nötig sind, erklärt die **Gibbs-Helmholtz-Gleichung**:
 ![Freie Enthalpie](https://github.com/LksWlprn/Chemie/blob/master/gibbs-gleichung.jpg)
 Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu einem negativen Wert für ∆G bei, wonach also Reaktionen bei höheren Temperaturen und größerer Unordnung eher bestrebt sind freiwillig zu reagieren.
