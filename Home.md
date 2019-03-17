@@ -343,6 +343,8 @@ In der Stoßtheorie werden Teilchen als starre Kugeln betrachtet, die sich ununt
 - Die Kollision führt nur zur Reaktion, wenn die Teilchen eine Mindestenergie E_min besitzen und in passender räumlicher Orientierung aufeinandertreffen
 - Je häufiger Kollisionen stattfinden, desto schneller ist die Gesamtreaktion
 ### Geschwindigkeitsgesetz
+**V=k*c(A)*c(B)** <p>
+, wobei k, die Geschwindigkeitskonstante ist, die durch die Arrheniusgleichung bestimmt wird und A und B Edukt-Teilchen sind, die nach der Kollisionstheorie zusammenstoßen.
 #### Geschwindigkeitsbestimmender Schritt
 Warum lässt sich ein Geschwindigkeitsgesetz nicht einfach aus der Reaktion ableiten? (siehe Überlegungen der Stoßtheorie)
 Reaktionen laufen in der Regel in mehreren Einzelschritten, sogenannten Elementarreaktionen, ab. Die langsamste dieser Elementarreaktionen ist der „Flaschenhals“ und bestimmt die Geschwindigkeit der Reaktion. Man spricht vom geschwindigkeitsbestimmenden Schritt.
@@ -369,7 +371,7 @@ o	**Druck**:
 o	Katalysator:
 -	Katalysatoren beschleunigen chemische Reaktionen durch herabsetzen der Aktivierungsenergie. Sie liegen nach der Reaktion unverändert vor. <p>
 
-o	Oberfläche:
+o	Oberfläche/Zerteilungsgrad:
 -	Große Oberfläche: schnellere Reaktion
 
 
