@@ -254,16 +254,16 @@ Fructose ist ein Monosaccharid. Fructose ist eine farb- und geruchlose, leicht w
 -  **Saccharose** <p>
 Saccharose ist ein Disaccharid. Saccharose besteht als Dimer aus je einem Molekül α-D-Glucose und β-D-Fructose. Saccharose ist ein nicht reduzierendes Disaccharid. Dies bedeutet, dass im Saccharose Molekül die beiden Komponenten so miteinander verbunden vorliegen, dass keine Aldehydgruppe unter Ringöffnung (weder vom Glucose- noch vom Fructose-Molekül) gebildet werden kann.
 ### Peptide und Proteine
-Primärstruktur: <p>
-Kette von Aminosäurensequenzen, die durch Peptidbindungen verknüpft sind 
-Sekundärstruktur: <p>
+**Primärstruktur**: <p>
+Kette von Aminosäurensequenzen, die durch Peptidbindungen verknüpft sind <p>
+**Sekundärstruktur**: <p>
 ◦ a-Helix: spiralisierte Polypeptidkette, durch H-Brücken stabilisiert 
-- ß-Faltblatt: zwei gegenläufige Protein-Moleküle → durch H-Brücken verbunden; Reste stehen jeweils nach oben oder Unten ab 
-Tertiärstruktur: <p>
+- ß-Faltblatt: zwei gegenläufige Protein-Moleküle → durch H-Brücken verbunden; Reste stehen jeweils nach oben oder Unten ab  <p>
+**Tertiärstruktur**: <p>
  ◦ Aminosäuren bilden unregelmäßige (amorphe) Proteinstrukturen im Raum → Muster ist für bestimmte Moleküle immer gleich → Struktur v. den WW. Bedingt → abhängig v. Resten = strukturgebend 
 - Ionenbindungen → Disulfidbrücken → H-Brückenbindungen → Van-d-Waals 
-- Mutationen → WW. Können nicht mehr gebildet werden → strukturverändernd → Protein kann nicht wie vorgesehen entstehen 
-Quartärstruktur: <p>
+- Mutationen → WW. Können nicht mehr gebildet werden → strukturverändernd → Protein kann nicht wie vorgesehen entstehen  <p>
+**Quartärstruktur**: <p>
 - aus in Tertiärstruktur vorliegenden Polypeptidketten bilden sich Untereinheiten → bilden untereinander WW. aus → Komplex 
 ### Lipide
 Fette sind Ester, die aus Fettsäuren und Glycerin bestehen und so Triglyceride bilden. Fettsäuren werden in gesättigte und ungesättigte Fettsäuren unterschieden:
