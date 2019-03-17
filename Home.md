@@ -627,13 +627,7 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 2. eigentliche Ammoniaksynthese (und Aufbereitung des Produktgemisches)
 ## Kontaktverfahren (Schwefelsäure Herstellung)
 ## Chlor-Alkali Elektrolyse
-| Vorteile       |  Diaphragma         |   Membran                 |  Amalgan     |
-| -------------- | ------------------- | ------------------------- | ------------ |
-| - kostengünstig
-  - Diaphragma ist umemepfindlich      | - keine problematischen Stoff
-- geringer Energiebedarf
-- relativ reine Lauge als Produkt      | - sehr reine Produkte
-- sehr sorgfältige Prozesstrennung                          |
+![](https://github.com/LksWlprn/Chemie/blob/master/Chlor%20alkali%20elektrolyse.png)
 ### Membranverfahren
 ![Membran](https://github.com/LksWlprn/Chemie/blob/master/Membranverfahren_(german).svg)
 ### Diaphragmaverfahren
