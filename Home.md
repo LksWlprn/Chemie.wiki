@@ -468,7 +468,7 @@ Bei einer starken Säure (Bei starken Säuren gilt für den Anfangs-pH: pH=-log(
 Bei einer schwachen Säure <p>
 ![Titrationskurve](https://github.com/LksWlprn/Chemie/blob/master/chemie_001500_titration_stark_schwach.png)
 #### Anfangs-pH
-Ohne Zugabe einer Lauge kann angenommen werden, dass c_0(HA)=c(HA). Man rechnet nur mit den Werten für Säuren, da bisher nur eine saure Lösung vorliegt, bzw. falls nur eine Lauge vorliegt, wird nur mit den Werten für Basen gerechnet [pK_B und c(A-)]
+Ohne Zugabe einer Lauge kann angenommen werden, dass c_0(HA)=c(HA). Man rechnet nur mit den Werten für Säuren, da bisher nur eine saure Lösung vorliegt, bzw. falls nur eine Lauge vorliegt, wird nur mit den Werten für Basen gerechnet [pK_B und c(A-)].
 
 ![Anfangs-pH](https://github.com/LksWlprn/Chemie/blob/master/enph.PNG)
 #### Halbäquivalenzpunkt (HÄP)
