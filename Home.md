@@ -161,11 +161,27 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 ### Polymerisation
 Diese Reaktion läuft nur mit ungesättigten Monomeren, die also Doppel- oder Dreifachbindungen besitzen, welche in einer Kettenreaktion aufgespalten werden. Initiatoren sind Radikale, die die Mehrfachbindung angreifen, was zur Radikalischen Polymerisation führt, wobei auch andere uninteressantere Polymerisationen, wie die kationische und anionische Polymerisation existieren. 
 ![Radikalische Polymerisation](https://github.com/LksWlprn/Chemie/blob/master/radikalische_polymerisation.jpg)
+Durch Polymerisation entstehen: 
+-	Polyethen (PE)
+-	Polypropen (PP)
+-	Polystyrol (PS)
+-	Polyvinylchlorid (PVC)
+-	Polyacrylnitril (PAN)
+-	Polytetrafluorethen (Teflon)
+-	Polyacrylate
+
 ### Polykondensation
-Diese Reaktion läuft nur mit Monomeren ab, die zwei funktionelle oder mehr Gruppen besitzen, die unter Abspaltung von Wasser, Halogenwasserstoff oder Alkohol reagieren. Durch bifunktionelle Monomere entsteht ein dreidimensionales Netz. Beispiele für Kunststoffe, die durch Polykondensation entstehen, sind Polyamide, Phenoplaste oder Polyester. 
+Diese Reaktion läuft nur mit Monomeren ab, die zwei funktionelle oder mehr Gruppen besitzen, die unter Abspaltung von Wasser, Halogenwasserstoff oder Alkohol reagieren. Durch bifunktionelle Monomere entsteht ein dreidimensionales Netz. Beispiele für Kunststoffe, die durch Polykondensation entstehen, sind Polyamide, Phenoplaste oder Polyester. <p>
+**Teilschritte bei der Bildung eines Polyesters:** <p>
+1.	Ein Proton (H+) lagert sich an das negativ polarisierte Carbonyl-Sauerstoffatom der Carbonsäure an, die positive Ladung wird auf das Carbonyl-Kohlenstoffatom verschoben, es bildet sich ein Carbokation, das leicht von Nucleophilen angegriffen werden kann.
+2.	Ein Alkohol lagert sich an die Carbonsäure an, dabei wird eine kovalente Bindung zwischen dem negativ polarisierten, nucleophilen Sauerstoffatom der Hydroxylgruppe des Alkohols und dem positiv geladenen, elektrophilen Kohlenstoffatom der Carbonsäure gebildet, und die positive Ladung verschiebt sich auf das Sauerstoffatom des Alkohols (was dem stark elektronegativen, elektronenziehendem Sauerstoff nicht gefällt und das Molekül sehr instabil macht).
+3.	Das positiv geladene Sauerstoffatom will die positive Ladung loswerden und gibt daher ein Proton (H+) ab, dieses lagert sich an das nächstliegende Sauerstoffatom an, woraufhin dieses die positive Ladung bekommt (was natürlich auch nicht ideal ist).
+4.	An das nun positiv geladene Sauerstoffatom sind bereits zwei Wasserstoffatome gebunden, für den Sauerstoff ist es also kein Problem, sich das Elektronenpaar zu schnappen, mit dem er an das Kohlenstoffatom gebunden ist und sich so als (ungeladenes) Wassermolekül (H2O) vom Rest des Moleküls abzuspalten. Die positive Ladung ist nun wieder am Kohlenstoffatom, wo sie zu Beginn schon einmal war.
+5.	Das Molekül ist auch mit der positiven Ladung am Kohlenstoff nicht wirklich stabil, daher wird ein Proton (H+) von der noch vorhandenen Hydroxylgruppe abgespalten (die Umkehrreaktion von Schritt 1): Wir haben einen Ester erhalten.
+
 ### Polyaddition
 Die Reaktion läuft über Monomere mit zwei oder mehr funktionellen Gruppen ab, ohne dass ein Molekül dabei abgespalten wird. An eine Doppelbindung kann demnach ein anderes Monomer binden, um einen Thermoplasten oder Duroplasten zu bilden.
-Beispiel für einen Kunststoff, der durch Polyaddition entsteht, ist Polyurethan.
+Beispiele für Kunststoffe, die durch Polyaddition entstehen, sind Polyurethan oder Polyharnstoffe.
 
 ### Thermoplaste
 Thermoplaste sind kettenförmig linear oder wenig verzweigte Makromoleküle, die nicht untereinander vernetzt, sondern nur durch Wechselwirkungen (z.B. van-der-Waals Kräfte oder Wasserstoffbrücken) zusammengehalten werden. Die Moleküle sind sehr lang und besitzen amorphe und kristalline Anteile (siehe Struktureigenschaften von Kunststoffen), die entweder wirr verknäult oder parallel ordentlich angeordnet sind. Thermoplaste gehen innerhalb eines Temperaturintervalls vom weichen in den zähflüssigen Zustand über, wobei sie Schwingung geraten, sodass die zwischenmolekularen Kräfte überwunden werden. 
