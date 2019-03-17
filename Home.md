@@ -645,6 +645,8 @@ Bei der Raffination eines Stoffes geht es darum, einen Rohstoff in eine Reinform
 In einer Elektrolysezelle wird Rohkupfer an der Anode zu zweifach positiven Kupferionen oxidiert, die sich an der Kathode aus Reinkupfer anlagern, sodass Reinkupfer erzeugt wird. Alle anderen Materialien im Rohkupfer werden nicht an der Kathode reduziert, da zwischen Kupferanode und der Kupferkathode die kleinste Zersetzungsspannung besteht. Alle anderen Verunreinigungen, wie Zink, gehen in Lösung oder setzen sich, wie Gold, am Boden ab.
 ## Aluminiumgewinnung
 ![](https://github.com/LksWlprn/Chemie/blob/master/aluminium-herstellung-05.PNG)
+**Vorbereitung**: <p>
+**Schmelzflusselektrolyse**: <p>
 Durch Kryolith wird die Reaktionstemperatur auf 950°C reduziert. Aluminium sinkt nach unten und wird dort entnommen, Sauerstoffionen steigen durch die Schmelze nach oben und reagieren mit den verstellbaren Kohlenstoff-Anoden zu Kohlenstoffdioxid und Kohlenstoffmonoxid, weshalb diese nach einer gewissen Zeit aufgebraucht sind und nachgeschoben werden müssen. Bei manchen anderen Metall-Gewinnungsarten, wie der Magnesiumgewinnung, steigt das Magnesium nach oben, weshalb durch eine Edelgasatmosphäre eine Reaktion zu Magnesiumoxid verhindert werden muss. 
 ## Erdöl und Erdgas (Cracken)
 -	Destillation liefert nur Gemische mit bestimmten Siedebereichen (Fraktionen)
