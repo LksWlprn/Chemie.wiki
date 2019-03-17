@@ -628,6 +628,7 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 ## Kontaktverfahren (Schwefelsäure Herstellung)
 ## Chlor-Alkali Elektrolyse
 ### Membranverfahren
+![Membran](https://github.com/LksWlprn/Chemie/blob/master/Membranverfahren_(german).svg)
 ### Diaphragmaverfahren
 ![Diaphragma](https://github.com/LksWlprn/Chemie/blob/master/Diaphragmaverfahren_(german).svg)
 ### Amalgamverfahren
