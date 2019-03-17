@@ -158,11 +158,14 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 ## Funktionelle-Gruppen
 ### Amino-Gruppe
 ### Carbonyl Gruppe
-### Carboxylat Ion
+Verbindungen mit endständiger Carbonyl-Gruppe sind Aldehyde, ist die Carbonyl-Gruppe an einem sekundären Kohlenstoffatom, handelt es sich um Ketone. <p>
+Nachweis durch Fehling- oder Tollensprobe
 ### Carboxy Gruppe
 ### Carboxyl Gruppe
+### Carboxylat Ion
 ### Hydroxy Gruppe
 ### Keto Gruppe
+### Nitro Gruppe
 ## Kunststoffe
 ### Polymerisation
 Diese Reaktion läuft nur mit ungesättigten Monomeren, die also Doppel- oder Dreifachbindungen besitzen, welche in einer Kettenreaktion aufgespalten werden. Initiatoren sind Radikale, die die Mehrfachbindung angreifen, was zur Radikalischen Polymerisation führt, wobei auch andere uninteressantere Polymerisationen, wie die kationische und anionische Polymerisation existieren. 
