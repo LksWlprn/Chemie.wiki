@@ -439,6 +439,7 @@ Ampholyte sind Teilchen die als Brönstedsäure und -base reagieren können (amp
 #### Mehrprotonige Säuren
 Bei einer Reaktion mit einer starken Base geben mehrprotonige Säuren mehrere Protonen ab. Daher kommt es auch zu mehreren pH-Sprüngen. 
 #### Salze als Säuren
+Salze, die sich aus Teilchen zusammensetzen, die aus einer starken Säure und einer schwachen Base bzw. einer schwachen Säure und einer starken Base stammen, können in Wasser Säuren oder Basen bilden und damit der pH-Wert der wässrigen Lösung verändern. Ein Beispiel ist Ammoniumchlorid, wobei Chlorid von einer starken Säure (HCl) stammt und daher den pH-Wert unbeeinflusst lässt, während Ammonium-Ionen eine schwache Base sind den pH-Wert beeinflussen.
 ### Titration
 -	Quantitatives Analyseverfahren
 -	Bei einer Titration benutzt man die Eigenschaft, dass sich Säuren und Basen gegenseitig neutralisieren
