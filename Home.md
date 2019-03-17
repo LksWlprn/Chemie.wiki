@@ -236,6 +236,7 @@ Kohlenhydrate oder Saccharide, zu denen vor allem die Zucker und die Stärken ge
 -	Disaccharide (2 Monosaccharide),
 -	Oligosaccharide (3 - 10 Monosaccharide),
 -	Polysaccharide
+
 Di-, Oligo-, oder Polysaccharide können durch eine Kondensationsreaktion von zwei 
 Sacchariden entstehen. Kohlenhydrate sind definiert als Aldehyde oder Ketone mit zwei oder mehr Hydroxy-Gruppen. Kohlenhydrate mit einem Aldehyd werden als Aldosen, Kohlenhydrate mit einem Keton als Ketosen bezeichnet. Kohlenhydrate entstehen aus Polyalkoholen dadurch, dass eine Hydroxy-Gruppe zu einer Carbonyl-Gruppe dehydriert wird, was sich am einfachsten am Glycerin (Glycerol) zeigen lässt.
 - Glucose
