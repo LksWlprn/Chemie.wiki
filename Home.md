@@ -486,7 +486,7 @@ Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH
 ![Indikatoren](https://github.com/LksWlprn/Chemie/blob/master/S%C3%A4uren_und_Laugen_-_Farbspektrum_verschiedener_Indikatoren.svg)
 ## Redoxreaktionen
 ### Galvanische Zelle
-Grundsätze: 
+Grundsätze: <p>
 **Elektronendonator = Oxidation = Anode = Minuspol = unedel = kleineres Standardpotenzial** <p>
 **Elektronenakzeptor = Reduktion = Kathode = Pluspol = edel = größeres Standardpotenzial**
 
@@ -512,9 +512,9 @@ Grundsätze:
 -	Unter dem Standardpotential eines Redoxpaares versteht man die unter Standardbedingungen messbare elektrische Spannung zwischen einer Wasserstoffhalbzelle und der Halbzelle jenes Redoxpaares
 
 **Bedeutung**: <p>
--	Um Halbzellen nach ihren Elektrodenpotenzialen zu ordnen, misst man die Spannung gegen eine Bezugshalbzelle, der Standardwasserstoff¬halbzelle 
+-	Um Halbzellen nach ihren Elektrodenpotenzialen zu ordnen, misst man die Spannung gegen eine Bezugshalbzelle, der Standardwasserstoffhalbzelle 
 -	Diese wird bei 25°C in eine Lösung mit der Oxoniumionen-Konzentration c(H3O+) = 1 mol*L (also pH=0) getaucht und wird von Wasserstoff unter einem Druck von p=1013 hPa umspült
--	Die Spannung zwischen einem Halbelement unter Standard-bedingungen und dem Bezugshalbelement (Standardwasserstoff-elektrode) heißt Standardredoxpotenzial bzw. Standardelektroden-potenzial
+-	Die Spannung zwischen einem Halbelement unter Standardbedingungen und dem Bezugshalbelement (Standardwasserstoffelektrode) heißt Standardredoxpotenzial bzw. Standardelektrodenpotenzial
 - Es wird mit dem Symbol U0 gekennzeichnet und in Volt angegeben
 ![Standardelektrodenpotenziale](https://github.com/LksWlprn/Chemie/blob/master/tabelle2-redox-ca.gif)
 #### Nernstgleichung
