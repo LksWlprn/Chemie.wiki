@@ -487,8 +487,8 @@ Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH
 ## Redoxreaktionen
 ### Galvanische Zelle
 Grundsätze: 
--	Elektronendonator = Oxidation = Anode = Minuspol = unedel = kleineres Standardpotenzial
--	Elektronenakzeptor = Reduktion = Kathode = Pluspol = edel = größeres Standardpotenzial
+**Elektronendonator = Oxidation = Anode = Minuspol = unedel = kleineres Standardpotenzial** <p>
+**Elektronenakzeptor = Reduktion = Kathode = Pluspol = edel = größeres Standardpotenzial**
 
 -	Ein galvanisches Element besteht aus zwei Halbelementen (Halbzellen), die durch ein Diaphragma getrennt sind <p>
 -	Oder aus zwei getrennten Behältern bestehen, die durch eine Ionenbrücke verbunden sind <p>
@@ -508,10 +508,10 @@ Grundsätze:
      o	Das Daniell-Element stellt eine spezielle galvanische Zelle dar, in der die Redoxpaare Zn/Zn2+ und Cu/Cu2+ verbaut sind
 
 #### Redoxpotenziale
-•	Definition: <p>
+**Definition**: <p>
 -	Unter dem Standardpotential eines Redoxpaares versteht man die unter Standardbedingungen messbare elektrische Spannung zwischen einer Wasserstoffhalbzelle und der Halbzelle jenes Redoxpaares
 
-•	Bedeutung: <p>
+**Bedeutung**: <p>
 -	Um Halbzellen nach ihren Elektrodenpotenzialen zu ordnen, misst man die Spannung gegen eine Bezugshalbzelle, der Standardwasserstoff¬halbzelle 
 -	Diese wird bei 25°C in eine Lösung mit der Oxoniumionen-Konzentration c(H3O+) = 1 mol*L (also pH=0) getaucht und wird von Wasserstoff unter einem Druck von p=1013 hPa umspült
 -	Die Spannung zwischen einem Halbelement unter Standard-bedingungen und dem Bezugshalbelement (Standardwasserstoff-elektrode) heißt Standardredoxpotenzial bzw. Standardelektroden-potenzial
@@ -555,6 +555,7 @@ F=96485 C/mol ist die Faraday Konstante <p>
 z ist die Wertigkeit der Ionen in der Elektrolyse
 
 #### Lokalelement und Korrosion
+Bei der Korrosion eines Metalls gehen die Metall-Atome unter Abgabe von Elektronen als Metall-Ionen in Lösung, wobei die Elektronen von Oxonium-Ionen (Säurekorrosion) oder Sauerstoff (Sauerstoffkorrosion) aufgenommen werden. Neben Lackschichten können Lokalelemente als Schutz vor Korrosion eingesetzt werden, da Lacke keine Wirkung zeigen, wenn sie an einer Stelle eventuell abgetragen wurden. Ein Metall wird durch ein anderes Metall passiviert. So kann man, wenn ein Kupferdraht an einen Zinkstab gehalten wird, ein Gasentwicklung am Kupfer beobachtet werden, da die Elektronen, die bei der Oxidation des Zink frei werden, zum Kupfer fließen. Zink wird als unedleres Metall oxidiert und schützt daher Kupfer vor Oxidation. Lokalelemente bilden kurzgeschlossene Galvanische Zellen. Allgemein wird an der Lokalanode oxidiert (Opferanode), während an der Lokalkathode die Reduktion stattfindet.
 # Nachweismethoden
 ## Fehling Probe
 •	Die Fehling-Probe dient zum Nachweis von Reduktionsmitteln, z. B. von Aldehyden und reduzierenden Zuckern
