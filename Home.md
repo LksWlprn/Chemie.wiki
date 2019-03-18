@@ -350,7 +350,13 @@ Die Art des angreifenden Teilchens und des Abgangsteilchens sowie die Struktur d
 **Austretendes Teilchen**: Die Abgangsgruppe löst sich um so leichter, je geringer die Bindungsstärke zum C-Atom und umso größer die Polarisierbarkeit ist. Iod ist leichter abspaltbar als Brom: I- > Br- > Cl- > F- > OH- (Hydroxid-Ionen sind keine gute Abgangsgruppe). <p>
 **Angegriffenes Teilchen**: Je mehr Alkylgruppen vorhanden sind und je größer diese sind, desto stärker ist die räumliche Behinderung für das angreifende Nucleophil.
 ### Elektrophile Addition
-![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
+![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png) <p>
+Im Folgenden wird die die elektrophile Addition von Halogenen an Alkenen am Beispiel vom Ethen und Brom erläutert.
+-	Im ersten Reaktionsschritt geht eines der Bromatome des Brom- Moleküls Wechselwirkungen mit den Π- Elektronen der Doppelbindung ein. Es bildet sich der so genannte Π- Komplex aus, indem das Brom- Molekül polarisiert vorliegt.
+  
+-	Im zweiten Reaktionsschritt wird das polarisierte Brommolekül heterolytisch gespalten. Dabei bildet sich eine Bindung zwischen dem Kohlenstoffatom und dem positiv polarisierten Bromatom aus. Das zweite Bromatom liegt nun als negativ geladenes Brom- Nucleophil vor, da es beide Bindungelektronen vom Brommolekül erhalten hat. Das Ethen liegt jedoch nun als positiv geladenes Carbenium- Ion vor. An dieses Carbenium- Ion lagert sich nun das Brom- Nucleophil „rückseitig“ an und es bildet sich eine weitere Bindung aus. <p>
+
+Bei der Hydrohalogenierung verläuft der Mechanismus nach der Markownikow-Regel, mit der die Positionen der beiden addierten Atome erklärt werden.
 ### Eliminierung
 -	Eliminierungsreaktion (kurz: Eliminierung) bezeichnet eine chemische Reaktionen, bei denen aus einem Molekül zwei Atome oder Atomgruppen abgespalten (eliminiert) werden
 -	Für diese Abspaltung müssen zwei Bindungen aufgebrochen werden <p>
