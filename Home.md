@@ -111,7 +111,8 @@ Die freie Enthalpie ∆G kann erklären, warum eine Reaktion freiwillig abläuft
 ![Freie Enthalpie](https://github.com/LksWlprn/Chemie/blob/master/gibbs-gleichung.jpg)
 Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu einem negativen Wert für ∆G bei, wonach also Reaktionen bei höheren Temperaturen und größerer Unordnung eher bestrebt sind freiwillig zu reagieren.
 <p>
-![](https://github.com/LksWlprn/Chemie/blob/master/Freie%20enthalpie.PNG)
+![Freie enthalpie](https://github.com/LksWlprn/Chemie/blob/master/Freie%20enthalpie.PNG)
+
 # Bindungen-und-Wechselwirkungen
 ## Stoffklassen
 ![Stoffklassen](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen.PNG)
