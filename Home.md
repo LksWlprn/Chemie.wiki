@@ -660,6 +660,7 @@ Das Aluminiumoxid wird zunächst aus dem Mineral Bauxit Al(OH)3 gewonnen. Durch 
 **Schmelzflusselektrolyse**: <p>
 Durch Kryolith wird die Reaktionstemperatur auf 950°C reduziert. Aluminium sinkt nach unten und wird dort entnommen, Sauerstoffionen steigen durch die Schmelze nach oben und reagieren mit den verstellbaren Kohlenstoff-Anoden zu Kohlenstoffdioxid und Kohlenstoffmonoxid, weshalb diese nach einer gewissen Zeit aufgebraucht sind und nachgeschoben werden müssen. Bei manchen anderen Metall-Gewinnungsarten, wie der Magnesiumgewinnung, steigt das Magnesium nach oben, weshalb durch eine Edelgasatmosphäre eine Reaktion zu Magnesiumoxid verhindert werden muss. 
 ## Erdöl und Erdgas (Cracken)
+![](https://github.com/LksWlprn/Chemie/blob/master/800px-Crude_Oil_Distillation-de.svg.png)
 -	Destillation liefert nur Gemische mit bestimmten Siedebereichen (Fraktionen)
 -	Vielzahl von Stoffen mit ähnlichen Siedetemperaturen
 -	Erdöl wird in einer Raffinerie verarbeitet
