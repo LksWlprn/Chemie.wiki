@@ -434,7 +434,7 @@ Chemisches Gleichgewicht <p>
 - …auf der Teilchenebene: Eduktmoleküle reagieren weiter zu Produktmolekülen und umgekehrt. Hin-und Rückreaktion haben die gleiche Geschwindigkeit. <p>
 Das Gleichgewicht ist dynamisch!
 
-### Massenwirkungsterm und Stoffumsatzberechnung
+### Massenwirkungsterm
 ![Massenwirkungsterm](https://github.com/LksWlprn/Chemie/blob/master/Berechnung-des-Massenwirkungsgesetzes.jpg)
 ### Gleichgewichtskonstante
 -	Je größer der Kc Wert ist, desto stärker liegt das Gleichgewicht auf der Produkt Seite.
