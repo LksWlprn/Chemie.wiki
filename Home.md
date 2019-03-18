@@ -559,6 +559,8 @@ Um bei einer Elektrolyse einen Stoff im Elektrolyt zu lösen, muss eine bestimmt
  **U=E_A - E_D**, <p>
 wobei eventuell die Nernst-Gleichung beachtet werden muss, wenn keine Standardbedingungen vorherrschen. Sollte jedoch ein Gas bei der Zersetzung eines Stoffes frei werden, ist eine Überspannung U* nötig, um die Elektrolyse zu initiieren, welche abhängig vom Elektrodenmaterial, der Elektrodenoberfläche sowie der Stromdichte ist. Die Überspannung ist also definiert als Differenz zwischen den tatsächlich bestimmten und theoretisch berechneten Zersetzungsspannung: <p> **E_Abscheidung=E_theoretisch + U***. <p>
 Die Reaktion, die bei der Elektrolyse abläuft, ist stets diejenige, zwischen deren Reaktionspartnern die Zersetzungsspannung am kleinsten ist. Daher ist es wichtig die Überspannung zu beachten, um herauszufinden, welche Reaktionen in der Elektrolyse-Zelle stattfinden. 
+<p>
+Der flache Bereich eines Strom-Spannung Diagramms ist der **Diffusionsstrom**, wobei hier die **Polarisationsspannung** überwunden werden muss, also die theoretische Zersetzungsspannung. Danach folgt der Bereich, der dem Ohmschen Gesetz folgt (R=U/I).
 #### Faradaysche Gesetze
 Die Energie eines Elektrolyseprozesses W=Q* U, wobei Q=I* t und I die Stromstärke und t die Zeit ist sowie U die Spannung während der Elektrolyse darstellt. <p>
 **2. Faradaysches Gesetz:** <p>
