@@ -228,6 +228,15 @@ Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen beste
      -	Außerdem enthalten viele Kunststoffe Zusatzstoffe, die deren Eigenschaften verbessern sollen. Diese Additive sind für uns und die Umwelt nicht immer ungefährlich.
 -	Wichtig: Nicht jeder Kunststoff aus nachwachsenden Rohstoffen ist biologisch abbaubar. Ebenso sind biologisch abbaubare Kunststoffe nicht immer biobasiert sondern können auch aus fossilen Rohstoffen hergestellt sein.
 
+|** Probleme mit Kunststoffen   **                                                           | **Zukunftsstrategien **                                        |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
+| schlechte Abbaubarkeit, hohe Halbwertszeit, Müllansammlung                                 | Plastikvermeidung                                              |
+| Zerfall zu Mikropartikeln in Ozeanen, die in Nahrung gelangen und schwer zu entfernen sind | mehrfache und/oder längerfristige Verwendung                   |
+| schwierige Mülltrennung, unrentabel                                                        | Bessere Biokunststoffe                                         |
+| Biokunststoffe sind derzeit noch keine Alternative, Nahrung wird als Rohstoff genutzt      | Recycling                                                      |
+| - Verwechslung von Kunststoffteilen mit Nahrung (z.B. Vögel)                               | Alternativen (andere Werkstoffe, wie Glas oder Papier)         |
+| Verschutzung des Ozeans und von Stränden                                                   | Sammel- und Trenntechniken verbessern                          |
+| Problemlage insgesamt kaum umkehrbar                                                       | Gesellschaftliches Bewusstsein erreichen, Einstellung ändern   |
 ## Naturstoffe
 ### Aminosäuren
 Aminosäuren sind Bausteine von Proteinen und bilden die Grundlagen für biologisches Leben.
