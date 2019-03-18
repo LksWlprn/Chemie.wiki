@@ -321,6 +321,7 @@ Spezialfälle von Reaktionen: <p>
 **Disproportionierung**: Ein einzelnes Edukt wird gleichsam oxidiert als auch reduziert und liegt schließlich in zwei unterschiedlichen neuen Produkten mit verschiedenen Oxidationszahlen vor. <p>
 **Synproportionierung/Komproportionierung**: Zwei Edukte des gleichen Elements mit unterschiedlichen Oxidationszahlen werden gleichzeitig oxidert und reduziert zu einem Produkt mit **einer** Oxidationszahl.  
 ## Reaktionsmechanismen
+![](https://github.com/LksWlprn/Chemie/blob/master/Kreislauf.PNG)
 ### Radikalische Substitution
 Bei Substitutionen wird immer ein Atom durch ein anderes ersetzt. Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen und ersetzen dort Wasserstoffatome. <p>
 **Kettenstart (Radikalbildung)**: Unter Einwirkung von Licht können bestimmte Moleküle, wie elementares Chlor und Brom homolytisch zu Radikalen gespalten werden. Andere Reaktionsmechanismen verlaufen stets heterolytisch. Radikale besitzen lediglich ein Valenzelektron (ein Elektron auf der äußersten Schale), weshalb dort eine Lücke entsteht, die aufgefüllt werden muss. Daher ist ein Radikal sehr reaktionsfreudig und reagiert mit dem erstmöglichen Partner in seiner Umgebung. Dieser Reaktionspartner wird dadurch jedoch ebenfalls radikalisiert (es gibt nur wenige Moleküle, wie Antioxidantien, die eine radikalische Reaktion aufhalten können). <p>
