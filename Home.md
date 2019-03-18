@@ -653,7 +653,7 @@ In einer Elektrolysezelle wird Rohkupfer an der Anode zu zweifach positiven Kupf
 ## Aluminiumgewinnung
 ![](https://github.com/LksWlprn/Chemie/blob/master/aluminium-herstellung-05.PNG)
 **Vorbereitung**: <p>
-Das Aluminiumoxid wird zunächst aus dem Mineral Bauxit Al(OH)3 gewonnen. Durch starkes Erhitzen gewinnt man Aluminiumoxid Al2O3. Da Aluminiumoxid einen sehr hohen Schmelzpunkt hat, setzt man ihm große Mengen des Minerals Kryolith (Na3AlF6) zu. Die Schmelze enthält nur ca. 10% Aluminiumoxid.
+Das Aluminiumoxid wird zunächst aus dem Mineral Bauxit Al(OH)3 gewonnen. Durch starkes Erhitzen gewinnt man Aluminiumoxid Al2O3. Da Aluminiumoxid einen sehr hohen Schmelzpunkt hat, setzt man ihm große Mengen des Minerals Kryolith (Na3AlF6) zu. Die Schmelze enthält nur ca. 10% Aluminiumoxid. <p>
 **Schmelzflusselektrolyse**: <p>
 Durch Kryolith wird die Reaktionstemperatur auf 950°C reduziert. Aluminium sinkt nach unten und wird dort entnommen, Sauerstoffionen steigen durch die Schmelze nach oben und reagieren mit den verstellbaren Kohlenstoff-Anoden zu Kohlenstoffdioxid und Kohlenstoffmonoxid, weshalb diese nach einer gewissen Zeit aufgebraucht sind und nachgeschoben werden müssen. Bei manchen anderen Metall-Gewinnungsarten, wie der Magnesiumgewinnung, steigt das Magnesium nach oben, weshalb durch eine Edelgasatmosphäre eine Reaktion zu Magnesiumoxid verhindert werden muss. 
 ## Erdöl und Erdgas (Cracken)
