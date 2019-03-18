@@ -348,7 +348,7 @@ Eine SN1-Reaktion findet bevorzugt an tertiären substituierten Verbindungen sta
 Die Art des angreifenden Teilchens und des Abgangsteilchens sowie die Struktur des angegriffenen Moleküls haben einen entscheidenden Einfluss auf die Geschwindigkeit der Reaktion. <p>
 **Angreifendes Nucleophil**:  Ein Nucleophil ist umso stärker, je leichter es sein freies Elektronenpaar für die Bildung der neuen Bindung zur Verfügung stellt. Die Nucleophilie hängt zum einen von der Elektronendichte, am betroffenen Atom, zum anderen von der Polarisierbarkeit ab. Ein Elektronenpaar lässt sich umso leichter zur Bindung zur Verfügung stellen, je weiter es vom Kern entfernt ist, da es dann weniger stark angezogen wird. Sie wird ebenfalls durch das Lösemittel beeinflusst. Anionen werden von polaren Lösemitteln mit Wasserstoffbrücken solvatisiert, die das nucleophile Zentrum blockieren können.  <p>
 **Austretendes Teilchen**: Die Abgangsgruppe löst sich um so leichter, je geringer die Bindungsstärke zum C-Atom und umso größer die Polarisierbarkeit ist. Iod ist leichter abspaltbar als Brom: I- > Br- > Cl- > F- > OH- (Hydroxid-Ionen sind keine gute Abgangsgruppe). <p>
-Angegriffenes Teilchen: Je mehr Alkylgruppen vorhanden sind und je größer diese sind, desto stärker ist die räumliche Behinderung für das angreifende Nucleophil.
+**Angegriffenes Teilchen**: Je mehr Alkylgruppen vorhanden sind und je größer diese sind, desto stärker ist die räumliche Behinderung für das angreifende Nucleophil.
 ### Elektrophile Addition
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
 ### Eliminierung
