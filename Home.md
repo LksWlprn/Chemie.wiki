@@ -235,7 +235,7 @@ Seitenketten können aus keiner, einer oder mehreren funktionellen Gruppen beste
 | - schwierige Mülltrennung, unrentabel                                                        | - Bessere Biokunststoffe                                         |
 | - Biokunststoffe sind derzeit noch keine Alternative, Nahrung wird als Rohstoff genutzt      | - Recycling                                                      |
 | - Verwechslung von Kunststoffteilen mit Nahrung (z.B. Vögel)                                 | - Alternativen (andere Werkstoffe, wie Glas oder Papier)         |
-| - Verschutzung des Ozeans und von Stränden                                                   | - Sammel- und Trenntechniken verbessern                          |
+| - Verschmutzung des Ozeans und von Stränden                                                   | - Sammel- und Trenntechniken verbessern                          |
 | - Problemlage insgesamt kaum umkehrbar                                                       | - Gesellschaftliches Bewusstsein erreichen, Einstellung ändern   |
 ## Naturstoffe
 ### Aminosäuren
