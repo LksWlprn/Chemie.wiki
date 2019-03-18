@@ -317,6 +317,9 @@ Daraus folgt häufig eine höhere Schmelz- oder Siedetemperatur der Stoffe mit W
 ●	Polare Stoffe (z. B. Zucker) lösen sich in polaren Lösemittel (z.B. Wasser) <p>
 ●	"Gleiches löst sich in Gleichem"
 # Reaktionen
+Spezialfälle von Reaktionen: <p>
+**Disproportionierung**: Ein einzelnes Edukt wird gleichsam oxidiert als auch reduziert und liegt schließlich in zwei unterschiedlichen neuen Produkten mit verschiedenen Oxidationszahlen vor. <p>
+**Synproportionierung/Komproportionierung**: Zwei Edukte des gleichen Elements mit unterschiedlichen Oxidationszahlen werden gleichzeitig oxidert und reduziert zu einem Produkt mit **einer** Oxidationszahl.  
 ## Reaktionsmechanismen
 ### Radikalische Substitution
 Bei Substitutionen wird immer ein Atom durch ein anderes ersetzt. Bei radikalischen Substitutionen reagieren Halogenatome mit Alkanen und ersetzen dort Wasserstoffatome. <p>
