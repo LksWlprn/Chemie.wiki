@@ -120,6 +120,12 @@ Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu eine
 ![Stoffklassen2](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen%202.PNG)
 #### Markownikow-Regel
 Die Regel besagt, dass bei der Anlagerung von Halogenwasserstoffen an asymmetrische Alkene das Wasserstoffatom **immer an das bereits wasserstoffreichere Kohlenstoffatom gebunden wird**. Das Halogenatom wird dementsprechend an das wasserstoffärmere, also höher substituierte Kohlenstoffatom gebunden. Bei der Addition von Wasser ist derselbe Effekt zu beobachten: Das H-Atom wird an das niedriger substituierte Kohlenstoffatom gebunden, die OH-Gruppe an das höher substituierte.
+### Oxidationszahlen der Alkanole
+| Methanol           | Methanal      | Methan-Säure     | Kohlendioxid |
+| ------------------ | ------------- | ---------------- | ------------ |
+| primäre Alkanole   | Alkanal       | Carbonsäure      | CO2          |
+| sekundäre Alkanole | Alkanon       | ->               | CO2          |
+| tertiäre Alkanole  | ->            | ->               | CO2          |
 ### Isomerie
 Isomere haben die gleiche Molekülformel, unterscheiden sich aber in ihrer Strukturformel und in ihren Eigenschaften.
 #### Konstitutionsisomerie
