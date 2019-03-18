@@ -642,8 +642,8 @@ Nachweis von Sauerstoff
 Nachweis von Kohlenstoffdioxid in Wasser mit gelöstem Calciumoxid, das mit CO2 reagiert: <p>
 ![Kalkwasser](https://github.com/LksWlprn/Chemie/blob/master/Kalkwasserprobe.PNG)
 Es entsteht ein weißer Niederschlag, der das Kohlendioxid nachweist.
-Durch diese Reaktion konnte erschlossen werden, dass eine chemische Reaktion nicht nur in eine Richtung abläuft, sondern alle chemischen Reaktionen prinzipiell reversibel sind und stets ein Gleichgewicht vorherrscht, wenn keine makroskopische Veränderung mehr erkennbar ist. 
-Ca2+(aq) + 2HCO-3 (aq)<=> CaCO3(s) + CO2 (g) + H2O(l)
+Durch diese Reaktion konnte erschlossen werden, dass eine chemische Reaktion nicht nur in eine Richtung abläuft, sondern alle chemischen Reaktionen prinzipiell reversibel sind: Ca2+(aq) + 2HCO-3 (aq)<=> CaCO3(s) + CO2 (g) + H2O(l)
+und stets ein Gleichgewicht vorherrscht, wenn keine makroskopische Veränderung mehr erkennbar ist. 
 
 ## Beilstein Probe
 Ein Kupferdraht wird am Ende zu einer Öse gebogen und solange in der nicht leuchtenden Brennerflamme geglüht, bis eine eventuell auftretende grüne Flammenfärbung verschwindet. Dann hält man die heiße Öse in die Probensubstanz und erhitzt sie wieder in der Flamme. Als Testprobe eignet sich beispielsweise PVC-Pulver. Beim Vorhandensein von halogenhaltigen Verbindungen entsteht eine grüne Flammenfärbung. Die in der Substanz gebundenen Halogen-Atome bilden mit dem Kupfer des Drahtes flüchtige Kupferhalogenide, die die Flamme grün färben. PVC ist beispielweise ein Kunststoff, in dem Chlor-Atome chemisch gebunden sind.
