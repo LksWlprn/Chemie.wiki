@@ -341,6 +341,9 @@ Bei Substitutionen wird immer ein Atom durch ein anderes ersetzt. Bei radikalisc
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/sn2_solvolyse.png)
 ### Elektrophile Addition
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
+### Eliminierung
+-	Eliminierungsreaktion (kurz: Eliminierung) bezeichnet eine chemische Reaktionen, bei denen aus einem Molekül zwei Atome oder Atomgruppen abgespalten (eliminiert) werden
+-	Für diese Abspaltung müssen zwei Bindungen aufgebrochen werden
 ### I- und M-Effekt
 Induktiver Effekt 
 -	Das "Verschieben" von Elektronen zu einem anderen Atom hin (= **positiver induktiver Effekt** oder +I-Effekt) Schieben Elektronen von sich weg
