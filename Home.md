@@ -366,6 +366,7 @@ Bei der Hydrohalogenierung verläuft der Mechanismus nach der Markownikow-Regel,
 -	Für diese Abspaltung müssen zwei Bindungen aufgebrochen werden <p>
 
 Die Eliminierung ist die Umkehrung der elektrophilen Addition. Sie erfordert in der Regel höhere Temperaturen und Katalyse. 
+![](https://github.com/LksWlprn/Chemie/blob/master/eliminierung.png)
 ### I- und M-Effekt
 Induktiver Effekt 
 -	Das "Verschieben" von Elektronen zu einem anderen Atom hin (= **positiver induktiver Effekt** oder +I-Effekt) Schieben Elektronen von sich weg
