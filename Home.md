@@ -674,10 +674,11 @@ Herstellung von Ammoniak (NH3, „ungebundener“ Stickstoff) aus Luftstickstoff
 1. Herstellung Synthesegemisch (Primär-& Sekundärreformer)
 2. eigentliche Ammoniaksynthese (und Aufbereitung des Produktgemisches)
 ## Kontaktverfahren
-1.	Verbrennung von Schwefel an Luft
-2.	Kontaktprozess: 2SO2 (g) + O2 (g) <=> 2SO3 (g), stark exotherm; die Reaktion findet in Katalysatorschichten statt, wobei die Temperatur stark ansteigt -> ungünstige Gleichgewichtslage
+Ziel: Herstellung von Schwefelsäure als Grundchemikalie
+1.	Verbrennung von Schwefel an Luft zu Schwefeldioxid
+2.	Kontaktprozess: 2SO2 (g) + O2 (g) <=> 2SO3 (g), stark exotherm; die Reaktion findet mithilfe von Katalysatoren in mehreren Schichten statt, wobei die Temperatur stark ansteigt -> ungünstige Gleichgewichtslage
 3.	Kühlung über Wärmetauscher (keine Gleichgewicht mehr)
-4.	Einleiten in konzentrierte Schwefelsäure und Verdünnung des Oleums mit Wasser.
+4.	Einleiten in Oleum und Verdünnung des Oleums mit Wasser.
 
 ## Chlor-Alkali Elektrolyse
 ![](https://github.com/LksWlprn/Chemie/blob/master/Chlor%20alkali%20Elektrolys.png)
