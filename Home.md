@@ -339,11 +339,22 @@ Bei Substitutionen wird immer ein Atom durch ein anderes ersetzt. Bei radikalisc
 ![Radikalische Substitution](https://github.com/LksWlprn/Chemie/blob/master/radikalische-chlorierung-patrick-messner_original.jpg)
 ### Nucleophile Substitution
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/sn2_solvolyse.png)
+Bei der nucleophilen Substitution greift ein nucleophil, also eine positive Ladung liebendes Teilchen (eine Lewis-Base), beispielsweise einen Alkohol, immer aber einen Alkylrest mit elektronenziehendem Heteroatom an, das also beispielsweise einen positiven I-Effekt hat. 
+Es wird ein Atom oder eine Gruppe im angegriffenen Molekül durch ein anderes Teilchen ausgetauscht. <p>
+
+Die Reaktion verläuft in zwei Stufen. Zuerst wird nach der Abspaltung eines Substituenten ein Carbokation (Carbenium-Ion) gebildet, welches anschließend mit einem Nucleophil unter Bildung des SN1-Produkts weiterreagiert. Der erste Schritt erfolgt langsam und ist geschwindigkeitsbestimmend, der zweite Schritt dagegen verläuft sehr schnell.
+Eine SN1-Reaktion findet bevorzugt an tertiären substituierten Verbindungen statt. Das entstehende tertiäre Carbenium-Ion ist - bedingt durch Hyperkonjugation - stabiler als das entsprechende Carbenium-Ion einer primär substituierten Gruppe. <p>
+
+Die Art des angreifenden Teilchens und des Abgangsteilchens sowie die Struktur des angegriffenen Moleküls haben einen entscheidenden Einfluss auf die Geschwindigkeit der Reaktion. 
+Angreifendes Nucleophil:  Ein Nucleophil ist umso stärker, je leichter es sein freies Elektronenpaar für die Bildung der neuen Bindung zur Verfügung stellt. Die Nucleophilie hängt zum einen von der Elektronendichte, am betroffenen Atom, zum anderen von der Polarisierbarkeit ab. Ein Elektronenpaar lässt sich umso leichter zur Bindung zur Verfügung stellen, je weiter es vom Kern entfernt ist, da es dann weniger stark angezogen wird. Sie wird ebenfalls durch das Lösemittel beeinflusst. Anionen werden von polaren Lösemitteln mit Wasserstoffbrücken solvatisiert, die das nucleophile Zentrum blockieren können.  <p>
+Austretendes Teilchen: Die Abgangsgruppe löst sich um so leichter, je geringer die Bindungsstärke zum C-Atom und umso größer die Polarisierbarkeit ist. Iod ist leichter abspaltbar als Brom: I- > Br- > Cl- > F- > OH- (Hydroxid-Ionen sind keine gute Abgangsgruppe). 
 ### Elektrophile Addition
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/ea.png)
 ### Eliminierung
 -	Eliminierungsreaktion (kurz: Eliminierung) bezeichnet eine chemische Reaktionen, bei denen aus einem Molekül zwei Atome oder Atomgruppen abgespalten (eliminiert) werden
--	Für diese Abspaltung müssen zwei Bindungen aufgebrochen werden
+-	Für diese Abspaltung müssen zwei Bindungen aufgebrochen werden <p>
+
+Die Eliminierung ist die Umkehrung der elektrophilen Addition. Sie erfordert in der Regel höhere Temperaturen und Katalyse. 
 ### I- und M-Effekt
 Induktiver Effekt 
 -	Das "Verschieben" von Elektronen zu einem anderen Atom hin (= **positiver induktiver Effekt** oder +I-Effekt) Schieben Elektronen von sich weg
