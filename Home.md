@@ -185,11 +185,11 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 - funktionelle Gruppe der Alkohole
 - Einteilung nach
   a) Stellung der OH-Gruppe:
-      primärer, sekundärer oder tertiärer Alkohol
+      primärer, sekundärer oder tertiärer Alkohol <p>
   b) Anzahl der OH-Gruppen:
       einwertiger, zweiwertiger oder dreiwertiger Alkohol
 
-- polare Atombindung durch EN-Differenz (positive Partialladung beim H-Atom, negative       Partialladung beim O-Atom, dadurch zwischenmolekulare Dipol-Wechselwirkungen und Wasserstoffbrückenbindungen
+- polare Atombindung durch EN-Differenz (positive Partialladung) beim H-Atom, negative Partialladung beim O-Atom, dadurch zwischenmolekulare Dipol-Wechselwirkungen und Wasserstoffbrückenbindungen
 
 ### Carbonyl-Gruppe (C=O)
 
