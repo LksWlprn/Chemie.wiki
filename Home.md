@@ -189,7 +189,6 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 - besteht aus einer Carbonyl- und einer Hydroxy-Gruppe
 - funktionelle Gruppe der Carbonsäuren
 - durch -I-Effekt des Carbonyl-Sauerstoffs wird die Polarität zwischen O- und H-Atome noch verstärkt, dadurch sind Carbonsäuren viel stärker sauer als die Alkohole
-- 
 
 ### Amine
 
