@@ -58,7 +58,7 @@ Je größer die Differenz der Elektronegativität eines Bindungspartners zu eine
 
 ## Edelgaskonfiguration
 
-Atome streben eine Elektronenkonfiguration an, in der ihre Hüllen in einem besonders stabiles Zustand existieren, was möglich wird, wenn die Elektronenzahl derer von den nächstgelegenen Edelgasen entspricht. Man spricht auch von der Oktettregel, da in der äußeren Hülle ab der zweiten Periode ein Zustand mit acht Elektronen angestrebt wird. Die Atome erreichen diesen Zustand durch kovalente Bindungen, innerhalb derer zwei Atome mehrere Elektronen teilen. Sauerstoff benötigt zum Edelgaszustand beispielsweise zwei weitere Elektronen. Daher geht es mit sich selbst als elementarer Sauerstoff eine Doppelbindung ein, bei dem jedes Sauerstoffatom die zusätzlichen zwei Elektronen erhält, die es zur Edelgaskonfiguration benötigt. 
+Atome streben eine Elektronenkonfiguration an, in der ihre Hüllen in einem besonders stabilen Zustand existieren, was möglich wird, wenn die Elektronenzahl derer von den im Periodensystem nächstgelegenen Edelgasen entspricht. Man spricht auch von der Oktettregel, da in der äußeren Hülle ab der zweiten Periode ein Zustand mit acht Elektronen angestrebt wird. Die Atome erreichen diesen Zustand durch kovalente Bindungen, innerhalb derer zwei Atome mehrere Elektronen teilen. Sauerstoff benötigt zum Edelgaszustand beispielsweise zwei weitere Elektronen. Daher geht es mit sich selbst als elementarer Sauerstoff eine Doppelbindung ein, bei dem jedes Sauerstoffatom die zusätzlichen zwei Elektronen erhält, die es zur Edelgaskonfiguration benötigt. 
 ## Oxidationszahlen
 
 Die Oxidationszahl gibt die Ladungszahl eines Teilchens innerhalb eines Moleküls an, wenn es als einzelnes einatomiges Ion vorliegen würde. 
@@ -76,9 +76,9 @@ Entropie ist ein Maß der Unordnung in einem System und nimmt universell zu, kan
 S_m=k* ln(W), <p>
 
 wobei k=R* N_A=1,38*10^-23 J/K die Boltzmann Konstante und W die Anzahl an möglichen Anordnungen (Mirkozuständen) in einem System ist, welche sehr groß, aber begrenzt ist.
-In einem idealen Kristall (bei 0 Klevin), in dem lediglich eine Anordnungsmöglichkeit existiert, muss daher Sm=0 gelten, da der Logarithmus aus Eins Null ergibt. Wird dieser Kristall in eine Lösung gegeben, findet ein Diffusionsprozess statt, durch den die Entropie im System steigt, da die Teilchen sich auf einen größeren Raum verteilen können. Ist der Diffusionsprozess beendet, ist der Stoff gleichmäßig verteilt und es ist keine Veränderung des Makrozustandes mehr erkennbar. 
+In einem idealen Kristall (bei 0 Klevin), in dem lediglich **eine** Anordnungsmöglichkeit existiert, muss daher S_m=0 gelten, da der Logarithmus aus Eins Null ergibt. Wird dieser Kristall in eine Lösung gegeben, findet ein Diffusionsprozess statt, durch den die Entropie im System steigt, da die Teilchen sich auf einen größeren Raum verteilen können. Ist der Diffusionsprozess beendet, ist der Stoff gleichmäßig verteilt und es ist keine Veränderung des Makrozustandes mehr erkennbar. 
 
-**2. Hautpsatz der Thermodynamik:** <p>
+**2. Hauptpsatz der Thermodynamik:** <p>
 **Bei spontanen freiwillig ablaufenden Prozessen nimmt die Gesamtentropie immer zu.**
 **∆S_ges=∆S_sys+∆S_umg ≥ 0 J/(K*mol)**
 Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme (Q) ab: <p> ∆S=Q/T=-∆H/T
@@ -86,8 +86,8 @@ Die Entropieänderung hängt von Temperatur (T) und zu- bzw. abgeführter Wärme
 
 Man unterscheidet in der Thermodynamik zwischen drei Arten von Systemen, die mit der Umgebung (Universum) wechselwirken können:
 -	Offene Systeme: Stoffaustausch + Energieaustausch mit dem Universum
--	Geschlossene Systeme: Energieaustausch mit dem Universum
--	Isolierte Systeme: (Annährend) kein Austausch mit dem Universum <p>
+-	Geschlossene Systeme: Energieaustausch mit dem Universum, kein Stoffaustausch
+-	Isolierte Systeme: (Annährend) kein Energie- oder Stoffaustausch mit dem Universum <p>
 Die betrachteten Systeme besitzen eine innere Energie U, welche eine Zustandsgröße und damit unabhängig vom Weg, auf dem sie erreicht wurde, ist (**Satz von Hess**). Die innere Energie ist z.B. von Druck, Temperatur, Konzentration und Masse abhängig. Wird sie verändert, entspricht die Energieänderung genau der mit dem Universum ausgetauschten Arbeit (W) und Wärme (Q):
 ∆U=Q+W
 - W ist die Volumenarbeit W = -p* A* ∆s = -p* ∆V
@@ -99,7 +99,7 @@ Durch die Kalorimetrie wird die abgegebene oder aufgenommene Wärme eines System
 
 Die Bildungsenthalpie ist die Enthalpie, die bei der Bildung eines Mols eines Stoffes unter Standardbedingungen aus den Elementen des Stoffes frei wird bzw. umgesetzt wird. <p>
 **∆H=∑∆_f H(Produkte)-∑∆_f H(Edukte)** <p>
-Die Standardbildungsenthalpien sind dem Tafelwerk zu entnehmen. Elemente haben eine Standardbildungsenthalpie von 0 kJ/mol.
+Die Standardbildungsenthalpien sind dem Tafelwerk zu entnehmen. Elemente haben eine Standardbildungsenthalpie von 0 kJ/mol. 
 ### Bindungsenthalpie
 
 Bindungsenthalpien können grob zur Einschätzung der Gesamtenthalpie einer Reaktion genutzt werden, sind jedoch ungenau, da sie beispielsweise nicht beachten, dass Kohlenstoffatome an verschiedenen Positionen in einem Alkan unterschiedliche Bindungsenthalpien besitzen müssten. Um die Reaktionsenthalpie zu berechnen, müssen alle Bindungsenthalpien der beteiligten Edukte auf der einen und der Produkte auf der anderen Seite addiert werden (es ist auch auf die Stöchiometrie der Reaktionsgleichung zu achten), wonach die Bindungsenthalpien der Edukte von den Bindungsenthalpien der Produkte subtrahiert werden: <p>
@@ -165,12 +165,12 @@ Die **Mesomerie-Energie** ist der Betrag, um den ein delokalisiertes π-Elektron
 ![Mesomerie-Energie](https://github.com/LksWlprn/Chemie/blob/master/Benzol_Mesomerie.svg.png)
 ### Elektrophile Substitution
 **Ausgangssituation**: Zu den in Wasser gelösten Stoffen Benzol und Eisentribromid wird elementares Brom gegeben. <p>
-**π-Komplex**: Das elementare Brom befindet sich in einem Übergangszustand zwischen Eisentribromid, das als Katalysator eingesetzt wird und dem Benzolring, wodurch ein π-Komplex gebildet wird. Das elementare Brom wird zum Eisentribromid negativ polarisiert und zum Benzolring positiv polarisiert. Diese Polarisation führt zur Spaltung des Brommoleküls. Nun findet der elektrophile Angriff durch das elektronenliebende, also positiv geladene, Teilchen statt, das in diesen Fall das heterolytisch gespaltene positiv geladene Bromid-Ion aus dem zuvor polarisierten Brommolekül ist. Das weitere negativ geladene Bromid-Ion entsteht nebenbei und liegt nun beispielsweise in Wasser gelöst vor. <p>
+**π-Komplex**: Das elementare Brom befindet sich in einem Übergangszustand zwischen Eisentribromid, das als Katalysator eingesetzt wird und dem Benzolring, wodurch ein π-Komplex gebildet wird. Das elementare Brom wird zum Eisentribromid negativ polarisiert und zum Benzolring positiv polarisiert. Diese Polarisation führt zur heterolytischen Spaltung des Brommoleküls. Nun findet der elektrophile Angriff durch das elektronenliebende, also positiv geladene oder polarisierte, Teilchen statt, das in diesen Fall das heterolytisch gespaltene positiv geladene Bromid-Ion aus dem zuvor polarisierten Brommolekül ist. Das weitere negativ geladene Bromid-Ion entsteht nebenbei und liegt nun beispielsweise in Wasser gelöst vor. <p>
 **σ-Komplex**: Das positiv geladene Bromid-Ion reagiert an einer beliebigen Angriffsstelle mit einem Kohlenstoffatom des Benzols, wodurch ein weiterer Übergangszustand erreicht wird, der sich σ-Komplex nennt und bei dem drei mesomere Grenzstrukturen existieren, bei denen stets an einer Bindung Brom und Wasserstoff an ein Kohlenstoffatom binden, wofür ein weiteres Elektron einer Doppelbindung im Ring für eine kovalente Bindung mit Brom benötigt wird. Das Benzol erhält daher eine delokalisierte positive Ladung an der Ortho- und Paraposition. In diesem Komplex geht für sehr kurze Zeit die Aromatizität verloren (Dearomatisierung), da die Hückel Regel nicht mehr erfüllt wird. <p>
 ![Sigma Komplex](https://github.com/LksWlprn/Chemie/blob/master/abb07.gif) <p>
-Schließlich wird der Benzolring deprotoniert. Das heißt Wasserstoff reagiert mit den im Wasser gelösten Bromid-Ionen zu Bromwasserstoff, sodass Brombenzol zurückbleibt (Wasserstoff wurde also durch Brom ersetzt), welches wieder mesomeriestabilisiert ist.
+Schließlich wird der Benzolring deprotoniert. Das heißt, Wasserstoff reagiert mit den im Wasser gelösten Bromid-Ionen zu Bromwasserstoff, sodass Brombenzol zurückbleibt (Wasserstoff wurde also durch Brom ersetzt), welches wieder mesomeriestabilisiert ist.
 ### Zweitsubstitution
-Bei bereits substituierten Aromaten, also beispielsweise bei Benzolringen mit einer Aminogruppe (Anilin), kann eine zweite Substitution erreicht werden, deren Position am Aromaten durch den Erstsubstituenten dirigiert wird. Möglich sind dabei 
+Bei bereits substituierten Aromaten, also beispielsweise bei Benzolringen mit einer Aminogruppe (Anilin), kann eine zweite Substitution durchgeführt werden, deren Position am Aromaten durch den Erstsubstituenten dirigiert wird. Möglich sind dabei 
 -	**Ortho**
 -	**Meta**
 -	**Para** <p>
