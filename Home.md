@@ -580,6 +580,7 @@ Aus dieser „Puffergleichung“ geht hervor, dass der pH-Wert einer Pufferlösu
 Ein Indikator ist eine schwache Säure oder Base, die ihren Umschlagpunkt bei pH=pK_s besitzt und dabei ihre Farbe wechselt. Indikatoren sind selbst schwache Puffersysteme, die für die meisten Berechnungen aber nicht ausschlaggebend sind. Indikatoren geben daher in einem spezifischen Bereich Auskunft über den ph-Wert einer Lösung. Universalindikator kann über den gesamten pH-Bereich eine Abschätzung liefern, genau bestimmt werden, kann der ph-Wert nur durch ein pH-Meter. <p> 
 ![Indikatoren](https://github.com/LksWlprn/Chemie/blob/master/S%C3%A4uren_und_Laugen_-_Farbspektrum_verschiedener_Indikatoren.svg)
 ## Redoxreaktionen
+Während bei Säure-Base Reaktionen ein Protonenübergang stattfindet, findet bei Redoxreaktionen ein Elektronenübergang statt (Elektronenabgabe = Oxidation, Elektronenaufnahme = Reduktion).
 ### Galvanische Zelle
 Grundsätze: <p>
 ![](https://github.com/LksWlprn/Chemie/blob/master/galvanischeZelle.jpg) <p>
