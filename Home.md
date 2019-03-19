@@ -115,6 +115,21 @@ Eine Temperaturerhöhung bzw. eine Zunahme der Entropie im System trägt zu eine
 ![Freie enthalpi](https://github.com/LksWlprn/Chemie/blob/master/Freie%20enthalpie.PNG)
 
 # Bindungen-und-Wechselwirkungen
+### Ionenbindung:
+
+Die Ionenbindung ist eine chemische Bindung, die auf der elektrostatischen Anziehung positiv und negativ geladener Ionen basiert.
+Art der chemischen Bindung, die durch Anziehung zwischen ungleichmäßig elektrisch geladenen Ionen bewirkt wird.
+Zwischen Metall-Atomen und Nichtmetall-Atomen findet ein Elektronenübergang statt.
+
+
+### Elektronenpaarbindung oder Atombindung
+
+Art der chemischen Bindung, die durch gemeinsame Elektronenpaare zwischen den Atomen bewirkt wird. Anziehung zwischen den negativ geladenen Elektronen und den positiv geladenen Atomkernen.
+
+- Unpolar: Ladungsschwerpunkt symmetrisch
+
+- Polar: Ladungsschwerpunkt unsymmetrisch (unsymmetrische Elektronenverteilung)
+Beruht auf der verschieden starken Anziehung der Bindungspartner auf die Bindungselektronen.
 ## Stoffklassen
 ![Stoffklassen](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen.PNG)
 ![Stoffklassen2](https://github.com/LksWlprn/Chemie/blob/master/Stoffklassen%202.PNG)
