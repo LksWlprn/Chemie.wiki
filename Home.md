@@ -335,19 +335,20 @@ Fette sind Gemische aus verschiedenen Triglyceriden, wobei die Schmelztemperatur
 
 ### (Tenside)
 Tenside → reinigende Wirkung 
-Waschen v. Schmutz aus Kleidung wird v. Seife in drei Schritten unterstützt 
+Waschen von Schmutz aus Kleidung wird von Seife in drei Schritten unterstützt 
+Tenside bestehen aus einem polaren (funktionelle Gruppe) und einem unpolaren Teil (häufig Alkylrest oder Alkylbenzolrest), wodurch sie in wässriger Lösung bei Gelegenheit ihre unpolaren Bereiche vom Wasser abwenden.
 
 1. Benetzung <p>
 - Schmutzfleck = hydrophob → Seifen-Ionen lagern sich mit hydrophoben Schwänzen an Schmutz an → hydrophiler Kopf v. Schmutz abgewandt (zu H20)
 - so benetzen sie gesamte Oberfläche des Schmutzflecks 
 
 2. Ablösen <p>
-- Seifen-Anionen drängen sich zw. Schmutz u. Material → neg. geladene Köpfe stoßen sich ab 
-- wird durch mechan. Einwirkung d. Waschmaschine unterstützt → mehr hydrophile Köpfe geraten aneinander u. stoßen sich ab 
+- Seifen-Anionen drängen sich zwischen Schmutz und Material → negativ geladene Köpfe stoßen sich ab 
+- wird durch mechanische Einwirkung der Waschmaschine unterstützt → mehr hydrophile Köpfe geraten aneinander und stoßen sich ab 
 
 3. Dispergieren/ Zerteilen/ Emulgieren <p>
-- Seifen-Ionen drängen sich zw. Schichten d. Schmutzpartikel → wird zerteilt u. vollständig umnetzt 
-- können leichter v. H20 weggespült werden
+- Seifen-Ionen drängen sich zwischen Schichten der Schmutzpartikel → wird zerteilt und vollständig umnetzt 
+- können leichter von H20 weggespült werden
 
 ## Wechselwirkungen
 **Van-der-Waals Kräfte** existieren bei EN-Differenzen <0,4 und entstehen durch temporäre Dipolkräfte innerhalb eines Teilchens infolge einer temporär asymmetrische Elektronenverteilung.
