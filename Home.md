@@ -678,9 +678,9 @@ o	In die Tollenz-Reagenz die Probe (am besten in wässriger Lösung) der Testsub
 o	wenn Aldehyd in der Lösung: dann bildet sich ein silberner Niederschlag (Grund: Silbernitrat) <p>
 o	Das Aldehyd wird oxidiert zur Carbonsäure
 ## Knallgasreaktion
-Nachweis von Wasserstoff
+Nachweis von Wasserstoff durch exlposionsartige Reaktion mit Sauerstoff zu Wasser.
 ## Glimmspanprobe
-Nachweis von Sauerstoff
+Nachweis von Sauerstoff durch Aufleuchten eines Glimmspans.
 ## Kalkwasserprobe
 Nachweis von Kohlenstoffdioxid in Wasser mit gelöstem Calciumoxid, das mit CO2 reagiert: <p>
 ![Kalkwasser](https://github.com/LksWlprn/Chemie/blob/master/Kalkwasserprobe.PNG)
