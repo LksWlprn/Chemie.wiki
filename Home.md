@@ -335,7 +335,7 @@ Fette sind Gemische aus verschiedenen Triglyceriden, wobei die Schmelztemperatur
 
 ### (Tenside)
 Tenside → reinigende Wirkung 
-Waschen von Schmutz aus Kleidung wird von Seife in drei Schritten unterstützt 
+Waschen von Schmutz aus Kleidung wird von Seife in drei Schritten unterstützt. 
 Tenside bestehen aus einem polaren (funktionelle Gruppe) und einem unpolaren Teil (häufig Alkylrest oder Alkylbenzolrest), wodurch sie in wässriger Lösung bei Gelegenheit ihre unpolaren Bereiche vom Wasser abwenden.
 
 1. Benetzung <p>
