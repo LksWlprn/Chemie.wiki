@@ -36,7 +36,7 @@ Die in diesem Bereich beschriebenen Grundprinzipien sollte man verstehen, auch w
 Nach dem Schalenmodell befinden sich Elektronen in der Atomhülle auf unterschiedlichen Schalen, die einen bestimmten Abstand vom Atomkern und eine bestimmte Energie haben. Zwischen den Schalen liegen Energiesprünge, die sich in der Ionisierungsenergie messen lassen, welche die Bindungsenergien der Elektronen an den Atomkern liefert. Entfernt man aus der äußersten Schale eines Atoms Elektronen, ist die Ionisierungsenergie recht klein, entfernt man ein weiteres Elektron aus dieser Schale, steigt die Ionisierungsenergie etwas an, entfernt man nun aus der darunterliegenden Schale ein Elektron, benötigt man mit einem großen Energiesprung noch sehr viel mehr Energie. Daher entwarf man das Schalenmodell, bei dem sich 2n² Elektronen in einer beliebigen Schale n befinden können. n sind ganze positive Zahlen, die jeweils für die erste, zweite, dritte etc. Schale stehen. Die Schalen sind alphabetisch geordnet, wobei die innerste Schale die K-Schale ist und darüber L-, M-, N-, O-, P- und Q-Schalen liegen können. 
 ## Orbitale
 **(1)** <p>
-Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wolfgang Paulis und Paul Diracs ergeben sich sogenannte Quantenzahlen, durch die den Elektronen im Atom bestimmte Orbitale zugeordnet werden können. Jedes Elektron in der Atomhülle kann durch vier Quantenzahlen beschrieben werden und nur ein Elektron darf genau die ihm zugeordneten Quantenzahlen besitzen. Die Schalen beschreiben die Hauptquantenzahl (n), wobei für die K-Schale n=1, für die L-Schale n=2 und so weiter. Die Nebenquantenzahl l spezifiziert genauer das Orbital, wobei innerhalb der Schalen jeweils die Orbitale s (l=0), p (l=1), d (l=2) und f (l=3) existieren können. Es gilt, dass l stets eine kleinere Zahl ist, als n. Die dritte Quantenzahl m ist die Magnetquantenzahl, die die Orientierung eines Orbitals in die Achsen x, y und z angibt und im Bereich von -l bis l liegen kann. Schließlich kann jedes Orbital einer bestimmten Orientierung jeweils zwei Elektronen beherbergen, die die Spinquantenzahlen ↑ (+1/2) und ↓ (-1/2) besitzen können. Jedes Atom strebt einen Zustand an, in dem auf dem äußersten Orbital, zwei Elektronen (Valenzelektronen) vorhanden sind, da sie zu zweit eine energetisch günstigere Konstellation bieten. Die Valenzelektronen auf der äußersten Schale eines Atoms stehen für Bindungen bereit. Wenn sich die Orbitale zweier Atome überlappen, werden die Elektronen automatisch im überlappenden Bereich gehalten und es entsteht eine kovalente Bindung. <p>
+Aus der Formulierung der Schrödinger-Gleichung und später durch Erweiterung Wolfgang Paulis und Paul Diracs ergeben sich sogenannte Quantenzahlen, durch die den Elektronen im Atom bestimmte Orbitale zugeordnet werden können. Jedes Elektron in der Atomhülle kann durch vier Quantenzahlen beschrieben werden und nur ein Elektron darf genau die ihm zugeordneten Quantenzahlen besitzen. Die Schalen beschreiben die Hauptquantenzahl (n), wobei für die K-Schale n=1, für die L-Schale n=2 und so weiter gilt. Die Nebenquantenzahl l spezifiziert genauer das Orbital, wobei innerhalb der Schalen jeweils die Orbitale s (l=0), p (l=1), d (l=2) und f (l=3) existieren können. Es gilt, dass l stets eine kleinere Zahl ist, als n. Die dritte Quantenzahl m ist die Magnetquantenzahl, die die Orientierung eines Orbitals in den Achsen x, y und z angibt und im Bereich von -l bis l liegen kann. Schließlich kann jedes Orbital einer bestimmten Orientierung jeweils zwei Elektronen beherbergen, die die Spinquantenzahlen ↑ (+1/2) und ↓ (-1/2), als zwei Zustände besitzen können. Jedes Atom strebt einen Zustand an, in dem auf dem äußersten Orbital, zwei Elektronen (Valenzelektronen) vorhanden sind, da sie zu zweit eine energetisch günstigere Konstellation bieten. Die Valenzelektronen auf der äußersten Schale eines Atoms stehen für Bindungen bereit. Wenn sich die Orbitale zweier Atome überlappen, werden die Elektronen automatisch im überlappenden Bereich gehalten und es entsteht eine kovalente Bindung. <p>
 ![Quantenzahlenübersicht](https://github.com/LksWlprn/Chemie/blob/master/img3.gif)
 ## EPA-Modell
 **(4)** <p>
@@ -166,13 +166,37 @@ Positionen. Erstsubstituenten, deren Elektronen in den Aromaten umklappen könne
 **Ursache**: Die Wirkung der funktionellen Gruppen im Aromaten wird durch deren **M- und I-Effekt** bestimmt (siehe Abschnitte zum M- und I-Effekt). Der M-Effekt ist in aromatischen Systemen dem I-Effekt überlegen. Das bedeutet, wenn eine funktionelle Gruppe einen positiven M-Effekt hat, der die Elektronendichte im Ring erhöht, aber einen negativen I-Effekt, der die Elektronendichte im Ring verringert, ist der M-Effekt stärker und die Gesamtwirkung ist eine höhere Elektronendichte im Ring. Beispiele dafür sind NH2 (Anilin), OH (Phenol) oder OR, wobei R für einen Rest steht. Durch den M-Effekt wird also die Position des Zweitsubstituenten dirigiert. Im Fall von Alkylresten gibt es keinen M-Effekt, weshalb hier der I-Effekt den Zweitsubstituenten dirigiert. Alkylreste haben einen positiven I-Effekt, der die Elektronendichte im Ring erhöht, sodass eine Para- und Orthoposition bevorzugt wird. Beispiele, bei denen der negative M-Effekt zur Favorisierung der Metaposition führt, sind NO2, CHO, SO3H, COOH oder COOR, wobei R für einen Rest steht.
 
 ## Funktionelle-Gruppen
-### Amino-Gruppe
-### Carbonyl Gruppe
-Verbindungen mit endständiger Carbonyl-Gruppe sind Aldehyde, ist die Carbonyl-Gruppe an einem sekundären Kohlenstoffatom, handelt es sich um Ketone. <p>
-Nachweis durch Fehling- oder Tollensprobe
-### Carboxy Gruppe
-### Hydroxy Gruppe
-### Nitro Gruppe
+### Hydroxy-Gruppe (OH-Gruppe)
+
+- funktionelle Gruppe der Alkohole
+- Einteilung nach
+  a) Stellung der OH-Gruppe:
+      primärer, sekundärer oder tertiärer Alkohol
+  b) Anzahl der OH-Gruppen:
+      einwertiger, zweiwertiger oder dreiwertiger Alkohol
+
+- polare Atombindung durch EN-Differenz (positive Partialladung beim H-Atom, negative       Partialladung beim O-Atom, dadurch zwischenmolekulare Dipol-Wechselwirkungen und Wasserstoffbrückenbindungen
+
+### Carbonyl-Gruppe (C=O)
+
+- funktionelle Gruppe der Alkanale (Aldehyde) sowie der Alkanone (Ketone)
+- Alkanale: C=O ist endständig
+- Alkanone: O-Doppelbindung an einem sekundären C-Atom
+- negative Partialladung beim O-Atom, postive Partialladung beim C-Atom, dadurch zwischenmolekulare Dipol/Dipol-Wechselwirkungen
+
+### Carboxy-Gruppe:
+
+- besteht aus einer Carbonyl- und einer Hydroxy-Gruppe
+- funktionelle Gruppe der Carbonsäuren
+- durch -I-Effekt des Carbonyl-Sauerstoffs wird die Polarität zwischen O- und H-Atome noch verstärkt, dadurch sind Carbonsäuren viel stärker sauer als die Alkohole
+- 
+
+### Amine
+
+- Substitutionsprodukte des Ammoniaks, bei dem ein oder mehrere H-Atome durch aliphatische oder aromatische Reste ersetzt sind, dadurch Einteilung in primäre, sekundäre und tertiäre Amine
+- funktionelle Gruppe eines primären Amins: -NH2
+- Amine reagieren wie Ammoniak mit Wasser als BRÖNSTED-Base
+
 ## Kunststoffe
 ### Polymerisation
 Diese Reaktion läuft nur mit ungesättigten Monomeren, die also Doppel- oder Dreifachbindungen besitzen, welche in einer Kettenreaktion aufgespalten werden. Initiatoren sind Radikale, die die Mehrfachbindung angreifen, was zur Radikalischen Polymerisation führt, wobei auch andere uninteressantere Polymerisationen, wie die kationische und anionische Polymerisation existieren. 
