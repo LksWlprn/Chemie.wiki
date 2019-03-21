@@ -698,6 +698,16 @@ Ein Kupferdraht wird am Ende zu einer Öse gebogen und solange in der nicht leuc
 Reaktion mit Brom als Nachweis für Mehrfachbindungen:
 - Bromierung eines Alkens/Alkins: Bromwasser (rot-braun) wird entfärbt 
 
+## Silbernitratprobe
+Nachweis von Cl-, Br- oder I- (Halogenid-Ionen, abgesehen von Fluorid-Ionen) durch Bildung von Niederschlägen unterschiedlicher Farbe:
+- Silberchlorid: weiß
+- Silberbromid: gelblich
+- Silberiodid: schwach gelb
+
+## Iod Stärke Nachweis
+Nachweis von Stärke (Polysaccharid); <p>
+Iod in Stärkelösung: Lösung färbt sich blau
+
 ## Massenspektrometrie
 Massenspektrometrie ist eine Methode zur Ermittlung der Masse und Häufigkeit geladener Teilchen. Das Prinzip der Massenspektrometrie besteht darin, aus Atomen oder Molekülen durch geeignete Ionisationsverfahren Ionen zu erzeugen, diese nach ihrem Verhältnis Masse/Ladung (m/z) zu trennen und mit Hilfe einer Registriereinrichtung das Massenspektrum aufzuzeichnen. <p>
 Die Massenspektrometrie dient zur Strukturaufklärung organischer und anorganischer Verbindungen zur Spurenanalyse, zur exakten Bestimmung von Atommassen und Isotopenhäufigkeiten, zur Ermittlung von Ionisierungs-, Bildungs- und Dissoziationsenergien, zur Bestimmung der Elementarzusammensetzung organischer Verbindungen, zur Untersuchung von Ionenreaktionen in der Gasphase u. a. Beispielweise kann je nach Ladung und Masse bei Ablenkung in einem Magnetfeld ein Massenspektrum erzeugt werden, durch das spezifische Teilchen identifiziert werden können.
