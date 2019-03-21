@@ -386,7 +386,7 @@ Bei Substitutionen wird immer ein Atom durch ein anderes ersetzt. Bei radikalisc
 **Abbruchreaktion (Radikalverbrauch)**: Zum Abbruch der Kettenreaktion kommt es erst, wenn zwei Radikale miteinander reagieren. So können ein Halogenradikal und ein Halogenradikal, ein Alkanradikal und ein Alkanradikal oder ein Halogenradikal und ein Alkanradikal miteinander reagieren. <p>
 ![Radikalische Substitution](https://github.com/LksWlprn/Chemie/blob/master/radikalische-chlorierung-patrick-messner_original.jpg)
 ### Nucleophile Substitution
-Bei der nucleophilen Substitution greift ein nucleophil, also eine positive Ladung liebendes Teilchen (eine Lewis-Base), beispielsweise einen Alkohol, immer aber einen Alkylrest mit elektronenziehendem Heteroatom an, das also beispielsweise einen negativen I-Effekt hat. 
+Bei der nucleophilen Substitution greift ein nucleophil, also eine positive Ladung liebendes Teilchen (eine Lewis-Base), beispielsweise einen Alkohol, immer aber einen Alkylrest (+I-Effekt) mit elektronenziehenden Heteroatom an, das also beispielsweise einen negativen I-Effekt hat. 
 Es wird ein Atom oder eine Gruppe im angegriffenen Molekül durch ein anderes Teilchen ausgetauscht. <p>
 ![Mechanismus](https://github.com/LksWlprn/Chemie/blob/master/sn2_solvolyse.png) <p>
 
