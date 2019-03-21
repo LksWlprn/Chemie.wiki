@@ -604,7 +604,8 @@ Grundsätze: <p>
 -	Eine galvanische Zelle liefert so lange eine Spannung, bis das elektrochemische Gleichgewicht erreicht wird
 -	Beispiele:
      o	Das Daniell-Element stellt eine spezielle galvanische Zelle dar, in der die Redoxpaare Zn/Zn2+ und Cu/Cu2+ verbaut sind
-
+#### Elektrochemische Doppelschicht
+An den Elektroden entsteht eine elektrochemische Doppelschicht, die durch negativ geladene Elektronen im Metallgitter der Elektrode (die von den in Lösung gehenden Teilchen zurückgelassen werden) und positiv geladenen Ionen gebildet wird, die in Lösung gehen. Um diese Ionen bilden sich Hydrathüllen aus Wassermolekülen. An der Doppelschicht stellt sich demnach ein Gleichgewicht von in Lösung gehenden Teilchen und sich wieder am Metallgitter abscheidenden Teilchen ein. Dieses Gleichgewicht ist bei unedlen Metallen zur Seite der Ionen verschoben und bei edlen Metallen zur Seite der ungeladenen Teilchen. 
 #### Redoxpotenziale
 **Definition**: <p>
 -	Unter dem Standardpotential eines Redoxpaares versteht man die unter Standardbedingungen messbare elektrische Spannung zwischen einer Wasserstoffhalbzelle und der Halbzelle jenes Redoxpaares
