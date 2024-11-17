@@ -1,7 +1,7 @@
 Die Themen in der Übersicht werden nach ihrer Wichtigkeit von 0 bis 10 gewertet, wo 0 unwichtig und 10 besonders wichtig sind. Die Bewertung ist hinter den Themen der Inhaltsübersicht zu finden.
 
 Chemie Abitur Inhaltsübersicht:
-- [Atommodell](#Atommodell)
+- [Atommodel](#Atommodell)
   - [Schalenmodell (1)](#Schalenmodell)
   - [Orbitale (1)](#Orbitale)
   - [EPA-Modell (4)](#EPA-Modell)
